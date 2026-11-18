@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import CtaLink from '@/components/CtaLink';
 import LeadForm from '@/components/LeadForm';
 import VslVideo from '@/components/VslVideo';
@@ -12,34 +13,6 @@ export const metadata: Metadata = {
 
 const VSL_SRC =
   'https://res.cloudinary.com/dm0qswvjs/video/upload/v1741770117/CloserAI_demo_ncfjxq.mov';
-
-const CYCLE = [
-  {
-    n: '1',
-    title: 'New content ideas',
-    text: 'You constantly need fresh topics, hooks, scripts, and ideas to keep your audience engaged.',
-  },
-  {
-    n: '2',
-    title: 'Filming, editing & production',
-    text: 'Camera, lighting, retakes, editing, subtitles — everything prepared for publishing.',
-  },
-  {
-    n: '3',
-    title: 'Hours lost every day',
-    text: 'Instead of working on your business, you produce content that needs replacing tomorrow.',
-  },
-  {
-    n: '4',
-    title: 'Creative fatigue & inconsistency',
-    text: 'You run out of ideas, postpone publishing, and struggle to stay consistent.',
-  },
-  {
-    n: '5',
-    title: 'Less time to grow',
-    text: 'Less time serving customers, building offers, and generating revenue. Then the cycle restarts.',
-  },
-];
 
 export default function LandingPage() {
   return (
@@ -105,26 +78,12 @@ export default function LandingPage() {
         {/* ── The vicious cycle (INTEREST, high on page) ── */}
         <section className="lp2-section" id="problem">
           <div className="lp2-split">
-            <div className="lp2-visual lp2-visual-knot">
-              <div className="lp2-cycle">
-                {CYCLE.map((c, i) => (
-                  <div key={c.n}>
-                    <div className="lp2-cycle-step">
-                      <span>{c.n}</span>
-                      <div>
-                        <b>{c.title}</b>
-                        <p>{c.text}</p>
-                      </div>
-                    </div>
-                    {i < CYCLE.length - 1 && (
-                      <div className="lp2-cycle-arrow">↓</div>
-                    )}
-                  </div>
-                ))}
-                <div className="lp2-cycle-loop">
-                  ↻ And the cycle starts all over again.
-                </div>
-              </div>
+            <div className="lp2-visual-knot" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <img
+                src="/assets/infopreneur-cycle.png"
+                alt="The vicious cycle of content creation"
+                style={{ width: 'min(380px, 100%)', height: 'auto' }}
+              />
             </div>
             <div className="lp2-copy">
               <h2>
@@ -147,7 +106,8 @@ export default function LandingPage() {
                 recurring costs and deadlines.{' '}
                 <strong>
                   You&apos;re not running out of ideas — you&apos;re running
-                  out of time and energy to turn them into videos.
+                  out of time and energy to turn them into content for your
+                  business.
                 </strong>
               </p>
               <CtaLink
@@ -166,32 +126,29 @@ export default function LandingPage() {
           <div className="lp2-versus">
             <article className="lp2-card lp2-card-magenta">
               <span className="lp2-card-tag">Traditional Workflow</span>
-              <h3>TRADITIONAL</h3>
+              <h3>YOU DO EVERYTHING.</h3>
               <p>
-                Every video demands your presence — filming, retakes, editing,
-                publishing, repeat.
+                Brainstorm. Write. Prepare. Record. Retake. Edit. Publish. Repeat.
               </p>
               <ul>
-                <li>Hours or days per video</li>
-                <li>2–4 days per video</li>
-                <li>€1,800–€3,000 per video</li>
-                <li>New filming for every update</li>
-                <li>Capacity limited by your filming time</li>
+                <li>Hours per video</li>
+                <li>Less time and energy for your clients</li>
+                <li>Sales get neglected</li>
+                <li>Content creation burnout</li>
               </ul>
             </article>
             <div className="lp2-vs-badge">VS</div>
             <article className="lp2-card lp2-card-cyan">
-              <span className="lp2-card-tag">AI Video Engine</span>
-              <h3>AI CONTENT AGENT</h3>
+              <span className="lp2-card-tag">AI Content Agent</span>
+              <h3>YOUR CONTENT RUNS ON AUTOPILOT.</h3>
               <p>
-                One initial recording — then script in, video out, whenever you
-                need it.
+                Upload your expertise. Let your AI agent turn it into content, ready to publish.
               </p>
               <ul>
-                <li>As little as 2 minutes per video</li>
-                <li>Few credits costs</li>
-                <li>Update the script, regenerate</li>
-                <li>Scalable automated generation</li>
+                <li>Minutes per video</li>
+                <li>More time to deliver exceptional client work</li>
+                <li>Focus on revenue growth</li>
+                <li>Consistent content</li>
               </ul>
               <CtaLink
                 href="#lead"
@@ -213,39 +170,37 @@ export default function LandingPage() {
           <div className="lp2-split lp2-split-reverse">
             <div className="lp2-copy">
               <h2>
-                YOUR AI AGENT
+                DELEGATE THE
                 <br />
-                BECOMES YOUR CONTENT MANAGER
+                TIME-CONSUMING STUFF.
               </h2>
               <p className="lp2-lead-in">
-                Meet your AI content manager.
+                Focus on what actually grows your business.
               </p>
               <p>
-                Imagine writing down an idea and turning it into a professional
-                video without recording yourself. Create a week of content
-                without a week of filming — educational videos, social content,
-                product demos and sales presentations, simple workflows.
+                Stop wasting valuable time creating content.
+                <br />
+                Simply upload your business insights and let your AI agent turn your expertise into a steady stream of engaging videos that attract potential clients.
               </p>
             </div>
-            <div className="lp2-visual lp2-visual-iceberg">
-              <svg viewBox="0 0 300 260" className="lp2-iceberg-svg" aria-hidden="true">
-                <polygon points="150,20 195,80 170,95 150,70 130,95 105,80" fill="#d9f2f5" opacity=".9" />
-                <polygon points="150,60 210,130 240,190 150,250 60,190 90,130" fill="#1c5f8a" opacity=".85" />
-                <line x1="30" y1="95" x2="270" y2="95" stroke="#3fd9e0" strokeWidth="1" strokeDasharray="4 4" opacity=".7" />
-              </svg>
+            <div className="lp2-visual-iceberg" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 24, flexWrap: 'wrap' }}>
+              <img
+                src="/assets/delegate.png"
+                alt="AI content agent"
+                style={{ width: 'min(300px, 90%)', height: 'auto' }}
+              />
               <ul className="lp2-annotations">
                 <li>
-                  <b>Step 1</b> — turn your ideas into ready-to-use scripts
+                  <b>Step 1</b> — upload your business insights (pdf)
                 </li>
                 <li>
-                  <b>Step 2</b> — create your AI digital twin from ~15 seconds
-                  of footage
+                  <b>Step 2</b> — validate the suggested content
                 </li>
                 <li>
-                  <b>Step 3</b> — generate and publish your videos
+                  <b>Step 3</b> — generate days worth of content
                 </li>
                 <li>
-                  <b>Result</b> — you stay the face, without filming each video
+                  <b>Result</b> — start attracting more clients 
                 </li>
               </ul>
             </div>
@@ -329,18 +284,12 @@ export default function LandingPage() {
                 Reclaim my time
               </CtaLink>
             </div>
-            <div className="lp2-visual lp2-visual-empire" aria-hidden="true">
-              <div className="lp2-empire-grid">
-                <div className="lp2-tile lp2-tile-main">
-                  EVERYTHING YOU COULD CREATE
-                </div>
-                <div className="lp2-tile">Social media daily</div>
-                <div className="lp2-tile">Course library</div>
-                <div className="lp2-tile">Marketing videos</div>
-                <div className="lp2-tile">VSLs &amp; sales</div>
-                <div className="lp2-tile">Product demos</div>
-                <div className="lp2-tile">170+ languages</div>
-              </div>
+            <div className="lp2-visual lp2-visual-empire">
+              <img
+                src="/assets/infopreneur-empire.png"
+                alt="Everything you could create"
+                style={{ width: 'min(380px, 100%)', height: 'auto' }}
+              />
             </div>
           </div>
 
@@ -467,9 +416,9 @@ export default function LandingPage() {
         </div>
         <div>
           <span>Company</span>
-          <a href="/">Home</a>
-          <a href="/articles">Articles</a>
-          <a href="/video-analyze">Video analyzer</a>
+          <Link href="/">Home</Link>
+          <Link href="/articles">Articles</Link>
+          <Link href="/video-analyze">Video analyzer</Link>
         </div>
         <div>
           <span>Contact</span>

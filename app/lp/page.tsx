@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import CtaLink from '@/components/CtaLink';
 import LeadForm from '@/components/LeadForm';
 import VslVideo from '@/components/VslVideo';
@@ -76,23 +77,12 @@ export default function LandingPage() {
         {/* ── Manual vs Automated (INTEREST) ── */}
         <section className="lp2-section" id="problem">
           <div className="lp2-split">
-            <div className="lp2-visual lp2-visual-knot" aria-hidden="true">
-              <svg viewBox="0 0 400 260" className="lp2-knot-svg">
-                <defs>
-                  <linearGradient id="knot" x1="0" y1="0" x2="1" y2="0">
-                    <stop offset="0" stopColor="#c86bf0" />
-                    <stop offset="1" stopColor="#3fd9e0" />
-                  </linearGradient>
-                </defs>
-                <path
-                  d="M40 130 C40 60 160 60 200 130 C240 200 360 200 360 130 C360 60 240 60 200 130 C160 200 40 200 40 130 Z"
-                  fill="none"
-                  stroke="url(#knot)"
-                  strokeWidth="34"
-                  strokeLinecap="round"
-                  strokeDasharray="1 8"
-                />
-              </svg>
+            <div className="lp2-visual lp2-visual-knot">
+              <img
+                src="/assets/lp-problem.png"
+                alt="Creative fatigue"
+                style={{ width: 'min(300px, 90%)', height: 'auto' }}
+              />
             </div>
             <div className="lp2-copy">
               <h2>
@@ -213,11 +203,11 @@ export default function LandingPage() {
               </p>
             </div>
             <div className="lp2-visual lp2-visual-iceberg">
-              <svg viewBox="0 0 300 260" className="lp2-iceberg-svg" aria-hidden="true">
-                <polygon points="150,20 195,80 170,95 150,70 130,95 105,80" fill="#d9f2f5" opacity=".9" />
-                <polygon points="150,60 210,130 240,190 150,250 60,190 90,130" fill="#1c5f8a" opacity=".85" />
-                <line x1="30" y1="95" x2="270" y2="95" stroke="#3fd9e0" strokeWidth="1" strokeDasharray="4 4" opacity=".7" />
-              </svg>
+              <img
+                src="/assets/lp-engine.png"
+                alt="AI creative production engine"
+                style={{ width: 'min(300px, 90%)', height: 'auto' }}
+              />
               <ul className="lp2-annotations">
                 <li>
                   <b>Step 1</b> — paste your client&apos;s URL or script
@@ -317,25 +307,12 @@ export default function LandingPage() {
                 Scale my production
               </CtaLink>
             </div>
-            <div className="lp2-visual lp2-visual-empire" aria-hidden="true">
-              <div className="lp2-empire-grid">
-                <div className="lp2-tile lp2-tile-main">
-                  COST OF DOING NOTHING
-                </div>
-                <div className="lp2-tile">
-                  Budgets losing efficiency
-                </div>
-                <div className="lp2-tile">
-                  Team trapped in production
-                </div>
-                <div className="lp2-tile">
-                  Competitors testing faster
-                </div>
-                <div className="lp2-tile lp2-tile-main">WITH AI ENGINE</div>
-                <div className="lp2-tile">30+ variations</div>
-                <div className="lp2-tile">&lt;60 min per creative</div>
-                <div className="lp2-tile">-80% costs</div>
-              </div>
+            <div className="lp2-visual lp2-visual-empire">
+              <img
+                src="/assets/lp-empire.png"
+                alt="Cost of doing nothing"
+                style={{ width: 'min(380px, 100%)', height: 'auto' }}
+              />
             </div>
           </div>
 
@@ -460,9 +437,9 @@ export default function LandingPage() {
         </div>
         <div>
           <span>Company</span>
-          <a href="/">Home</a>
-          <a href="/articles">Articles</a>
-          <a href="/video-analyze">Video analyzer</a>
+          <Link href="/">Home</Link>
+          <Link href="/articles">Articles</Link>
+          <Link href="/video-analyze">Video analyzer</Link>
         </div>
         <div>
           <span>Contact</span>
