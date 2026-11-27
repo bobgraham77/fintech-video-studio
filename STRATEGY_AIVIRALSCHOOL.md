@@ -105,6 +105,15 @@ funnel /stats. Taxonomie à étendre : `tool_use`, `video_click`,
 6. **Email automation** (Resend) : nurture → trial influra. La liste
    poussée sur chaque article/outil = signal de vrai lectorat
    (croissance des recherches de marque = signal SEO le plus fort).
+   À faire au branchement : envoi auto du lien `/hooks/pack` après
+   soumission du form (accès immédiat déjà en place — l'email sert de
+   bookmark durable + warmup deliverability + vérif basique des faux
+   emails). **Import des leads Skool** au même moment : ~225 membres
+   du groupe « Le Cercle de l'Attention » à importer dans `leads`
+   (source `skool_import`) — attention au consentement/GDPR pour la
+   séquence nurture : **email d'annonce via Skool juste avant
+   l'import** pour prévenir les membres + opt-out très visible au
+   premier message (protège la deliverability du domaine d'envoi).
 7. **Chaîne YouTube** : clips produits par influra + stats réelles comme
    preuve — chaque vidéo lie vers un outil gratuit. Étude de cas
    vivante « we grow with our own product — here are the numbers ».
@@ -117,6 +126,13 @@ funnel /stats. Taxonomie à étendre : `tool_use`, `video_click`,
 10. **Agent de rédaction** : contenu IA mais avec données réelles (nos
     clips, nos stats). Rituel : monitorer `opusclip.canny.io` —
     leurs clients écrivent nos briefs.
+11. **Lead magnet n°3 = AI Commercial Playbook** (dérivé, à préparer
+    plus tard) : condenser les 12 Action Checklists de l'article
+    pilier `/articles/successful-ai-commercials` en checklist
+    printable/email-gated. L'article reste public (pilier SEO), le
+    playbook capte les emails des lecteurs déjà convaincus — CTA en
+    conclusion de l'article. Même logique : la valeur du lead magnet
+    est le format, pas le contenu.
 
 ## P2 — Accélérer (mois 3–6)
 

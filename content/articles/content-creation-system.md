@@ -60,4 +60,4 @@ Small improvements beat random creativity every time.
 
 **Start building a system that creates better videos every single week.**
 
-**[Get the free Hook Pack →](/hooks)** — 100+ proven hook formulas to feed step 1 of the system.
+**[Get the free Hook Pack →](/hooks)** — 1,000+ proven hook formulas to feed step 1 of the system.

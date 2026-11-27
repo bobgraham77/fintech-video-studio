@@ -84,4 +84,4 @@ The best creators don't chase the algorithm. They study people.
 
 Because when you understand why people stop scrolling... making better content becomes much easier.
 
-**[Get the free Hook Pack →](/hooks)** — 100+ proven hook formulas built on these exact psychological triggers.
+**[Get the free Hook Pack →](/hooks)** — 1,000+ proven hook formulas built on these exact psychological triggers.

@@ -8,7 +8,7 @@ import YouTubeVideo from '@/components/YouTubeVideo';
 export const metadata: Metadata = {
   title: 'AI Viral School — Learn to Write Hooks That Convert',
   description:
-    'Free lesson: how to write a video hook that converts. Plus the Hook Pack — 100+ proven hook examples organized by psychological trigger.',
+    'Free lesson: how to write a video hook that converts. Plus the Hook Pack — 1,000+ proven hook examples organized by psychological trigger.',
 };
 
 const LESSON_VIDEO_ID = 'fq6HL0CjLBk';
@@ -23,6 +23,7 @@ export default function Home() {
       <SiteHeader
         nav={[
           { href: '#lesson', label: 'Hook Pack' },
+          { href: '/articles', label: 'Articles' },
           { href: '#paths', label: 'Learn more' },
         ]}
         cta={{ href: '#pack', label: 'Get the free Hook Pack' }}
@@ -72,7 +73,7 @@ export default function Home() {
               Get the <em>Hook Pack.</em>
             </h2>
             <p>
-              100+ proven hook examples — organized by psychological trigger,
+              1,000+ proven hook examples — organized by category,
               ready to adapt to your niche.
             </p>
             <LeadForm
@@ -97,7 +98,7 @@ export default function Home() {
               <span>01</span>
               <h3>The Hook Pack</h3>
               <p>
-                100+ proven hook examples — free swipe file to stop the
+                1,000+ proven hook examples — free swipe file to stop the
                 scroll.
               </p>
             </Link>

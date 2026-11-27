@@ -1,6 +1,6 @@
 ---
-title: "100+ Hook Examples That Actually Stop the Scroll"
-description: "A swipe file of proven hook examples — curiosity, contrarian, mistake, proof and visual hooks — with the psychology behind why each pattern earns the first 3 seconds."
+title: "Viral Hook Examples That Actually Stop the Scroll"
+description: "A swipe file of 1,000+ proven hook examples — curiosity, contrarian, mistake, proof and visual hooks — with the psychology behind why each pattern earns the first 3 seconds."
 date: "2026-11-27"
 keywords: ["hook examples", "hook ideas", "viral hooks", "video hooks", "visual hooks", "content hooks", "hooks for reels"]
 image: "/articles/thumbs/hook-examples.jpg"
@@ -104,4 +104,4 @@ Hooks are learnable, measurable and recyclable — the highest-leverage three se
 
 ---
 
-**Want the full pack?** We've compiled 100+ proven hook examples — organized by category, platform and use case, ready to adapt to your niche. **[Get the free Hook Pack →](/hooks)**
+**Want the full pack?** We've compiled 1,000+ proven hook examples — organized by category, platform and use case, ready to adapt to your niche. **[Get the free Hook Pack →](/hooks)**

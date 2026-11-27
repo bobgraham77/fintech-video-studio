@@ -57,4 +57,4 @@ Stop relying on motivation to keep you consistent.
 
 Build a system that makes consistency easier.
 
-**[Get the free Hook Pack →](/hooks)** — one content pillar, solved: 100+ hook formulas ready to batch.
+**[Get the free Hook Pack →](/hooks)** — one content pillar, solved: 1,000+ hook formulas ready to batch.

@@ -74,7 +74,7 @@ Ready to Master AI Video?
 
 Don't let the technical barriers stop your creativity. Accessing the tool is only the first step—knowing how to prompt it is what makes you a pro.
 
-**[Get the free Hook Pack →](/hooks)** — 100+ proven hook formulas to make your AI videos actually convert.
+**[Get the free Hook Pack →](/hooks)** — 1,000+ proven hook formulas to make your AI videos actually convert.
 
 -   *Includes the psychological triggers behind hooks that stop the scroll.*
 -   *Organized by category: curiosity, contrarian, mistake, proof, visual hooks.*

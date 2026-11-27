@@ -1,0 +1,4309 @@
+{
+ "total": 1059,
+ "categories": [
+  {
+   "name": "Storytelling",
+   "hooks": [
+    {
+     "t": "I started my (insert business) when I was (insert age) with (insert $).",
+     "inspo": "https://www.instagram.com/p/C9GHw6MO48j/"
+    },
+    {
+     "t": "X years ago my (insert person) told me (insert quote).",
+     "inspo": "https://www.instagram.com/p/C84meBcM9NB/"
+    },
+    {
+     "t": "I have (insert time) to get my sh*t together.",
+     "inspo": "https://www.instagram.com/reel/C79z4euRhlV/"
+    },
+    {
+     "t": "I don’t have a backup plan so this kind of needs to work.",
+     "inspo": "https://www.instagram.com/p/C7XpT7tPwCP/"
+    },
+    {
+     "t": "This is how my (insert event/item/result) changed my life.",
+     "inspo": "https://www.instagram.com/p/C9t1s7myhI7/"
+    },
+    {
+     "t": "So about a month ago my (insert person) and I did (insert action).",
+     "inspo": "https://www.instagram.com/p/DImqKRqy4xr/"
+    },
+    {
+     "t": "I have (insert action) over (insert #) in my life.",
+     "inspo": "https://www.instagram.com/p/C9GM_SJpJ3k/"
+    },
+    {
+     "t": "This is a picture of my (insert what picture is).",
+     "inspo": "https://www.instagram.com/reel/C_njKwBOuLi/"
+    },
+    {
+     "t": "X years ago I decided to (insert decision).",
+     "inspo": "https://www.instagram.com/p/C-IOTqUtbth/"
+    },
+    {
+     "t": "Yesterday I was at (insert location) when I noticed something (insert adjective).",
+     "inspo": "https://www.instagram.com/reel/DFLw3SmSNti/"
+    },
+    {
+     "t": "X years ago I was (insert action) because I (insert pain",
+     "inspo": "https://www.instagram.com/reel/DEq8rUQyR92/"
+    },
+    {
+     "t": "Is it possible to (insert action) while (insert action) in X days.",
+     "inspo": "https://www.instagram.com/reel/DEgmPM_yqsz/"
+    },
+    {
+     "t": "When is it time to do (insert action).",
+     "inspo": "https://www.instagram.com/reel/DDrwl5ix3a0/?igsh=MW14dGUybG5rYnhxdQ=="
+    },
+    {
+     "t": "So I did (insert action) last week.",
+     "inspo": "https://www.instagram.com/share/BAIu4m7QIH"
+    },
+    {
+     "t": "When I was (insert description) I was always (insert bad habit).",
+     "inspo": "https://www.instagram.com/p/CzevtHvyxxX/"
+    },
+    {
+     "t": "If you are anything like me, you take your (insert event/item) very seriously.",
+     "inspo": "https://www.instagram.com/p/DBnbVTMSaJb/"
+    },
+    {
+     "t": "In (insert time), I went from (insert before state) to (insert after state).",
+     "inspo": "https://www.instagram.com/reel/DFfnKFWusVf/?igsh=MXE1d3ZybnJ6eXIwZg=="
+    },
+    {
+     "t": "X years ago we (insert action) to (insert result).",
+     "inspo": "https://www.instagram.com/p/C_ZVKRfSMm_/"
+    },
+    {
+     "t": "Hi I am (insert first name) and I am starting (insert business) from scratch.",
+     "inspo": "https://www.instagram.com/reel/DDEBm2jOYMG/?i"
+    },
+    {
+     "t": "This is the story of how I managed to do (insert achievement).",
+     "inspo": "https://www.instagram.com/reel/DCg1__Wsy7F/?igs"
+    },
+    {
+     "t": "I am (insert age) having an identity crisis.",
+     "inspo": "https://www.instagram.com/reel/DDJM-ivP9-v/?igsh=ZDh0bG51azdpMDc0"
+    },
+    {
+     "t": "(# days/months/years) ago I quit (insert thing).",
+     "inspo": "https://www.instagram.com/reel/C-5yJQmoPsM/?ig"
+    },
+    {
+     "t": "This is probably the scariest thing I have ever done.",
+     "inspo": "https://www.instagram.com/reel/DAYtnokvm-J/?igs"
+    },
+    {
+     "t": "This girl/boy was in her/his flop era.",
+     "inspo": "https://www.instagram.com/reel/DAOowDot7OB/?igsh=MW9ibGhiNHhsZjRweg%3D%3D"
+    },
+    {
+     "t": "Is it possible for (insert description) to make (insert $) a month?",
+     "inspo": "https://www.instagram.com/reel/DFkNykWxPoe/?igsh=OXQ0ODJkcmlpeml0"
+    },
+    {
+     "t": "I did everything right.",
+     "inspo": "https://www.instagram.com/p/DDohj4MI-7U/"
+    },
+    {
+     "t": "So I recently started feeling \"the pressure\" everyone talks about.",
+     "inspo": "https://www.instagram.com/reel/C9KNzOkIk6m/?ig"
+    },
+    {
+     "t": "Can you (insert dream result) after (insert shortcut).",
+     "inspo": "https://www.instagram.com/reel/C6uGU4xxKV_/"
+    },
+    {
+     "t": "After X years of I (insert action) because I realized one thing: (insert statement).",
+     "inspo": "https://www.instagram.com/reel/DEJiasASTVx/"
+    },
+    {
+     "t": "It all started when (insert person) (insert action).",
+     "inspo": "https://www.instagram.com/p/DC5ioSRMrnS/"
+    },
+    {
+     "t": "X years ago (insert people) (insert action).",
+     "inspo": "https://www.instagram.com/p/C_50kObxUwc/"
+    },
+    {
+     "t": "I'm (insert action) in (insert time) and I just (insert action).",
+     "inspo": "https://www.instagram.com/p/DFf7WpdREbp/"
+    },
+    {
+     "t": "1 Year Ago today, I ___.",
+     "inspo": "https://www.instagram.com/reel/DDvdqxIJcbe/?igsh=MWZxZDI1Z25vcnlibw%3D%3D"
+    },
+    {
+     "t": "I'm (insert age) and I'm not ashamed to admit that >>",
+     "inspo": "https://www.instagram.com/reel/DFOqo61NrJu/?igs"
+    },
+    {
+     "t": "When I (insert action), people said (insert feedback).",
+     "inspo": "https://www.instagram.com/reel/DEj-ntbyxb_/?igsh"
+    },
+    {
+     "t": "X days/weeks/months/years into my (insert action), my worst nightmare became my reality.",
+     "inspo": "https://www.instagram.com/p/DETO9Z0u5cN/"
+    },
+    {
+     "t": "It all started when this boy/girl, (insert action).",
+     "inspo": "https://www.instagram.com/p/DC5ioSRMrnS/"
+    },
+    {
+     "t": "X days/weeks/months ago my (insert person) and I (insert action), (insert action), and (insert action) this is how it's going.",
+     "inspo": "https://www.instagram.com/p/C_50kObxUwc/"
+    },
+    {
+     "t": "I started my (insert business) when I was (insert age) with (insert $)",
+     "inspo": "https://www.instagram.com/p/C9GHw6MO48j/"
+    },
+    {
+     "t": "X days/months/years ago my (insert person) told me (insert statement)",
+     "inspo": "https://www.instagram.com/p/C84meBcM9NB"
+    },
+    {
+     "t": "When I (insert action), people said (insert feedback)",
+     "inspo": "https://www.instagram.com/reel/DEj-ntbyxb_/?igsh=MW8xdjFpYWRtc2hmdQ=="
+    },
+    {
+     "t": "I woke up this morning thinking about (insert thought)",
+     "inspo": "https://www.instagram.com/reel/DEtoEgJSVhy"
+    },
+    {
+     "t": "X days/months/years I (insert life event) and decided to quit (insert bad habit)",
+     "inspo": "https://www.instagram.com/reel/DEd9AFGydqg/"
+    },
+    {
+     "t": "X days/months/years I started (insert action) again after being stuck at (insert pain point)",
+     "inspo": "https://www.instagram.com/reel/DEUEvFzyL_o"
+    },
+    {
+     "t": "X days/months/years I started (insert action) thinking it would magically solve (insert pain point) but here is what ended up happening",
+     "inspo": "https://www.instagram.com/reel/DDY83YuSJ-9/"
+    },
+    {
+     "t": "I am an X year old (insert occupation) from (insert location) and I just (insert action)",
+     "inspo": "https://www.instagram.com/reel/DDWIHZESamL/"
+    },
+    {
+     "t": "I don’t have a backup plan so this kind of needs to work...",
+     "inspo": "https://www.instagram.com/p/C7XpT7tPwCP/"
+    },
+    {
+     "t": "This is how my X changed my life",
+     "inspo": "https://www.instagram.com/p/C9t1s7myhI7/"
+    },
+    {
+     "t": "I have (insert action) over (insert #) in my life",
+     "inspo": "https://www.instagram.com/p/C9GM_SJpJ3k/"
+    },
+    {
+     "t": "This is a picture of my (insert what picture is of)",
+     "inspo": "https://www.instagram.com/reel/C_njKwBOuLi"
+    },
+    {
+     "t": "X days/months/years ago I decided to (insert decision)",
+     "inspo": "https://www.instagram.com/p/C-IOTqUtbth/"
+    },
+    {
+     "t": "Yesterday I was at (insert location) when I noticed something (insert adjective)",
+     "inspo": "https://www.instagram.com/reel/DFLw3SmSNt"
+    },
+    {
+     "t": "X days/months/years ago I was (insert action) because I (insert pain point)",
+     "inspo": "https://www.instagram.com/reel/DEq8rUQyR92/"
+    },
+    {
+     "t": "Is it possible to (insert dream result) while (insert action) in X days",
+     "inspo": "https://www.instagram.com/reel/DEgmPM_yqsz/"
+    },
+    {
+     "t": "When is it time to do (insert action)",
+     "inspo": "https://www.instagram.com/reel/DDrwl5ix3a0/?igsh=MW14dGUybG5rYnhxdQ=="
+    },
+    {
+     "t": "So I did (insert action) last week",
+     "inspo": "https://www.instagram.com/share/BAIu4m7QIH"
+    },
+    {
+     "t": "When I was (insert description) I was always (insert bad habit)",
+     "inspo": "https://www.instagram.com/p/CzevtHvyxxX/"
+    },
+    {
+     "t": "If you are anything like me, you take your (insert action) very seriously",
+     "inspo": "https://www.instagram.com/p/DBnbVTMSaJb/"
+    },
+    {
+     "t": "In (insert time frame), I went from (insert before) to (insert dream result)",
+     "inspo": "https://www.instagram.com/reel/DFfnKFWusVf/?igsh=MXE1d3ZybnJ6eXIwZg=="
+    },
+    {
+     "t": "X days/months/years I (insert big risk)",
+     "inspo": "https://www.instagram.com/p/C_ZVKRfSMm_/"
+    },
+    {
+     "t": "I am starting/started a (insert business) from scratch",
+     "inspo": "https://www.instagram.com/reel/DDEBm2jOYMG/?igsh=cXl6cjNwc3pnajF4"
+    },
+    {
+     "t": "This is the story of how I managed to do (insert achievement)",
+     "inspo": "https://www.instagram.com/reel/DCg1__Wsy7F"
+    },
+    {
+     "t": "I am (insert age) having an identity crisis",
+     "inspo": "https://www.instagram.com/reel/DDJM-ivP9-v/"
+    },
+    {
+     "t": "X days/months/years ago I quit (insert habit)",
+     "inspo": "https://www.instagram.com/reel/C-5yJQmoPsM/?igsh=ejRheHR1ODg4NW83"
+    },
+    {
+     "t": "X days/months/years ago I stopped (insert action/or habit) and started (insert action/or habit)",
+     "inspo": "https://www.instagram.com/reel/DDvdqxIJcbe/"
+    },
+    {
+     "t": "This is probably the scariest thing I have ever done",
+     "inspo": "https://www.instagram.com/reel/DAYtnokvm-J"
+    },
+    {
+     "t": "This girl/boy was in her/his flop era",
+     "inspo": "https://www.instagram.com/reel/DAOowDot7OB/?igsh=MW9ibGhiNHhsZjRweg%3D%3D"
+    },
+    {
+     "t": "Is it possible for (insert avatar) to (insert dream result)?",
+     "inspo": "https://www.instagram.com/reel/DFkNykWxPo"
+    },
+    {
+     "t": "I did everything right/wrong",
+     "inspo": "https://www.instagram.com/p/DDohj4MI-7U/"
+    },
+    {
+     "t": "So I recently started feeling (insert feeling) everyone talks about",
+     "inspo": "https://www.instagram.com/reel/C9KNzOkIk6m/?igsh=MTAzOGQ1Zm53OXNjaw%3D%3D"
+    },
+    {
+     "t": "Can you (insert dream result) after (insert shortcut)",
+     "inspo": "https://www.instagram.com/reel/C6uGU4xxKV_/"
+    },
+    {
+     "t": "After X years of (insert action/or habit) I stopped/started (insert action/or habit)",
+     "inspo": "https://www.instagram.com/reel/DEJiasASTVx/"
+    },
+    {
+     "t": "It all started when (insert person) (insert action)",
+     "inspo": "https://www.instagram.com/p/DC5ioSRMrnS/"
+    },
+    {
+     "t": "X days/months/years ago (insert people) (insert action)",
+     "inspo": "https://www.instagram.com/p/C_50kObxUwc/"
+    },
+    {
+     "t": "X days/months/years, I ___",
+     "inspo": "https://www.instagram.com/reel/DDvdqxIJcbe/"
+    },
+    {
+     "t": "I'm (insert age) and I'm not ashamed to admit that",
+     "inspo": "https://www.instagram.com/reel/DFOqo61NrJu"
+    },
+    {
+     "t": "The secret is out I am (insert action)",
+     "inspo": "https://www.instagram.com/p/C97orJ_J8vW/"
+    },
+    {
+     "t": "I got (insert dream result) without (pain point/points) here’s how",
+     "inspo": "https://www.instagram.com/p/C6G56RQrf9N/"
+    },
+    {
+     "t": "So I (insert shocking action) for over (insert time frame)",
+     "inspo": "https://www.instagram.com/reel/C94_dh1JEeE/"
+    },
+    {
+     "t": "So I messed up",
+     "inspo": "https://www.instagram.com/reel/DD9yJvGRdoO/"
+    },
+    {
+     "t": "I developed an X addiction so strong I physically can not stop (insert action)",
+     "inspo": "https://www.instagram.com/reel/C-CPzwMReyb/?igsh=MXBiYmdmc3dudm5vcg%3D%3D"
+    },
+    {
+     "t": "X years it took me from (insert bad situation/result) to (insert good situation/result)",
+     "inspo": "https://www.instagram.com/p/C8Cpii4PB1u/"
+    },
+    {
+     "t": "X Months/Years ago I (insert action) to (insert action)",
+     "inspo": "https://www.instagram.com/reel/DFJCpPYTtxw"
+    },
+    {
+     "t": "I (insert action)",
+     "inspo": "https://www.instagram.com/reel/DEVd9n0SEG"
+    },
+    {
+     "t": "There is nothing more embarrassing than X",
+     "inspo": "https://www.instagram.com/reel/C_s9nCBvHTE"
+    },
+    {
+     "t": "I am a (insert title) by day and a (insert title) by night",
+     "inspo": "https://www.instagram.com/reel/DDxlpp3yLup/?igsh=MXZzNThxN2F2ZTUzcQ=="
+    },
+    {
+     "t": "Come with me to make (insert object)",
+     "inspo": "https://www.instagram.com/p/DA8icSZuuX7/"
+    },
+    {
+     "t": "Come with me to break up with (insert object/company/etc)",
+     "inspo": "https://www.instagram.com/reel/DGDiMQMvslT/?igsh=MXc0aTdxMXc2bjVmaA=="
+    },
+    {
+     "t": "I started (insert business) at (age/life event) and I had no idea I would (insert result/outcome)",
+     "inspo": "https://www.instagram.com/reel/C_oKE1BJZnw"
+    },
+    {
+     "t": "You know the feminine urge to open (insert business)",
+     "inspo": "https://www.instagram.com/p/DChR0akynLv/"
+    },
+    {
+     "t": "It’s been (insert time) since we (insert experience)",
+     "inspo": "https://www.instagram.com/reel/DFbFikLNj5c/?igsh=MTBjbnRla2Fsc25zcQ%3D%3D"
+    },
+    {
+     "t": "I think (insert belief/opinion) so I have been taking matters into my own hands",
+     "inspo": "https://www.instagram.com/reel/DFq4B3uSYSh/?igsh=ejd2bXM1bTFpZ2ll"
+    },
+    {
+     "t": "I was shocked when I found out (insert fact)",
+     "inspo": "https://www.instagram.com/reel/DCz5caZymCk/?igsh=MXVzeGkxc2U1YWl2dQ%3D%3D"
+    },
+    {
+     "t": "So I just turned (insert age)",
+     "inspo": "https://www.instagram.com/reel/DAfc0ZsRA_f/"
+    },
+    {
+     "t": "This is how I got to (insert cool opportunity) in my X week/month/year of doing/starting (insert business or job)",
+     "inspo": "https://www.instagram.com/reel/DD36juzzvlO/?igsh=MWt0a2FsdWdlbTNwcA%3D%3D"
+    },
+    {
+     "t": "What happens when you (insert action) then you end up (insert result) but you (insert challenge)",
+     "inspo": "https://www.instagram.com/reel/DEIty1ju6EF/?igsh=MWdqemN4bHFxeXFzcg%3D%3D"
+    },
+    {
+     "t": "What if I told you that (insert dream result) without (insert pain point)",
+     "inspo": "https://www.instagram.com/reel/DDpTqOovShl"
+    },
+    {
+     "t": "I went on # of (insert noun) this year, and here is the one trait I learned that you need to have to (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DG7b8SAMjNJ/"
+    },
+    {
+     "t": "X days/months/years ago I was (insert action), every waking hour because I was (insert trait) and I wanted (insert result).",
+     "inspo": "https://www.instagram.com/reel/DFUgKb4RGlI/"
+    },
+    {
+     "t": "X days/months/years ago I was (insert life event), because I was (insert action) instead of (insert action).",
+     "inspo": "https://www.instagram.com/reel/DFuMWtZSSEx/"
+    },
+    {
+     "t": "This is (insert person) we have known each other from X years, X days, X hours, X minutes.",
+     "inspo": "https://www.instagram.com/p/DHyp6wPiRgc/"
+    },
+    {
+     "t": "Put a finger down if you told the entire internet you were going to create a (insert noun) without having any idea how to (insert action) or any idea how to start?",
+     "inspo": "https://www.instagram.com/p/DGixMnEJ5l3/"
+    },
+    {
+     "t": "I think (insert noun) should be better than this, so i;ve been taking matters into my own hands.",
+     "inspo": "https://www.instagram.com/reel/DFq4B3uSYSh/"
+    },
+    {
+     "t": "This is me (insert life state), yes my (insert observation) all my (insert persons) were (insert action) but I couldn't because I had to (insert scenario)",
+     "inspo": "https://www.instagram.com/p/DAjykz5uqk3/"
+    },
+    {
+     "t": "I used to be in a super toxic relationship back in (insert time frame) so let me tell you about it.",
+     "inspo": "https://www.instagram.com/p/DDsiifAu14W/"
+    },
+    {
+     "t": "How I married my middle school/highschool/college girlfriend/boyfriend.",
+     "inspo": "https://www.instagram.com/p/DCcFOykRggl/"
+    },
+    {
+     "t": "(insert person) always expects you to have (insert result) but the problem is....",
+     "inspo": "https://www.instagram.com/p/C_0whsRP2Op/"
+    },
+    {
+     "t": "My (insert label) (insert name) and I, started (insert business) in (insert year).",
+     "inspo": "https://www.instagram.com/p/DFtp0PRuorw/"
+    },
+    {
+     "t": "X days/months/years ago my (insert label) (insert name) and I (insert action) to (insert result).",
+     "inspo": "https://www.instagram.com/p/DBkmeBPvd7b/"
+    },
+    {
+     "t": "You are not (insert label) is something I wish I could have told my younger self.",
+     "inspo": "https://www.instagram.com/p/DGQrQ7LvWlV/"
+    },
+    {
+     "t": "Is it possible to get (insert dream result) with only (insert action) for only 1 day.",
+     "inspo": "https://www.instagram.com/p/DDTjr8rxAjO/"
+    },
+    {
+     "t": "I have no idea what I am doing at (insert place).",
+     "inspo": "https://www.instagram.com/p/DF-ubrfxnVV/"
+    },
+    {
+     "t": "I got (insert result) at (insert age) and (insert result) by (insert age) if you are scared about (insert result) this is for you.",
+     "inspo": "https://www.instagram.com/p/DF9aqV_JPlA/"
+    },
+    {
+     "t": "Is it possible to (insert action) successful (insert noun) for (insert noun) in just 1 hour?",
+     "inspo": "https://www.instagram.com/p/C9ARkyWMR8C/"
+    },
+    {
+     "t": "(insert year) - I think I am going to (insert goal).",
+     "inspo": "https://www.instagram.com/p/DDP5UpoR9Sl/"
+    },
+    {
+     "t": "So I bought this (insert noun) last week and quickly realized I have no idea how to (insert action).",
+     "inspo": "https://www.instagram.com/share/BAE6C2ZZ78"
+    },
+    {
+     "t": "X days/months/years ago I bought a (insert noun) as a (insert age) with a full-time (insert job).",
+     "inspo": "https://www.instagram.com/share/_tH1dbAEq"
+    },
+    {
+     "t": "We (insert action) over # of the most (insert adjective) (insert profession) and # responded.",
+     "inspo": "https://www.instagram.com/reel/DEOUKcLPUZe/?u"
+    },
+    {
+     "t": "I hate to say this but my wake up call wasn't as (insert scenario) no my first wake up call was (insert scenario).",
+     "inspo": "https://www.instagram.com/share/BAJjwss1-k"
+    },
+    {
+     "t": "Is it possible to get (insert dream result) without your daddy being the CEO of apple.",
+     "inspo": "https://www.instagram.com/share/_58N3lM2x"
+    },
+    {
+     "t": "If you're new to this channel let me catch you up.",
+     "inspo": "https://www.instagram.com/p/DFsxrUWI7EY/"
+    },
+    {
+     "t": "The worst part about being a (insert title) is I literally do not...",
+     "inspo": "https://www.instagram.com/p/DDV2GYxpnmu/"
+    },
+    {
+     "t": "Living in a (insert adjective) household has led me to literally having (insert bad result).",
+     "inspo": "https://www.instagram.com/p/DFqJbiIqCCH/"
+    },
+    {
+     "t": "Nothing could have prepared me for how it feels being in your (insert age group) and (insert situation).",
+     "inspo": "https://www.instagram.com/p/DCPdQiGoOoz/"
+    },
+    {
+     "t": "So apparently your frontal lobe does not develop fully until your age 25, so here are some things I have realized since it came in.",
+     "inspo": "https://www.instagram.com/p/DGllUMjIMY3/"
+    },
+    {
+     "t": "I tried a # hour (insert noun) routine, which is much harder than you think.",
+     "inspo": "https://www.instagram.com/p/DH8wOG0Ke0a/"
+    },
+    {
+     "t": "You think you're a (insert label)? Well let me introduce you to my life.",
+     "inspo": "https://www.instagram.com/p/DHoAC5HtwCn/"
+    },
+    {
+     "t": "My (insert person) and I tried a whole (insert time frame) without (insert action).",
+     "inspo": "https://www.instagram.com/p/DBwOrvcoKvI/"
+    },
+    {
+     "t": "(insert quote) the first time I heard this I was (insert action), and my (insert person) just dropped that line out of nowhere.",
+     "inspo": "https://www.instagram.com/p/DDAcNRXy2KD/"
+    },
+    {
+     "t": "Build a (insert noun) with me while I (insert action).",
+     "inspo": "https://www.instagram.com/p/DFESQ5bMLUy/"
+    },
+    {
+     "t": "I have had 0 (insert noun) in (insert time frame).",
+     "inspo": "https://www.instagram.com/p/DBuQULzybXD/"
+    },
+    {
+     "t": "It was until I build # of (insert noun) and completed over # of (insert noun) that I realized (insert action) is not really that complicated.",
+     "inspo": "https://www.instagram.com/p/DEd-dLWvcem/"
+    },
+    {
+     "t": "X days/months/years ago me and my (insert person)",
+     "inspo": "https://www.instagram.com/p/DICw6TgsuSk/"
+    },
+    {
+     "t": "bought (insert noun) for (insert price)."
+    },
+    {
+     "t": "I am (insert life event) in (insert time frame) and I just wrote a letter that I wish my (insert age) self would have read.",
+     "inspo": "https://www.instagram.com/p/DFf7WpdREbp/"
+    },
+    {
+     "t": "I am leaving my (insert salary) dream job at (insert company) to (insert action).",
+     "inspo": "https://www.instagram.com/p/DH542doMca8/"
+    },
+    {
+     "t": "This is day # of making fake (insert noun) for our dream clients until one of them starts working with us.",
+     "inspo": "https://www.instagram.com/p/DB587F_NYOD/"
+    },
+    {
+     "t": "X days/months/years ago I went extremely viral for (insert action).",
+     "inspo": "https://www.instagram.com/p/DDYV5gNJ9iq/"
+    },
+    {
+     "t": "Have you ever wondered why (insert noun) (insert adjective) is much better than (insert noun).",
+     "inspo": "https://www.instagram.com/p/DH2JoeSRvJq/"
+    },
+    {
+     "t": "For those of you who don't know I have been bootstrapping a (insert business type) to see how big I can scale it.",
+     "inspo": "https://www.instagram.com/p/C40yJ7BpdJD/"
+    },
+    {
+     "t": "When I told my (insert person) I was going to start doing this he/she thought it was the worst idea ever.",
+     "inspo": "https://www.instagram.com/p/DGhD18oBVds/"
+    },
+    {
+     "t": "These are dumb things I have done in (insert stage) of (insert action) for my (insert noun).",
+     "inspo": "https://www.instagram.com/p/DGwUdIEy0u_/"
+    },
+    {
+     "t": "This (insert noun) single handedly changed my career.",
+     "inspo": "https://www.instagram.com/p/DC9zT1dx5yT/"
+    },
+    {
+     "t": "Have you ever tried to (insert action) something that was supposed to look like this but ended up looking like this.",
+     "inspo": "https://www.instagram.com/p/DHo4Lj7sXlc/"
+    },
+    {
+     "t": "Hi my name is (insert name) and this was me (insert time frame) ago a (insert label) in (insert noun).",
+     "inspo": "https://www.instagram.com/p/DIO1bNruotJ/"
+    },
+    {
+     "t": "Day # of (insert action) until I (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DG3uAhCPeDB/"
+    },
+    {
+     "t": "I just (insert action) to make (insert noun).",
+     "inspo": "https://www.instagram.com/p/DHrtql8y1Mv/"
+    },
+    {
+     "t": "I (insert action) to every (insert person) in the world. Here is how many people responded.",
+     "inspo": "https://www.instagram.com/p/DCC-6Y7CZVm/"
+    },
+    {
+     "t": "What happens when you (insert action), (insert action), (insert action), etc.",
+     "inspo": "https://www.instagram.com/p/DCo8e3Xi-di/"
+    },
+    {
+     "t": "Ever since I was (insert adjective) my (insert person) made it very clear to me that he/she was (insert adjective) about certain aspects of (insert noun).",
+     "inspo": "https://www.instagram.com/p/CRZU6CDBcuY/"
+    },
+    {
+     "t": "One day you're gonna get dumped. Not by your girlfriend, not by your boyfriend, not by your fiance, not by your spouse. But by your (insert noun).",
+     "inspo": "https://www.instagram.com/p/DD3BkA3vaI9/"
+    },
+    {
+     "t": "I am (insert name) (insert age) you might know me from my (insert accomplishment), (insert accomplishment), or (insert accomplishment).",
+     "inspo": "https://www.instagram.com/p/DCN08rLTux3/"
+    },
+    {
+     "t": "I was today years old when I found out that if you have (insert trait), (insert noun) will look really (insert adjective) on you.",
+     "inspo": "https://www.instagram.com/p/DDu_J9ZytmA/"
+    },
+    {
+     "t": "People are shocked to hear that these are my natural (insert noun).",
+     "inspo": "https://www.instagram.com/p/DEvMF5Kzqz7/"
+    },
+    {
+     "t": "Have you ever noticed that some (insert noun) feel (insert description) while others feel (insert description).",
+     "inspo": "https://www.instagram.com/p/DIOy5C2A8sb/"
+    },
+    {
+     "t": "This video got # of views, with a lot of (insert adjective) feedback. Let's try it out and see if it makes a difference to my (insert noun).",
+     "inspo": "https://www.instagram.com/p/DFDQ99NuwNF/"
+    },
+    {
+     "t": "If you've ever come across one of my reels and thought (insert adjective) that woman/man has (insert adjective) (insert noun). But here's a little secret: my (insert noun) was not always like this.",
+     "inspo": "https://www.instagram.com/p/DFYqX_gz5iD/"
+    },
+    {
+     "t": "Welcome back to my (insert noun) series where I will be teaching you everything I know, no gatekeeping here.",
+     "inspo": "https://www.instagram.com/p/DGTx0R1zU1v/"
+    },
+    {
+     "t": "After (insert time period) of having (insert bad result) come get my (insert noun) done with me.",
+     "inspo": "https://www.instagram.com/p/DDf3qgvP54t/"
+    },
+    {
+     "t": "Hi I am (insert name) and I am a (insert negative label).",
+     "inspo": "https://www.instagram.com/p/DGCMTIdpcvQ/"
+    },
+    {
+     "t": "Here is how I lost a (insert time frame) of my life.",
+     "inspo": "https://www.instagram.com/p/DAQog1uPOrX/"
+    },
+    {
+     "t": "I feel really bad for saying this but sometimes you just need to (insert harsh truth).",
+     "inspo": "https://www.instagram.com/p/DE-3lwtPE1v/"
+    },
+    {
+     "t": "As you may know I have been (insert action) to (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DF-_e2MNx8u/"
+    },
+    {
+     "t": "I (insert action) almost everyday for a week and here is what happened.",
+     "inspo": "https://www.instagram.com/p/DCAJiSMPRyj/"
+    },
+    {
+     "t": "(insert action) everyday has literally changed my life. In",
+     "inspo": "https://www.instagram.com/p/DBuHW1Io1H2/"
+    },
+    {
+     "t": "particular helping me (insert dream result)."
+    },
+    {
+     "t": "I had this weird idea that if I added some (insert action), (insert action), (insert action), etc...",
+     "inspo": "https://www.instagram.com/p/C-lMnQ4pCIs/"
+    },
+    {
+     "t": "Did you know that if you combined (insert noun), (insert noun), (insert noun), etc...",
+     "inspo": "https://www.instagram.com/p/C_tMbf_p4-Q/"
+    },
+    {
+     "t": "When you're sad but then you remember you have (insert noun).",
+     "inspo": "https://www.instagram.com/p/DA1P8ANJxjv/"
+    },
+    {
+     "t": "I spent (insert price) on a (insert noun) here's all the (insert noun) I got.",
+     "inspo": "https://www.instagram.com/p/DHHHlXnpG-a/"
+    },
+    {
+     "t": "You know those days where it feels like (insert scenario) well today was that day for me.",
+     "inspo": "https://www.instagram.com/p/DHgZAkCRzQ7/"
+    },
+    {
+     "t": "I have (inset amount of thing), (insert amount of time), and a pipe dream to get ready for (insert event).",
+     "inspo": "https://www.instagram.com/p/DGLxdjvR3Se/"
+    },
+    {
+     "t": "So I was just (insert action) to do my (insert action) of the day when I saw that...",
+     "inspo": "https://www.instagram.com/p/DIbTyiMyVek/"
+    },
+    {
+     "t": "Welcome back to another episode of (insert series name) where I (insert action).",
+     "inspo": "https://www.instagram.com/p/DHrfrLyyevs/"
+    },
+    {
+     "t": "We are not even (insert time frame) into (insert year) and have gone from being a (insert before state) to (insert after state).",
+     "inspo": "https://www.instagram.com/p/DFzAPKqsRip/"
+    },
+    {
+     "t": "I (insert action) but I don't have (insert noun).",
+     "inspo": "https://www.instagram.com/p/DG3qeUpv--T/"
+    },
+    {
+     "t": "I worked (insert hours) in just (insert days) making all of this (insert noun) for my (insert noun).",
+     "inspo": "https://www.instagram.com/p/DGMTIk2s5Bq/"
+    },
+    {
+     "t": "If you told (insert age) me that I wouldn't be a (insert title) I would probably tell you to go screw yourself.",
+     "inspo": "https://www.instagram.com/p/DGPLfdUv5Zd/"
+    },
+    {
+     "t": "I (insert action) all of the (insert noun) you want with all the (insert adjective) that you need.",
+     "inspo": "https://www.instagram.com/p/DGd_iXpxGxe/"
+    },
+    {
+     "t": "Someone just (insert negative result) my business.",
+     "inspo": "https://www.instagram.com/p/DG3EbrsReCj/"
+    },
+    {
+     "t": "Can you please pack my (insert price) (insert noun) with me? Of course!",
+     "inspo": "https://www.instagram.com/p/DFM4apJSCnJ/"
+    },
+    {
+     "t": "The ultimate assembly video of my (insert huge metric) (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DG6zBv9xjKN/?igs"
+    },
+    {
+     "t": "I am on a journey to find the best (insert noun) for (insert target audience) and today we went to (insert",
+     "inspo": "https://www.instagram.com/reel/DF0gUSRPywO/?igsh=dzYxc2I0amw2OHhr"
+    },
+    {
+     "t": "location)."
+    },
+    {
+     "t": "Here's how I made a wireless (insert noun) that is valued at (insert price).",
+     "inspo": "https://www.instagram.com/p/DHgznKnCq0U/"
+    },
+    {
+     "t": "We pretty much (insert action) our entire (insert noun) into (insert noun).",
+     "inspo": "https://www.instagram.com/p/DC-CO9QTF3R/"
+    },
+    {
+     "t": "X days/weeks/months/years ago I purchased (insert price) (insert noun) as a (insert label) with only a (insert price) deposit.",
+     "inspo": "https://www.instagram.com/p/DHatudoNK8S/"
+    },
+    {
+     "t": "For our entire # year relationship my (insert person) has been hiding something pretty important from me.",
+     "inspo": "https://www.instagram.com/p/DHsfGj6TGeA/"
+    },
+    {
+     "t": "I always had the biggest dream of (insert dream).",
+     "inspo": "https://www.instagram.com/kelseypoulter/reel/DHo"
+    },
+    {
+     "t": "(Insert noun) is cringe right now but let me tell you what a game changer it was for me.",
+     "inspo": "https://www.instagram.com/p/DCmBEffyaPC/"
+    },
+    {
+     "t": "Hey everyone I am (insert name) I am (insert age) and I am starting a (insert business) from scratch.",
+     "inspo": "https://www.instagram.com/p/DDEBm2jOYMG/"
+    },
+    {
+     "t": "I didn't realize how bad I lost myself.",
+     "inspo": "https://www.instagram.com/p/DIU81u_pdBM/"
+    },
+    {
+     "t": "I just left my (insert salary) a year new grad job, and now I am just a disappointment.",
+     "inspo": "https://www.instagram.com/p/DIWt7j-O40r/"
+    },
+    {
+     "t": "Me and my (insert person) are supposed to be (insert action), but instead we (insert action).",
+     "inspo": "https://www.instagram.com/p/DHjhY8Vx2bw/"
+    },
+    {
+     "t": "(insert year) (insert occurrence).",
+     "inspo": "https://www.instagram.com/ultimateivyleagueguide/reel/DBv1NuKOF7u/"
+    },
+    {
+     "t": "I think I got (insert verb).",
+     "inspo": "https://www.instagram.com/p/DGN51kGIU51/"
+    },
+    {
+     "t": "My (insert person) wanted a (insert noun) for (insert event) so I said thanks for the suggestion but that’s not my vibe and made them (insert noun) instead.",
+     "inspo": "https://www.instagram.com/p/DCmRfypJw93/"
+    },
+    {
+     "t": "I’ve (insert verb) this almost every single day of my entire life.",
+     "inspo": "https://www.instagram.com/p/DGygqjJSIXS/"
+    },
+    {
+     "t": "Buying things I don’t need because I have adult money.",
+     "inspo": "https://www.instagram.com/p/DFJZaQsS7f6/"
+    },
+    {
+     "t": "A fun fact about my (insert person) (insert name) is.",
+     "inspo": "https://www.instagram.com/p/DIXslTXRPiZ/"
+    },
+    {
+     "t": "My entire life I grew up (insert adjective) and (insert adjective) it was just my (insert person) raising the # of",
+     "inspo": "https://www.instagram.com/p/DI68Z2axGjl/"
+    },
+    {
+     "t": "I spent an entire (insert time) (insert verb) but was it a waste of time?",
+     "inspo": "https://www.instagram.com/p/DExfsiBu1mI/"
+    },
+    {
+     "t": "I am about to go on the biggest bender of my entire life!",
+     "inspo": "https://www.instagram.com/p/DI4JR8TOMdS/"
+    },
+    {
+     "t": "I think I am getting (insert verb) today.",
+     "inspo": "https://www.instagram.com/p/DIyy31iILqd/"
+    },
+    {
+     "t": "Welcome back to me (insert verb) my (insert person) (insert noun).",
+     "inspo": "https://www.instagram.com/p/DIwpRgJJQPs/"
+    },
+    {
+     "t": "I always wondered what it was like to (insert action).",
+     "inspo": "https://www.instagram.com/p/DI1FPNwOoAk/"
+    },
+    {
+     "t": "So (insert time frame) ago me and my (insert person) had a little too much fun.",
+     "inspo": "https://www.instagram.com/p/DGg5Lz2SN0T/"
+    },
+    {
+     "t": "Selling (insert noun) at (insert location) has made me more money than my (insert person/title) and today I am going to be investing that money into (insert noun).",
+     "inspo": "https://www.instagram.com/p/DINf-krxetg/"
+    },
+    {
+     "t": "Welcome back to day #, where I (insert verb) a (insert noun) everyday until I am (insert adjective)",
+     "inspo": "https://www.instagram.com/p/DFGbEQTziGB/"
+    },
+    {
+     "t": "(Insert person), (Insert person), or that one (Insert person) we just don’t have (insert title) like we did back then.",
+     "inspo": "https://www.instagram.com/p/DG24V2LOxBj/"
+    },
+    {
+     "t": "Day # of trying to (insert action) all year.",
+     "inspo": "https://www.instagram.com/p/DEOoZX_xFLz/"
+    },
+    {
+     "t": "This was the (insert noun) that changed my life forever.",
+     "inspo": "https://www.instagram.com/p/DHm-oK2sa90/"
+    },
+    {
+     "t": "Over # of you saw this video.",
+     "inspo": "https://www.instagram.com/p/DF8rBLCP4SG/"
+    },
+    {
+     "t": "Today I woke up and realized (insert realization).",
+     "inspo": "https://www.instagram.com/p/DH-K4dER2wd/"
+    },
+    {
+     "t": "I am (insert verb) a (insert noun), on my (insert noun).",
+     "inspo": "https://www.instagram.com/p/DIz0whmxWk5/"
+    },
+    {
+     "t": "Remember that time you were (insert adjective) so you (insert action) but the moment (insert person) (insert verb) you (insert action).",
+     "inspo": "https://www.instagram.com/p/DImOQx6TGCo/"
+    },
+    {
+     "t": "Okay real talk, I wasn't always this (insert adjective).",
+     "inspo": "https://www.instagram.com/p/DIgzMCWuK1l/"
+    },
+    {
+     "t": "Is it possible to stop (insert pain point) and (insert dream result) in (insert time frame) even if you’re in",
+     "inspo": "https://www.instagram.com/p/DIH7JjItEK0/"
+    },
+    {
+     "t": "(insert noun) and all of your (insert person) think getting (insert verb) is (insert trait)."
+    },
+    {
+     "t": "(insert question) I hate this question.",
+     "inspo": "https://www.instagram.com/p/DIwy5TCT0SN/"
+    },
+    {
+     "t": "Last year I (insert verb) (insert noun) for (insert $).",
+     "inspo": "https://www.instagram.com/p/DICMQXWOize/"
+    },
+    {
+     "t": "Let’s make (insert #) (insert noun).",
+     "inspo": "https://www.instagram.com/p/DFRdOhxMQ9H/"
+    },
+    {
+     "t": "I had just (insert time) to (insert verb) (insert #) of (insert noun) for a (insert person). And you have until the end of the video to guess who they are for.",
+     "inspo": "https://www.instagram.com/p/C6O91GDLbUc/"
+    },
+    {
+     "t": "I only have (insert time) to finish over (insert number) of (insert noun) orders, including (insert number) of (insert noun), (insert number) of (insert noun), (insert number) of (insert noun), and (insert noun).",
+     "inspo": "https://www.instagram.com/p/C7CMet3rNJG/"
+    },
+    {
+     "t": "I (insert verb) (insert number) (insert noun) and I had to throw (insert number) of them away.",
+     "inspo": "https://www.instagram.com/p/DGGicrYRhyi/"
+    },
+    {
+     "t": "Have you ever seen (insert #) (insert noun) in one place?",
+     "inspo": "https://www.instagram.com/p/DH2RXm7RTGT/"
+    },
+    {
+     "t": "I have a confession. I have no problem (insert verb) for my (insert noun) but it’s the process of actually (insert noun) that feels so (insert adjective).",
+     "inspo": "https://www.instagram.com/p/DBrEouTxlUk/"
+    },
+    {
+     "t": "I am (insert age) and I have an identity crisis.",
+     "inspo": "https://www.instagram.com/p/DBtZYwby3Nx/"
+    },
+    {
+     "t": "I have been a (insert title) for # years of my life I started when I was # years old working at (insert location/place) in (insert location).",
+     "inspo": "https://www.instagram.com/p/DIo_nLOz7p1/"
+    },
+    {
+     "t": "When I was growing up one (insert noun) I always (insert verb) with my (insert person) was (insert noun).",
+     "inspo": "https://www.instagram.com/p/DIv7DnJRg42/"
+    },
+    {
+     "t": "Once upon a time we bought a (insert noun) on (insert noun)",
+     "inspo": "https://www.instagram.com/p/DIgryegxxsB/"
+    },
+    {
+     "t": "If I want my (insert person) to be (insert dream result one day) that means I got to (insert action) now.",
+     "inspo": "https://www.instagram.com/p/DIW2ZlcvlaG/"
+    },
+    {
+     "t": "Hi I am (insert name) and I have been secretly (insert action) for # years.",
+     "inspo": "https://www.instagram.com/p/DIz_U_1NY5J/"
+    },
+    {
+     "t": "Can you name something more terrifying than a (insert person) with a (insert noun).",
+     "inspo": "https://www.instagram.com/p/DH8UvF7NWHN/"
+    },
+    {
+     "t": "# months/years ago my friends and I started a (insert business). And it turned out to be the biggest (insert result).",
+     "inspo": "https://www.instagram.com/p/DHHB_GOy09_/"
+    },
+    {
+     "t": "This is the ultimate assembly video of my (insert noun).",
+     "inspo": "https://www.instagram.com/p/DG6zBv9xjKN/"
+    },
+    {
+     "t": "So (insert time) ago my (insert person) and I bought a (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DImqKRqy4xr/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFl"
+    },
+    {
+     "t": "I am on a journey to find the best (insert noun) for (insert person) and today we (insert action).",
+     "inspo": "https://www.instagram.com/p/DF0gUSRPywO/"
+    },
+    {
+     "t": "This week I tried to see if I could (insert result) for all of my (insert noun) just by (insert action) the night before.",
+     "inspo": "https://www.instagram.com/reel/DEIFRU_vg3e/?igsh=MXh6amc4enR3NGY3MA=="
+    },
+    {
+     "t": "In (insert year) I started (insert action) and I gave my life to (insert person).",
+     "inspo": "https://www.instagram.com/reel/DEgeFb_Oj9J/?igsh=bjRnZWxjcTVzcm84"
+    },
+    {
+     "t": "I lied to the (insert person) who (insert action).",
+     "inspo": "https://www.instagram.com/p/DExR-xeiVfp/"
+    },
+    {
+     "t": "Something I never thought I would have on my bingo card as a (insert title) was...",
+     "inspo": "https://www.instagram.com/p/DIaBg2ySrJP/"
+    },
+    {
+     "t": "I had to spend (insert &) on this free (insert noun) before it even started.",
+     "inspo": "https://www.instagram.com/p/DI_btRGiv_A/"
+    },
+    {
+     "t": "I just left my 9-5 corporate job to start my (insert business.",
+     "inspo": "https://www.instagram.com/p/DFVkgfAPimi/"
+    },
+    {
+     "t": "I feel like # years ago I had my life together as a (insert title) but just slowly over time things have shifted.",
+     "inspo": "https://www.instagram.com/p/DF8XdbERfjy/"
+    },
+    {
+     "t": "(insert year) I met my (insert person) when working at (insert job).",
+     "inspo": "https://www.instagram.com/p/DHrK16iM1-B/"
+    },
+    {
+     "t": "My house has this weird (insert trait) and it’s haunted me ever since I first toured.",
+     "inspo": "https://www.instagram.com/p/DI38P5ANOa1/"
+    },
+    {
+     "t": "My (insert person) and I moved in together and ended up losing (insert $).",
+     "inspo": "https://www.instagram.com/reel/DG-uLBeuoQR/?igsh=MWwzNjBxbjJyNmthbg=="
+    },
+    {
+     "t": "X years ago we decided we wanted to know exactly where our (insert noun) was coming from.",
+     "inspo": "https://www.instagram.com/reel/DGly7tKRY0I/?igsh=MXF0NWp1Y3Rhbnk3NQ=="
+    },
+    {
+     "t": "I made (insert $) doing (insert side hustle) as a side hustle.",
+     "inspo": "https://www.instagram.com/reel/DI1s4r7pwHv/?igsh=MXN6dGU0aTRnNTZt"
+    },
+    {
+     "t": "I have no intention of...",
+     "inspo": "https://www.instagram.com/reel/DImh0cbigz"
+    },
+    {
+     "t": "Growing up my parents used to get upset when I (insert action), (insert action), or (insert action) they would get frustrated.",
+     "inspo": "https://www.instagram.com/reel/DD25g3ayYbg/?igsh=MWV1NTZ5YnplZDRtcw=="
+    },
+    {
+     "t": "Hi my name is (insert name) and this is my home.",
+     "inspo": "https://www.instagram.com/reel/DDDvhNoOKLU/?igsh=OHVvMjFxeXM0eTQy"
+    },
+    {
+     "t": "This is how much (insert adjective) (insert noun) cost me in (insert location) and a (insert age) (insert occupation).",
+     "inspo": "https://www.instagram.com/reel/DHYDpXxzF1U/?igsh=MTVkMTdiNDA4ZTZ5ZA=="
+    },
+    {
+     "t": "Nearly # years/months ago today I packed my bags and left for (insert location), thinking I would only be gone for (insert time).",
+     "inspo": "https://www.instagram.com/reel/DEadcffulgR/?igsh=NmxmNGdteWZ1M3Fz"
+    },
+    {
+     "t": "I am attempting to be the first person to (insert goal), day #.",
+     "inspo": "https://www.instagram.com/reel/DB0ogikvRjL/?igsh=MW16d2lyOWd6OXNjeg=="
+    },
+    {
+     "t": "When we first moved to the (insert location), my (insert person) bought a (insert noun) in (insert location).",
+     "inspo": "https://www.instagram.com/reel/DINcg69x3zC/?igsh=NzdpZzI0eW02YTNq"
+    },
+    {
+     "t": "My (insert person) told me he/she wanted a (insert noun) and instead of waiting around I decided to build it right now.",
+     "inspo": "https://www.instagram.com/reel/DD5GjKvx7d_/?igsh=dHh2bjJiczJ5b3pp"
+    },
+    {
+     "t": "My parents had # sons/daughters/kids thiers me, my (insert person), and (insert person).",
+     "inspo": "https://www.instagram.com/reel/DHIm7I7TAOU/?igsh=cnZlaGtkZWI3MXRk"
+    },
+    {
+     "t": "(insert time) I bought a (insert adjective) (insert noun) because it’s cheaper than a (insert adjective) (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DFA-_6rSp7Q/?igsh=OTFmZWR0N3pxeW8w"
+    },
+    {
+     "t": "Did you know that if you wake up at (insert time), and (insert action)...",
+     "inspo": "https://www.instagram.com/reel/DHCAe7lTiGn/?igsh=c2Z0ZXJxN2w0emFt"
+    },
+    {
+     "t": "I already know I am going to get a bunch of hate for this but the (insert noun) is getting taken out today.",
+     "inspo": "https://www.instagram.com/reel/DGErAlDujW_/?igsh=ejJkNzY3Z3hxaTl4"
+    },
+    {
+     "t": "People know me for nearly losing (insert noun) and dying in (insert location).",
+     "inspo": "https://www.instagram.com/reel/DCvyp8lqoSU/?igsh=a3psNnJvcWtrcnly"
+    },
+    {
+     "t": "I am going to do it, i’m going to flip this... house.",
+     "inspo": "https://www.instagram.com/reel/DGidAKiuEpN/?igsh=dWVkeDZkZmJ6dGEz"
+    },
+    {
+     "t": "Dude, it’s day #. And I almost went (insert result).",
+     "inspo": "https://www.instagram.com/reel/DDfST-vi3Vj/?igsh=N2V1ZmdpeDVpZ3Fl"
+    },
+    {
+     "t": "My (insert person) lives (insert exact number of miles) away from my house.",
+     "inspo": "https://www.instagram.com/reel/DJAO6ULRkvZ/?igsh=MTN6eW1naTRyOGppbQ=="
+    },
+    {
+     "t": "Why am I (insert action) at # months pregnant?",
+     "inspo": "https://www.instagram.com/reel/DCU89MNOr9z/?igsh=MThnZ2dhdTNpYXBmcw=="
+    },
+    {
+     "t": "Last year for (insert holiday) we (insert action).",
+     "inspo": "https://www.instagram.com/reel/DDN6gx5NDIH/?igsh=MXJ1b2ZmMzhnd3R0aw=="
+    },
+    {
+     "t": "We spent all day (insert action), burning through (insert metric) of (insert noun), and now I am having a fully blown (insert noun) choice crisis.",
+     "inspo": "https://www.instagram.com/reel/DIN67zVzrrX/?igsh=MWpzYnluMmNranJhMQ=="
+    },
+    {
+     "t": "Day # of my (insert persons) room makeover. Which I kind of took to the extreme but let’s start from the beginning.",
+     "inspo": "https://www.instagram.com/reel/DCuMERyPVD4/?igsh=Ynk1NndwZXA4aDdy"
+    },
+    {
+     "t": "Every year we make the questionable decision of (insert decision).",
+     "inspo": "https://www.instagram.com/reel/DD1w5dTqaWa/?igsh=MWMyc3huc21kaHR3bg=="
+    },
+    {
+     "t": "This is what I (insert action) in a day as someone who is trying to (insert action) less and (insert action) more.",
+     "inspo": "https://www.instagram.com/reel/DEqcQsap3cm/?igsh=OXRkcHN3Y3p5dGVx"
+    },
+    {
+     "t": "I have been (insert title) for (insert time) now, and I have gained (insert #) of followers just by sharing (insert content type).",
+     "inspo": "https://www.instagram.com/reel/DESlFyRSaeC/?igsh=MWxyNHowa2R2OTY0Mg=="
+    },
+    {
+     "t": "My (insert person) hasn't (insert action) in over # years.",
+     "inspo": "https://www.instagram.com/reel/DItpYikupRg/?igsh=b2tnenZid2pnN21j"
+    },
+    {
+     "t": "# years ago my (insert person) and I started (insert action).",
+     "inspo": "https://www.instagram.com/reel/DI5lkjpPfMn/?igsh=eXNzaWZmb3VjcGFw"
+    },
+    {
+     "t": "I have a problem. Which is that my (insert noun) it (insert pain point) and (insert pain point). So i’m going to build my own (insert noun) that has (insert benefit).",
+     "inspo": "https://www.instagram.com/reel/DI6qlyqJ9WP/?igsh=N2szbnhja2o0ZWtu"
+    },
+    {
+     "t": "This week in fatherhood/motherhood I am please to report that I (insert result).",
+     "inspo": "https://www.instagram.com/reel/DF3nqffSL7r/?igsh=MXdzMTk3bnQxOWwyeA=="
+    },
+    {
+     "t": "Some say the strongest bond is between (insert person) and his/her (insert person).",
+     "inspo": "https://www.instagram.com/reel/DF9uy9DzyJW/?igsh=MTMwc2EzeWk2YmdudQ=="
+    },
+    {
+     "t": "Hi i’m (insert name) and I am a (insert title), this is my (insert person) and he/she loves (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DGO2HGtOu-C/?igsh=MXAyZ2tzbWJyMW12Mw=="
+    },
+    {
+     "t": "What is this massive stack of (insert noun) that I am holding in my hand, well it is the (insert noun) for the (insert number) of (insert noun) I have done this year.",
+     "inspo": "https://www.instagram.com/reel/DDiXCKmurWf/?igsh=MTJiN2N1MGtvbnd0NQ=="
+    },
+    {
+     "t": "I (insert traumatic event) at (insert age) but it’s what happened after that, that actually changed my life.",
+     "inspo": "https://www.instagram.com/reel/DFGfX6NP6Pn/?igsh=bGlrYTZmNXhqenAy"
+    },
+    {
+     "t": "I was walking past this (insert store) when I say they had (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DGwAia_yWQT/?igsh=MWZjaXcxcXFlczZ3aA=="
+    },
+    {
+     "t": "Fourtnely my (insert person) and I have a tendency to be a little bit impulsive.",
+     "inspo": "https://www.instagram.com/reel/DGNL0Buyid_/?igsh=ZGl5YmZ4bTJjdXNy"
+    },
+    {
+     "t": "Yesterday I (insert action) in (insert hours) and (insert minutes).",
+     "inspo": "https://www.instagram.com/p/DJAIpU1N7b0/"
+    },
+    {
+     "t": "Would you buy a house with no (insert noun), well my (insert person) did!",
+     "inspo": "https://www.instagram.com/p/DDxL49LJwSV/"
+    },
+    {
+     "t": "How long does it take to catch (insert high number) of (insert noun)?",
+     "inspo": "https://www.instagram.com/p/DIIU8EuRq_H/"
+    },
+    {
+     "t": "We got an insane deal on our (insert noun) a year ago because it needed to be (insert action).",
+     "inspo": "https://www.instagram.com/reel/DHO0BEavIkr/?igsh=MWRhem4yYzA1Y2ExNw=="
+    },
+    {
+     "t": "There is a man/woman that comments on every single video I upload.",
+     "inspo": "https://www.instagram.com/reel/DGc_8U7i-yF/?igsh=eDhpcG9rbGtrbzg4"
+    },
+    {
+     "t": "Buying (insert noun) that need a lot of work, can work out in your favor.",
+     "inspo": "https://www.instagram.com/reel/DCtwyViukxT/?igsh=emQxcTF1NGx5b2Zi"
+    },
+    {
+     "t": "In # days I am selling my (insert noun) and moving out of the country.",
+     "inspo": "https://www.instagram.com/reel/DCimp5XxA7o/?igsh=MW9qc2hjZHRnMmZyZQ=="
+    },
+    {
+     "t": "I think of my (insert noun) as my own personal (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DHWAUjrROF4/?igsh=MWthZzBuMnVsZ3FzbA=="
+    },
+    {
+     "t": "It’s been (insert time) since I bought my dream (insert noun), and I want to take you through what the last (insert time) has been like.",
+     "inspo": "https://www.instagram.com/reel/DFlD6AYyyHm/?igsh=em1hbXI2enF1MTBm"
+    },
+    {
+     "t": "(insert $) home (insert bad result) in just # time/months.",
+     "inspo": "https://www.instagram.com/reel/DGKGa06O7a_/?igsh=bHdsa2lobXNxMmth"
+    },
+    {
+     "t": "Come with me to (insert action) the (insert title) didn't (insert action).",
+     "inspo": "https://www.instagram.com/reel/DEydm_GP0B8/?igsh=MWY1OTBpMmd0MXk2dg=="
+    },
+    {
+     "t": "I am revmong all my (insert noun) friendly upgrades before we (insert action). Today we are removing (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DAXBKELOkLP/?igsh=MmloOHc1bXM5cHhh"
+    },
+    {
+     "t": "Let’s try to unclog a (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DGUOKrcRFKT/?igsh=MXBjZWFrZGs3Mzl6dA=="
+    },
+    {
+     "t": "This is what my morning looks like while (insert situation).",
+     "inspo": "https://www.instagram.com/reel/DExrL91JUcS/?igsh=MWN6anA2dnhhamoyZg=="
+    },
+    {
+     "t": "Last night at around (insert time) (insert person) began textbook stage one (insert scenario).",
+     "inspo": "https://www.instagram.com/reel/DGludzMRqVt/?igsh=MWRpMmNqY21xYmtpOA=="
+    },
+    {
+     "t": "After many years of total neglect my basement is finally getting much needed TLC.",
+     "inspo": "https://www.instagram.com/reel/DFTWF7opT4B/?igsh=MTc1eG54cHkzdzhlNw=="
+    },
+    {
+     "t": "How (insert action) ended with a (insert person) at my house telling me how lucky we are that (insert accident) didn't happen.",
+     "inspo": "https://www.instagram.com/reel/DG6_U-JxKtt/?igsh=am9wbnJ4b2JjMjcx"
+    },
+    {
+     "t": "Customer called me up because they had (insert situation) and wanted it (insert result) immediately.",
+     "inspo": "https://www.instagram.com/reel/DEOTavZx5TX/?igsh=MTRkN3AyaDNlaTB0eg=="
+    },
+    {
+     "t": "While my kids were taking a nap I went to (insert action) when I realized (insert realization).",
+     "inspo": "https://www.instagram.com/reel/DE3A6-up1Nd/?igsh=cHRuZWs4eW9qbmw0"
+    },
+    {
+     "t": "My one goal this year was to showcase just how interesting (insert noun) is.",
+     "inspo": "https://www.instagram.com/reel/DEDVhdrSfbP/?igsh=NDVha25oZ2V2M2c2"
+    },
+    {
+     "t": "I don’t usually cry, but yesterday I did. And it wasn’t because of (insert reason).",
+     "inspo": "https://www.instagram.com/reel/DBWgXXAvUh3/?igsh=MXdpcHgxdGlodXVrZw=="
+    },
+    {
+     "t": "You know when I started making (insert noun) I should have known this day would come.",
+     "inspo": "https://www.instagram.com/reel/DJANvPCTbH_/?igsh=MTJrYnFsZWVuY2w4eg=="
+    },
+    {
+     "t": "I got a (insert noun) and it did not turn out to be what I expected.",
+     "inspo": "https://www.instagram.com/reel/DHCVNTcy1NM/?igsh=ajFvdjNodHhwNDZ5"
+    },
+    {
+     "t": "About a (insert time) ago I got in trouble for having too many (insert nouns).",
+     "inspo": "https://www.instagram.com/reel/DB9kycqyic8/?igsh=b3EyYWY3bHFnenp2"
+    },
+    {
+     "t": "I baited this (insert google rating) (insert title) with this (insert noun) in excellent condition to see if they would rip me off.",
+     "inspo": "https://www.instagram.com/reel/DDLA77-SKTM/?igsh=NGg4aGJmZmU5ODJ2"
+    },
+    {
+     "t": "I took my (insert person) to (insert location) to try this (insert noun) and it actually caught something.",
+     "inspo": "https://www.instagram.com/reel/DFG8vSONo9f/?igsh=MWUxdWx5eXJpeThmbA=="
+    },
+    {
+     "t": "I opened up a (insert business/store) in the middle of (insert location) and I can’t believe how much money I made.",
+     "inspo": "https://www.instagram.com/reel/DDr63MGOLsK/?igsh=MTZxanR2MjdobzJvNw=="
+    },
+    {
+     "t": "I took a (insert hour) and (insert minute) (insert noun) to (insert location) and here’s how it went.",
+     "inspo": "https://www.instagram.com/reel/DCke9dGx-7G/?igsh=MXZqMmZkMTJ4dG1ydQ=="
+    },
+    {
+     "t": "(insert verb) (insert noun), (insert action), and don’t",
+     "inspo": "https://www.instagram.com/reel/DGOH0THO"
+    },
+    {
+     "t": "(insert result). Welcome to (insert event)."
+    },
+    {
+     "t": "This is life as a (insert noun) addict part (insert #).",
+     "inspo": "https://www.instagram.com/reel/DCno0FUObFN/?igsh=Mm1seHZxMWpnMm5o"
+    },
+    {
+     "t": "Welcome back to the journey of how I got (insert result).",
+     "inspo": "https://www.instagram.com/reel/DFvWgldxb80/?igsh=enZpOWhjaWpicjRm"
+    },
+    {
+     "t": "Come take a (insert noun) with me that I did not (insert action) for at all.",
+     "inspo": "https://www.instagram.com/reel/DEArdkWRoI3/?igsh=MThiaXZ2dnBhdjR0cQ=="
+    },
+    {
+     "t": "It’s been (insert time) since I have seen myself with (insert feature) and that’s all about to change.",
+     "inspo": "https://www.instagram.com/reel/C48sQQpI5aS/?igsh=MTIzNGduZmEzYzRudA=="
+    },
+    {
+     "t": "This was me when I was (insert pain point), (insert pain point), and (insert pain point).",
+     "inspo": "https://www.instagram.com/reel/C5TmBcrrTxF/?igsh=MTlveW5uOWU5aW9wbg=="
+    },
+    {
+     "t": "From being (insert state), to (insert state), back to (insert state), to (insert state), to now being (insert current state) in (insert time) I have built tons of knowledge when it comes to (insert result).",
+     "inspo": "https://www.instagram.com/reel/C8Zs6wqx2bi/?igsh=ZzU5MHI2NGFzeGxj"
+    },
+    {
+     "t": "I have (insert event) in (insert time) and I have not started (insert action). And if I don’t do well I have to (insert consequence).",
+     "inspo": "https://www.instagram.com/reel/DDubxvxpHc1/?igsh=OWc0cXpuZmx6NG1h"
+    },
+    {
+     "t": "Today I am eating like (insert person) for the full day and I am going to see how much weight I gain by the end of the day.",
+     "inspo": "https://www.instagram.com/reel/DIohXabuCQd/?igsh=MTlsNWhhcjhrZzl4cg=="
+    },
+    {
+     "t": "(insert time ago) my (insert person) (insert action) when my (insert person) passed away.",
+     "inspo": "https://www.instagram.com/reel/DEpFrpHRKBN/?igsh=eDhxa2hibWllMGE4"
+    },
+    {
+     "t": "(insert time) I started accepting the choice to (insert drastic change).",
+     "inspo": "https://www.instagram.com/reel/DHrVRsRyA1t/?igsh=MXU0MTF6dXRpNndsbA=="
+    },
+    {
+     "t": "2 years, no (insert noun), and today’s the first time I get to use (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DHlvQJEpYK1/?igsh=MTgxcXRpNWlrc2Qzcg=="
+    },
+    {
+     "t": "Does this stuff actually work?",
+     "inspo": "https://www.instagram.com/reel/DHrP6IqyOPT/?igsh=MW5iMWQ1NWRjN3lvbA=="
+    },
+    {
+     "t": "I gained (insert pounds/kilos) during (insert life event).",
+     "inspo": "https://www.instagram.com/reel/DG1ZicxMEJo/?igsh=aHZpN2kzamxibXI1"
+    },
+    {
+     "t": "I am letting (insert business type) companies, control my (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DBUGNe5Pn5g/?igsh=aWNqYnEzYnphcHBx"
+    },
+    {
+     "t": "So I am (insert age) and I work nights at (insert store)",
+     "inspo": "https://www.instagram.com/reel/DIW6N1gto6"
+    },
+    {
+     "t": "that’s the dream life right?"
+    },
+    {
+     "t": "So it’s been a week and I am already on (insert number) of followers.",
+     "inspo": "https://www.instagram.com/reel/DI6pGLUN66W/?igsh=eWJmMTU4eW9jZ21j"
+    },
+    {
+     "t": "So when I was (insert age) I started taking (insert noun) and at (insert age) I had to (insert action).",
+     "inspo": "https://www.instagram.com/reel/DC2Mg4ON1m0/?igsh=N2R6aW10MHo5NTA4"
+    },
+    {
+     "t": "I used to always be the guy that had a (insert condition), (insert condition), and always struggled with (insert condition).",
+     "inspo": "https://www.instagram.com/reel/DHtlcflN9uQ/?igsh=MXRweTBia2tnZG1vMg=="
+    },
+    {
+     "t": "My (insert person) takes me to the doctor, because I am (insert age) and already (insert action).",
+     "inspo": "https://www.instagram.com/reel/DF-i8pixfba/?igsh=MWtpcTh4eXBwc2Z1Nw=="
+    },
+    {
+     "t": "It has come to my attention that some of you guys think I am actually (insert result) when I do (insert content type).",
+     "inspo": "https://www.instagram.com/reel/DGrDjgDuxt0/?igsh=Yzkxb3U5ODBjaWM3"
+    },
+    {
+     "t": "A little over (insert time) ago I posted a video about the benefits of (insert action).",
+     "inspo": "https://www.instagram.com/reel/DG8iDwOuA6R/?igsh=MXhiM3IyYXRycHZyYw=="
+    },
+    {
+     "t": "I did (insert action) everyday for one year, and here’s what's different.",
+     "inspo": "https://www.instagram.com/reel/DAMm_LMsAxL/?igsh=MTgyZWpwNG05ZHV1dA=="
+    },
+    {
+     "t": "I can confidently say the only reason I can (insert verb) (insert metric) is simply because of the way I choose to (insert verb).",
+     "inspo": "https://www.instagram.com/reel/C_rB-Ntuhe8/?igsh=MWhsazBneHVldG1hcA=="
+    },
+    {
+     "t": "# days ago I quit (insert noun) as a (insert age) (insert title), and started (insert noun) for literally one reason.",
+     "inspo": "https://www.instagram.com/reel/DIfR8HKN1S-/?igsh=MXpnd2llaDN3aGE2"
+    },
+    {
+     "t": "A competitor showed up at my job trying to get me fired.",
+     "inspo": "https://www.instagram.com/reel/DCAp43wtIxP/?igsh=MWZpYzJiaGxnNTFodw=="
+    },
+    {
+     "t": "I damaged a customer's property and here’s how I handled it.",
+     "inspo": "https://www.instagram.com/reel/DI8xeTdOCGp/?igsh=d3NoMjRtcmxndmh2"
+    },
+    {
+     "t": "A customer (insert result) and tried to avoid paying.",
+     "inspo": "https://www.instagram.com/reel/DHorGhlyi3x/?igsh=MXRjbnhxODgxcmF6aw=="
+    },
+    {
+     "t": "I was harassed by (insert noun) so I had to do this.",
+     "inspo": "https://www.instagram.com/reel/DHZvMput7H8/?igsh=OXlxMmZmcmZzZnc3"
+    },
+    {
+     "t": "Alright this is officially day #1, trying to make (insert $) a month with (insert business).",
+     "inspo": "https://www.instagram.com/reel/DGYg6fDxohE/?igsh=ajIyZzE1ZnBmZWJn"
+    },
+    {
+     "t": "I am a retired (insert title) who now owns a (insert business). So come with me to collect the quarters.",
+     "inspo": "https://www.instagram.com/reel/DEz4JQYvuSr/?igsh=M2Z1c3Jpd3lrMjJz"
+    },
+    {
+     "t": "Did you know you can start your own (insert business ) from home without (insert pain point), (insert pain point), and (insert pain point).",
+     "inspo": "https://www.instagram.com/reel/DGv9SwVysky/?igsh=emp3bnJ6c3c2aWQx"
+    },
+    {
+     "t": "I would like to welcome you to my (insert location).",
+     "inspo": "https://www.instagram.com/reel/DDqPDWny-9a/?igsh=aDczYzE0M200NGRx"
+    },
+    {
+     "t": "Let me show yall how to make (insert $) per day, but installing a simple (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DCZnnxFx-IX/?igsh=MWdxdml5MXQxb3FzYw=="
+    },
+    {
+     "t": "Have you ever thought about starting your own (insert business)?",
+     "inspo": "https://www.instagram.com/reel/DG4fj2xxD5n/?igsh=OGR0ajlhNnBhbnF6"
+    },
+    {
+     "t": "Day # of trying a new hobby to recover from burnout.",
+     "inspo": "https://www.instagram.com/p/DJDLxItzPJV/"
+    },
+    {
+     "t": "My (insert noun) made me (insert $) last month, and what's crazy about this is I used no money to start this business.",
+     "inspo": "https://www.instagram.com/reel/DIotrpKRU6x/?igsh=MTJxaHp1c3lzcjEzMA=="
+    },
+    {
+     "t": "Make (insert noun) and (insert noun) with me from my online (insert business) and a (insert label).",
+     "inspo": "https://www.instagram.com/reel/DGW779fM0nD/?igsh=OTJxZnA0dXBobW4="
+    },
+    {
+     "t": "Hi i'm (insert name) a (insert #) generation (insert title) who shares tips about (insert niche) and (insert result).",
+     "inspo": "https://www.instagram.com/reel/DFdu6ZHxg5i/?igsh=MWU2dmJ2OWw1MHppNw=="
+    },
+    {
+     "t": "Starting a (insert business) at (insert age).",
+     "inspo": "https://www.instagram.com/reel/DEBDyQLTOyO/?igsh=Mmd3NG1wbHVneDdz"
+    },
+    {
+     "t": "Welcome to day # of starting my life over at (insert age).",
+     "inspo": "https://www.instagram.com/reel/DHOxtt0NE6o/?igsh=MWxjMXJpZW8wazl5dA=="
+    },
+    {
+     "t": "I have something to address, over the last week I have gained (insert #) of followers.",
+     "inspo": "https://www.instagram.com/reel/DEz23JVpGgE/?igsh=MXdtdzVwa216cTZicA=="
+    },
+    {
+     "t": "This is how I ended up taking the biggest risk of my life.",
+     "inspo": "https://www.instagram.com/reel/DHdesfVCuKx/?igsh=MTVqZ2ZubWQyZmdkMA=="
+    },
+    {
+     "t": "In 1 year I (insert verb) over (insert pounds) of (insert noun) in my extremely small (insert location).",
+     "inspo": "https://www.instagram.com/reel/DFX2ud_OwT4/?igsh=MW1ldmtqMmh6Yjd2cA=="
+    },
+    {
+     "t": "I f*cked up. I bought literally a (insert metric) of (insert noun). And for the last (insert time) I have been turning them into (insert results).",
+     "inspo": "https://www.instagram.com/reel/DIhivhvtN3q/?igsh=ZmRuOGthenpjN2I="
+    },
+    {
+     "t": "I finally built it. For the last # years I've been turning (insert noun) into (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DIxSSv5KcRv/?igsh=MXRxYTRrc240Mm1wbA=="
+    },
+    {
+     "t": "Is it possible to go from (insert before state) to (insert after state) just by (insert action).",
+     "inspo": "https://www.instagram.com/reel/DIoMIenNube/?igsh=MWZ0NG90Z2hubTJ5dw=="
+    },
+    {
+     "t": "We are now at day #, since starting my (insert project).",
+     "inspo": "https://www.instagram.com/reel/DCpBtQ8uz1R/?igsh=NXBqM3gwams3dWQw"
+    },
+    {
+     "t": "Proof that a (insert noun) can totally transform a space.",
+     "inspo": "https://www.instagram.com/reel/DIRVPZNpr9M/?igsh=MWtmaXh6eWk5cHNnaw=="
+    },
+    {
+     "t": "Alright today we are building this (insert $) (insert adjective) (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DEsqSd9SFfS/?igsh=ZXhlcDVnemUwcm9m"
+    },
+    {
+     "t": "Here is how we transformed my (insert persons) (insert location) from this to this using (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DCufP51puBN/?igsh=cjdreHNxeTlwbXE2"
+    },
+    {
+     "t": "There;s probably a reason why most people don't (insert action).",
+     "inspo": "https://www.instagram.com/reel/DHbjAxavLKw/?igsh=MWoyb3kzd2UwN2JpYw=="
+    },
+    {
+     "t": "I bought this (insert noun) for (insert $). And today my (insert person) and I will find out if it (insert result).",
+     "inspo": "https://www.instagram.com/reel/DGgxdZ4SRgm/?igsh=cDRtaW03bDNwNGhy"
+    },
+    {
+     "t": "I can't stand this (insert noun), let's transform it.",
+     "inspo": "https://www.instagram.com/reel/DEDx84Zy4Fi/?igsh=cHdmNnFxbnNvd2xk"
+    },
+    {
+     "t": "Over the past # days I (insert action) on # of (insert nouns). In doing that I have gained over (insert #) of followers. So here's the thing.",
+     "inspo": "https://www.instagram.com/reel/DH64QI0uzgl/?igsh=MTNzamdyMHY1bzhqMw=="
+    },
+    {
+     "t": "Over the last (insert time) I have been finding a lot of cool things over (insert location). And today I am finally finishing my (insert project).",
+     "inspo": "https://www.instagram.com/reel/DDc9OJlvOMl/?igsh=czZyZ2picXR6eWlw"
+    },
+    {
+     "t": "Do you ever (insert situation), yeah well that's my job.",
+     "inspo": "https://www.instagram.com/reel/DDVHvRjsz9k/?igsh=cThzb3VrNHp3ZWh3"
+    },
+    {
+     "t": "I bought this (insert noun) for (insert $), and I am going to make it worth over (insert $) without changing the product in any way.",
+     "inspo": "https://www.instagram.com/reel/DHtn8PPo5_r/?igsh=MTZtNGc0aXFxaG9mMA=="
+    },
+    {
+     "t": "This might be the coolest DIY I have ever made.",
+     "inspo": "https://www.instagram.com/reel/DGJDrxePydv/?igsh=Mml6dXljeWF5dGZp"
+    },
+    {
+     "t": "Some people call it a problem but I call it (insert noun) genius.",
+     "inspo": "https://www.instagram.com/reel/DGQvN_dJ5cK/?igsh=MThiN2V2eGRqenJ4cA=="
+    },
+    {
+     "t": "With the (insert life event) coming, it’s time to (insert action).",
+     "inspo": "https://www.instagram.com/reel/DC2fx6XOD5c/?igsh=MXVyY2lsajhqcDJyYw=="
+    }
+   ]
+  },
+  {
+   "name": "Educational",
+   "hooks": [
+    {
+     "t": "This represents your X before, during, and after X",
+     "inspo": "https://www.instagram.com/p/C-ta_pvhfvK/"
+    },
+    {
+     "t": "Here’s exactly how much (insert action/item) you need to (insert result)",
+     "inspo": "https://www.instagram.com/reel/C9vqgHxuz1E/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFl"
+    },
+    {
+     "t": "Can you tell us how to (insert result) in 60 seconds?",
+     "inspo": "https://www.instagram.com/p/C8dJXv1PjzF/"
+    },
+    {
+     "t": "This is what (insert thing) looks like when you’re (insert action). And this is what they look like when you’re not (insert action).",
+     "inspo": "https://www.instagram.com/reel/C4tAzeYL8yA/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFl"
+    },
+    {
+     "t": "I’m going to tell you how to get (Insert result), (insert mind blowing method).",
+     "inspo": "https://www.instagram.com/p/C7WV9_TI5dT/"
+    },
+    {
+     "t": "It took me 10 years to learn this but I’ll teach it to you in less than 1 minute.",
+     "inspo": "https://www.instagram.com/p/C-sSyDpoyMX/"
+    },
+    {
+     "t": "When you get (insert item/result) here are the # things you got to do right away.",
+     "inspo": "https://www.instagram.com/p/C9bUq2CtvUv/"
+    },
+    {
+     "t": "If you don’t have (insert item/action), do (insert item/action).",
+     "inspo": "https://www.instagram.com/p/C8rJipAy8I8/"
+    },
+    {
+     "t": "My money rules as a (insert description) working towards financial independence.",
+     "inspo": "https://www.instagram.com/p/C_-u411xe4m/"
+    },
+    {
+     "t": "Money can buy you (insert item) but it can not buy you (insert result).",
+     "inspo": "https://www.instagram.com/p/DBkvHncxD2t/"
+    },
+    {
+     "t": "Here's how to develop a (insert skill) so strong that you physically can't stop (doing skill).",
+     "inspo": "https://www.instagram.com/reel/C-CPzwMReyb/?ig"
+    },
+    {
+     "t": "This is what (insert #) of (insert item) looks like.",
+     "inspo": "https://www.instagram.com/alexgamblecoach/reel/C60q1FPPrLW/"
+    },
+    {
+     "t": "If I woke up (insert pain point) tomorrow, and wanted to (insert dream result) by (insert time) here’s exactly what I would do.",
+     "inspo": "https://www.instagram.com/p/DGOZZYhS1cj/"
+    },
+    {
+     "t": "If you're a (insert target audience) and you want (insert",
+     "inspo": "https://www.instagram.com/reel/DE9tW4dyxlJ/?igs"
+    },
+    {
+     "t": "dream result) by (insert avenue) then listen to this video."
+    },
+    {
+     "t": "If you are (insert age group or range) do not do (insert action).",
+     "inspo": "https://www.instagram.com/reel/DEsW49SM6z3/?igsh=MXc4eXFleDU0cDB4OA=="
+    },
+    {
+     "t": "As an (insert trait) responsible (insert age) year old with a goal to (insert goal) here are 3 things I will never regret doing.",
+     "inspo": "https://www.instagram.com/reel/DBZT2Q5RJ2W/?igsh=MTBtc3gwNXVyM2ppdg%3D%3D"
+    },
+    {
+     "t": "Not to flex, but I'm fretty f*cking good at (insert skill/niche).",
+     "inspo": "https://www.instagram.com/p/C-SR22KOEDY/"
+    },
+    {
+     "t": "This is what (insert object/item) looks like when you are using/doing (insert product/service).",
+     "inspo": "https://www.instagram.com/sethwickstrom_fitness/"
+    },
+    {
+     "t": "Are you still (insert action)? I’ve got (insert result) in (insert time frame) and I have never (insert action).",
+     "inspo": "https://www.instagram.com/reel/C4YY12SxuRo/"
+    },
+    {
+     "t": "3 Youtube channels that will teach you more than any (insert industry/niche) degree.",
+     "inspo": "https://www.instagram.com/p/DBfqo-0zxTb/"
+    },
+    {
+     "t": "I think I just found the biggest (insert niche/industry) cheat code.",
+     "inspo": "https://www.instagram.com/p/DB6kCMQR0oX/"
+    },
+    {
+     "t": "Here are 3 people who will make you a better (insert title).",
+     "inspo": "https://www.instagram.com/p/C9uwXS_uJJ6/"
+    },
+    {
+     "t": "(insert trait) Guy vs (insert trait) Guy.",
+     "inspo": "https://www.instagram.com/share/_9R_a4MER"
+    },
+    {
+     "t": "I see you doing nothing but (insert action) after (insert event) so follow this agenda to avoid that.",
+     "inspo": "https://www.instagram.com/share/BADjOvZhzs"
+    },
+    {
+     "t": "Want to be the first (insert dream result) in your family?",
+     "inspo": "https://www.instagram.com/reel/DEVCeefOF08/?igsh=MThxZXZyMnFkZXNj"
+    },
+    {
+     "t": "This is how many (insert item) you need to (insert result).",
+     "inspo": "https://www.instagram.com/reel/C83vXP6NqXU/"
+    },
+    {
+     "t": "Everyone tells you to (insert action) but nobody actually tells you how to do it. Here is a # second step by step tutorial that you can save.",
+     "inspo": "https://www.instagram.com/reel/DC2pqKUpy7C/?ig"
+    },
+    {
+     "t": "If you're (insert age range) these are the # things you need to do so you don't end up (insert pain point) by (insert age).",
+     "inspo": "https://www.instagram.com/reel/C9atuV6s3J0/?igsh=aDhtdm5wNXNzOTk5"
+    },
+    {
+     "t": "If I were starting over in my (insert age range) with no (insert item) here are the top # things I would do to (insert dream result).",
+     "inspo": "https://www.tiktok.com/t/ZT2MLqDUQ/"
+    },
+    {
+     "t": "Here are some slightly unethical (insert industry/niche) hacks that you should know if you're (insert target audience).",
+     "inspo": "https://www.instagram.com/reel/C-8RO71JxRv/?igsh=MTdrZzdrZWdnbTdzZA=="
+    },
+    {
+     "t": "Here's exactly how you're gonna lock in if you want to (insert dream result).",
+     "inspo": "https://www.instagram.com/reel/DC5P-_EMzFm/?igsh=MTZyajlweWk5ZGI1cQ=="
+    },
+    {
+     "t": "This is the same exact (insert thing) but the first is/got (insert result and the second is/got X",
+     "inspo": "https://www.instagram.com/p/DIBDSW9Maq7/"
+    },
+    {
+     "t": "If you want to end up (insert pain point) then skip this video.",
+     "inspo": "https://www.instagram.com/p/DDfZ4qZPTN8/"
+    },
+    {
+     "t": "We have never used (insert noun) in our home because we have found it to be generally (insert trait/traits).",
+     "inspo": "https://www.instagram.com/p/DGF_p8lORgI/"
+    },
+    {
+     "t": "(insert action) for (insert period of time) and you will get (insert dream result).",
+     "inspo": "https://www.instagram.com/georgiaheins/reel/C8Z9DfdMgZ_/"
+    },
+    {
+     "t": "If you’re between the ages of (insert age) to (insert age) and you feel like (insert pain point).",
+     "inspo": "https://www.instagram.com/p/DH2KovNtk8l/"
+    },
+    {
+     "t": "(insert before state) to (insert after state) in # simple steps in under # of seconds.",
+     "inspo": "https://www.instagram.com/p/DHD4frVya7Z/"
+    },
+    {
+     "t": "If you're trying to (insert dream results) then here is the one (insert thing) you should do.",
+     "inspo": "https://www.instagram.com/p/DFCyBHfNnlZ/"
+    },
+    {
+     "t": "How long do you think you have to (insert action) to (insert result).",
+     "inspo": "https://www.instagram.com/reel/C50_VCluWFe/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFl"
+    },
+    {
+     "t": "If you want to do this, first do this.",
+     "inspo": "https://www.instagram.com/p/C5AmorRpUqF/"
+    },
+    {
+     "t": "If you’re trying to (insert dream result) and you haven't got a clue what to (insert action) on a daily basis I am going to show you an example.",
+     "inspo": "https://www.instagram.com/p/C5yjeP-REZx/"
+    },
+    {
+     "t": "I’m gonna save you # of minutes off your next workout with # of simple tips.",
+     "inspo": "https://www.instagram.com/jeffnippard/reel/C9zuGtYJ8ck/"
+    },
+    {
+     "t": "If I only had (insert time frame) in the (insert location/place) this is exactly what I would do to get (insert dream result).",
+     "inspo": "https://www.instagram.com/p/C-9slRRoYAA/"
+    },
+    {
+     "t": "How long can you skip (insert action) before losing (insert result).",
+     "inspo": "https://www.instagram.com/sethwickstrom_fitness/"
+    },
+    {
+     "t": "If you want to (insert dream result) a week for the next (insert weeks) without (insert pain point) then listen up.",
+     "inspo": "https://www.instagram.com/reform.nutrition.trainin"
+    },
+    {
+     "t": "If you just turned (insert age) and you don’t want to (insert pain point) then you should do the following # things immediately.",
+     "inspo": "https://www.instagram.com/share/BAKR4pqxlZ"
+    },
+    {
+     "t": "You can have a perfect (insert dream result) by simply dumbing it down.",
+     "inspo": "https://www.instagram.com/share/BAOoa4qroW"
+    },
+    {
+     "t": "Did you know that this, this, this, and this get (insert dream result).",
+     "inspo": "https://www.instagram.com/share/BAExbVPhak"
+    },
+    {
+     "t": "Don’t start doing (insert action) until you learn how to do this.",
+     "inspo": "https://www.instagram.com/share/BA7hIj8Es8"
+    },
+    {
+     "t": "(insert industry) tier list for (insert year).",
+     "inspo": "https://www.instagram.com/p/DEirLE_s0QS/"
+    },
+    {
+     "t": "In 60 seconds i’m going to teach you more about (insert thing) than you have ever learned in your entire life.",
+     "inspo": "https://www.instagram.com/p/DEqFNhryVXt/"
+    },
+    {
+     "t": "Everyone tells you to (insert action) but no one actually shows you how to do it. Here is a # second step by step tutorial that you can save for later.",
+     "inspo": "https://www.instagram.com/calltoleap/reel/C2tER1G"
+    },
+    {
+     "t": "If you’re in your (insert 20’s, 30’s, 40’s, 50’s, 60’, etc) then these are the # of things you need to do to make sure you don;t end up (insert pain point) by (insert age).",
+     "inspo": "https://www.instagram.com/calltoleap/reel/C9atuV6"
+    },
+    {
+     "t": "(Insert noun) loses (Insert noun) on this, so they can make (insert noun) on this.",
+     "inspo": "https://www.instagram.com/marktilbury/reel/DEkDrvSojnz/"
+    },
+    {
+     "t": "You have (insert noun) tomorrow but you have no time to (insert action). Here’s how you save your (insert noun).",
+     "inspo": "https://www.instagram.com/ultimateivyleagueguide/reel/CoNHORnOLUt/"
+    },
+    {
+     "t": "(Insert scenario) and (Insert dream result), here are the # of steps to get (insert dream result).",
+     "inspo": "https://www.instagram.com/ultimateivyleagueguide/reel/Co5Kp8QLhRZ/"
+    },
+    {
+     "t": "Everyone tells you to do (insert action) but you think it’s too late because you are (Insert age). I am a (insert occupation) and these are # of things you need to know in your (Insert age).",
+     "inspo": "https://www.instagram.com/calltoleap/reel/C4wQD6DPqTe/"
+    },
+    {
+     "t": "(Insert target audience) if you're serious about playing at the next level.",
+     "inspo": "https://www.instagram.com/kelseypoulter/reel/DDp"
+    },
+    {
+     "t": "You only have to be dialed in on # of things to be an elite (insert title).",
+     "inspo": "https://www.instagram.com/kelseypoulter/reel/DAK"
+    },
+    {
+     "t": "(Insert noun) for dummies.",
+     "inspo": "https://www.instagram.com/share/BA6XRL1fXU"
+    },
+    {
+     "t": "Don’t hate me but I don’t really mind (insert noun).",
+     "inspo": "https://www.instagram.com/p/DFydpeiy6GJ/"
+    },
+    {
+     "t": "Best ways to save money while (insert action).",
+     "inspo": "https://www.instagram.com/p/DCkE_cUo3mq/"
+    },
+    {
+     "t": "This is every way to (insert action).",
+     "inspo": "https://www.instagram.com/p/DHtlJGYN5wB/"
+    },
+    {
+     "t": "What if I told you this (insert item) could (insert result).",
+     "inspo": "https://www.instagram.com/p/DChgwnJyE3b/"
+    },
+    {
+     "t": "Did you know that if you (insert action, (Insert action), (insert action), etc.",
+     "inspo": "https://www.instagram.com/p/C-Alb5KsBwA/"
+    },
+    {
+     "t": "The (insert thing) you have now in you (insert age group) is so (insert noun).",
+     "inspo": "https://www.instagram.com/p/DBhHzSeJ_L6/"
+    },
+    {
+     "t": "At age (insert age) the age that many (insert target audience) is when (insert pain point).",
+     "inspo": "https://www.instagram.com/p/DGkzdT8Mc21/"
+    },
+    {
+     "t": "Listen if you’re not forcing your (insert person/persons) to (insert action) in their (insert current state) don’t expect them to be (insert trait) in their (insert after state).",
+     "inspo": "https://www.instagram.com/p/DHQ-medJYC2/"
+    },
+    {
+     "t": "Would you rather watch your (insert person/persons) (insert pain point) or join them in their (insert niche) journey to save their lives?",
+     "inspo": "https://www.instagram.com/p/DGDkKWdPN7W/"
+    },
+    {
+     "t": "This is the amount of (insert noun) you would lose per day in a (insert state).",
+     "inspo": "https://www.instagram.com/p/DGN4d45NAga/"
+    },
+    {
+     "t": "If your in a (insert dream result) journey, this is exactly what you need to do to (insert dream goal) in # simple steps.",
+     "inspo": "https://www.instagram.com/p/DFGXCydPPOM/"
+    },
+    {
+     "t": "If you told me # of years ago I’d be (insert dream result) I wouldn't have believed you.",
+     "inspo": "https://www.instagram.com/p/DGs6ZD6NMaE/"
+    },
+    {
+     "t": "If your getting (insert adjective) or know someone (insert adjective) there are # of incredulity important things you need to make sure you can do physically in order to (dream result).",
+     "inspo": "https://www.instagram.com/p/DEgJY7yOUYp/"
+    },
+    {
+     "t": "If you don’t want to fail (insert life event).",
+     "inspo": "https://www.instagram.com/p/C-TyArttuFT/"
+    },
+    {
+     "t": "I crammed the hardest (insert noun) and (insert dream result).",
+     "inspo": "https://www.instagram.com/p/CzjQfxOLpKO/"
+    },
+    {
+     "t": "If you’re cooked for your (insert life event) but still can’t find the motivation to do (insert action) you’re gonna want to see this.",
+     "inspo": "https://www.instagram.com/p/DC3Zn1Vx7O9/"
+    },
+    {
+     "t": "Here’s the difference between (insert title), (insert title) , and (insert title).",
+     "inspo": "https://www.instagram.com/p/DFKZBcFRisK/"
+    },
+    {
+     "t": "If I were in my (insert age range) here is exactly how I would avoid (insert bad result).",
+     "inspo": "https://www.instagram.com/p/DEICudmOqeQ/"
+    },
+    {
+     "t": "Here’s every (insert noun) that you actually need to know.",
+     "inspo": "https://www.instagram.com/p/DBhdAc3RY-X/"
+    },
+    {
+     "t": "The most important things I will teach my kids as a (insert job title).",
+     "inspo": "https://www.instagram.com/p/DDce9wDuc8j/"
+    },
+    {
+     "t": "If you can’t solve this (insert problem) in under 5 seconds go back to (insert pre-qualifying stage).",
+     "inspo": "https://www.instagram.com/p/C0g-j3EJuM6/"
+    },
+    {
+     "t": "30 seconds of (insert industry) advice I give my best friend if he/she were starting from scratch.",
+     "inspo": "https://www.instagram.com/p/DDyGbH-xMoc/"
+    },
+    {
+     "t": "I would do this before quitting your job.",
+     "inspo": "https://www.instagram.com/p/C_D27RuxXHn/"
+    },
+    {
+     "t": "If you do this you’ll (insert result).",
+     "inspo": "https://www.instagram.com/p/DEP_swuolhm/"
+    },
+    {
+     "t": "If your a (insert target audience) who (insert pain point) and you want to (insert dream result) let's go over a very simple # step plan you can follow to quickly (insert dream result).",
+     "inspo": "https://www.instagram.com/p/Cpf3cfujvTd/"
+    },
+    {
+     "t": "Here are 5 books to (insert dream result) better than 99% of other people.",
+     "inspo": "https://www.instagram.com/p/DG3T4N9xdXD/"
+    },
+    {
+     "t": "If you're somebody who (insert action) and your goal is to (insert dream result) and (insert dream result) at the same time. Then here are my # best tips.",
+     "inspo": "https://www.instagram.com/p/DGn7kKyu_5G/"
+    },
+    {
+     "t": "If you can't do (insert action).",
+     "inspo": "https://www.instagram.com/p/DC7SzidSNOX/"
+    },
+    {
+     "t": "If you can do # of (insert action), than you can do # of (insert action).",
+     "inspo": "https://www.instagram.com/p/DDKZbeoo1gF/"
+    },
+    {
+     "t": "If your mom didn’t teach you how to make (insert",
+     "inspo": "https://www.instagram.com/p/DBEeZ2MvZ16/"
+    },
+    {
+     "t": "noun) growing up, don't worry i'm your mommy now."
+    },
+    {
+     "t": "Never lose a game of (insert game) for the rest of your life.",
+     "inspo": "https://www.instagram.com/p/DCoC6YHJ_k1/"
+    },
+    {
+     "t": "3 levels of (insert noun).",
+     "inspo": "https://www.instagram.com/p/DBt0hSaNxqH/"
+    },
+    {
+     "t": "Did you know that if you... (Insert action), (insert action), (insert action), etc",
+     "inspo": "https://www.instagram.com/p/DIGJHsKPfj2/"
+    },
+    {
+     "t": "I am a professional (insert industry) hacker, and here's every hack at (insert store/location/event/etc).",
+     "inspo": "https://www.instagram.com/p/DG3-nRhyvRq/"
+    },
+    {
+     "t": "I have a very long list of (insert noun) that I (insert action) that I gate keep from other people. But today I feel like giving back so I am going to tell you.",
+     "inspo": "https://www.instagram.com/p/DCpBTqzpGdp/"
+    },
+    {
+     "t": "I am going to teach you how to identify a good (insert noun) to a bad (insert noun).",
+     "inspo": "https://www.instagram.com/p/DHWUyptyp9B/"
+    },
+    {
+     "t": "I went to (insert school type) so you don't have to.",
+     "inspo": "https://www.instagram.com/p/DCrxn_5RFDS/"
+    },
+    {
+     "t": "Ranking all the most popular (insert noun), so I can rank them from worst to best.",
+     "inspo": "https://www.instagram.com/p/DIPGBRQR0Sb/"
+    },
+    {
+     "t": "Here is how I (insert action) as a (insert label) (insert age).",
+     "inspo": "https://www.instagram.com/p/C6Hkr_QRQ60/"
+    },
+    {
+     "t": "You wouldn't get (insert bad result) when you (insert action) if you (insert action).",
+     "inspo": "https://www.instagram.com/p/DHlNHSfuHoh/"
+    },
+    {
+     "t": "This is harder than getting into Harvard.",
+     "inspo": "https://www.instagram.com/p/DFNdSUruSOQ/"
+    },
+    {
+     "t": "Now how much does it really cost to (insert action).",
+     "inspo": "https://www.instagram.com/p/DE75-Fhyg_T/"
+    },
+    {
+     "t": "This is why no one remembers you.",
+     "inspo": "https://www.instagram.com/p/DFaQuJYueF1/"
+    },
+    {
+     "t": "I'm 20 which means my teenage years are officially over, so here;s everything I learned from the 7 most weirdest years of my life.",
+     "inspo": "https://www.instagram.com/p/Cuq324pIiKY/"
+    },
+    {
+     "t": "If you're a (target audience) and you want to become (insert dream result) by (insert action) then listen to this video because you have such a big advantage and I will tell you how to conquer it.",
+     "inspo": "https://www.instagram.com/p/DE9tW4dyxlJ/"
+    },
+    {
+     "t": "If you take (insert noun) it will (insert result).",
+     "inspo": "https://www.instagram.com/p/DIMBlJ4MgHH/"
+    },
+    {
+     "t": "I just made a website called (insert the longest but",
+     "inspo": "https://www.instagram.com/p/DIWeFGhRT9u/"
+    },
+    {
+     "t": "most relatable website name)."
+    },
+    {
+     "t": "How to turn just one (insert noun) into a lifetime of free (insert noun).",
+     "inspo": "https://www.instagram.com/p/DIEbK1dSZJ2/"
+    },
+    {
+     "t": "Things that are damaging your (insert noun) without you even realizing it.",
+     "inspo": "https://www.instagram.com/p/DDxIde3vWO7/"
+    },
+    {
+     "t": "If you have when you see a girl and she just has (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DFNwwbpvxzi/"
+    },
+    {
+     "t": "I've (insert dream result) despite having (insert pain point) and this is the routine that did it.",
+     "inspo": "https://www.instagram.com/p/DHbXdlkIoZh/"
+    },
+    {
+     "t": "Swap these (insert noun) for better (insert result).",
+     "inspo": "https://www.instagram.com/p/DE5r6TspMQA/"
+    },
+    {
+     "t": "Did you know that this, this, and this target (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DFk6dhNykvl/"
+    },
+    {
+     "t": "Your (insert noun) looks like this and you want them to look like this.",
+     "inspo": "https://www.instagram.com/p/DD0PRBppkqQ/"
+    },
+    {
+     "t": "(Insert last year) (insert noun), (insert current year) (insert noun).",
+     "inspo": "https://www.instagram.com/p/DEDdSAESaFJ/"
+    },
+    {
+     "t": "Okay (insert pain point), how about we don't f up (insert current year)",
+     "inspo": "https://www.instagram.com/p/DDiWd5eSlPC/"
+    },
+    {
+     "t": "This is the program/steps I would follow if I was trying to (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DB4om1CIUoZ/"
+    },
+    {
+     "t": "If your (insert noun) looks anything like this, these are not (insert noun) these are (insert noun) and here is how you can get (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DDGYmIHxlhH/"
+    },
+    {
+     "t": "Here are some (insert action) you can do without (insert noun).",
+     "inspo": "https://www.instagram.com/p/DB-HjvtP1A9/"
+    },
+    {
+     "t": "Let's find out what (insert noun) you are in # steps.",
+     "inspo": "https://www.instagram.com/p/DHXLZyrSP0w/"
+    },
+    {
+     "t": "Most people can only do (insert action) when trying to (insert action) but as an (insert title) you should be able to (insert action).",
+     "inspo": "https://www.instagram.com/p/C_3kQAkIuKn/"
+    },
+    {
+     "t": "As an (insert title) you should be able to do this, if you can't (insert diagnosis).",
+     "inspo": "https://www.instagram.com/reel/DF_Cn86o0Ki/"
+    },
+    {
+     "t": "If you're an (insert title) you should be able to do this, this, and this. If you can't I got you, just do this # step/routine/program to (insert dream result).",
+     "inspo": "https://www.instagram.com/reel/DDo0rP9o4Yl/"
+    },
+    {
+     "t": "If you have (insert pain point), (insert pain point), and (insert pain point) you might be (insert action) wrong.",
+     "inspo": "https://www.instagram.com/p/DDCdiwNO6cO/"
+    },
+    {
+     "t": "If you feel like your never (insert point) here is everything you need for a (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DCkDGtppM_u/"
+    },
+    {
+     "t": "Do you have a (insert pain point) don’t waste your money trying to (insert solution) it's just going to come back.",
+     "inspo": "https://www.instagram.com/p/DEu0CsYu3Qa/"
+    },
+    {
+     "t": "If giving yourself (insert result) causes (insert pain point), (insert pain point), and (insert pain point) here is how I cheat it.",
+     "inspo": "https://www.instagram.com/p/DCh2GnEzezF/"
+    },
+    {
+     "t": "You don't have (insert pain point), your not (insert adjective), your not (insert adjective) you just need to (insert solution) and I am going to tell you how to do it.",
+     "inspo": "https://www.instagram.com/p/DHSIRSHJuWc/"
+    },
+    {
+     "t": "Worst thing you can do for your (insert thing) is to ignore your (insert noun) when (insert scenario).",
+     "inspo": "https://www.instagram.com/p/DFGZHpOpv9E/"
+    },
+    {
+     "t": "Ladies, you can do all the (insert action) but that's not going to do sh*t for your (insert noun).",
+     "inspo": "https://www.instagram.com/p/DFLUAphSOE0/"
+    },
+    {
+     "t": "Never (insert action) first and then (insert action).",
+     "inspo": "https://www.instagram.com/p/DF58v36zILq/"
+    },
+    {
+     "t": "What happens when you go X hours/days/weeks/years without (insert noun).",
+     "inspo": "https://www.instagram.com/p/DHQcFEpuMHI/"
+    },
+    {
+     "t": "There is no doubt in my mind that (insert action) are the best (insert noun) for your (insert noun).",
+     "inspo": "https://www.instagram.com/p/DFnjpQ1x5mZ/"
+    },
+    {
+     "t": "Don't touch this.",
+     "inspo": "https://www.instagram.com/p/DAMZdJhRaKj/"
+    },
+    {
+     "t": "What I wish I knew at (insert age) instead of (insert age).",
+     "inspo": "https://www.instagram.com/p/C3-e4acrDdB/"
+    },
+    {
+     "t": "You're damaging your (insert noun) if you (insert noun) looks like this or like this.",
+     "inspo": "https://www.instagram.com/p/C-AwpFRxDcg/"
+    },
+    {
+     "t": "My most complemented (insert noun) of (insert year).",
+     "inspo": "https://www.instagram.com/p/DDhpuYgRmps/"
+    },
+    {
+     "t": "I have been dating my girlfriend/boyfriend for # years here are # basics I learned that every guy/girl should do for a partner in (insert scenario).",
+     "inspo": "https://www.instagram.com/p/DEbs2tsxl8_/"
+    },
+    {
+     "t": "When I say I (insert action) everyday and I don't (insert action) everyday people always ask me...",
+     "inspo": "https://www.instagram.com/p/DGDy2KMJfQH/"
+    },
+    {
+     "t": "# of ways to raise (insert adjective) children.",
+     "inspo": "https://www.instagram.com/p/DDP0DJDvdAL/"
+    },
+    {
+     "t": "It's okay f you mom didn't talk to you about",
+     "inspo": "https://www.instagram.com/p/DCJwFyKvi03/"
+    },
+    {
+     "t": "The reason you can't (insert dream result) to get that (insert dream result) you keep talking about is because...",
+     "inspo": "https://www.instagram.com/p/DDKbMBDPz-R/"
+    },
+    {
+     "t": "This is your (insert noun) on a regular day, this is you (insert noun) on (insert scenario).",
+     "inspo": "https://www.instagram.com/p/DFGFur-uB7M/"
+    },
+    {
+     "t": "You guys know this look, when someone perfectly (insert action) and (insert action) I am obsessed with this (insert noun).",
+     "inspo": "https://www.instagram.com/p/DDpulHmx30Z/"
+    },
+    {
+     "t": "You crave (insert noun) on your (insert scenario) here's why.",
+     "inspo": "https://www.instagram.com/p/DFYO1KMxUoy/"
+    },
+    {
+     "t": "This is you (insert noun) when you (insert action), and this is your (insert noun) when you (insert action).",
+     "inspo": "https://www.instagram.com/p/DHI7KYmOgHL/"
+    },
+    {
+     "t": "I have (insert noun) commercial (insert noun).",
+     "inspo": "https://www.instagram.com/p/DH6Nb_7JpIT/"
+    },
+    {
+     "t": "Stop (insert action) if you actually want to (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DGaYM9PIO9b/"
+    },
+    {
+     "t": "This is how much (insert dream result) you achieve if you (insert action), and this is how much (insert dream result) if you (insert action) and these # of hacks.",
+     "inspo": "https://www.instagram.com/p/DE8lZdOOLDa/"
+    },
+    {
+     "t": "If you want to (insert # of dream result) per week this is how you are going to do it.",
+     "inspo": "https://www.instagram.com/p/DBumWY_tbj-/"
+    },
+    {
+     "t": "This is for the homies who promised (insert person/persons) and nice and fancy (insert noun).",
+     "inspo": "https://www.instagram.com/p/DHZJfckxUnr/"
+    },
+    {
+     "t": "What if I told you, you could (insert action) for only (insert low cost).",
+     "inspo": "https://www.instagram.com/p/DGjhMiPO7bd/"
+    },
+    {
+     "t": "Why did it take me over # years to realize you can make (insert result) in # minutes.",
+     "inspo": "https://www.instagram.com/p/DHGjH0Gioy2/"
+    },
+    {
+     "t": "Don't hate me but I don’t really mind (insert basic niche thing) but don;t worry I am going to show you how to make it way better.",
+     "inspo": "https://www.instagram.com/p/DIKPqy-TeZ9/andhttps://www.instagram.com/p/DFydpeiy6GJ/"
+    },
+    {
+     "t": "(insert dream result) and (insert dream result) with these # of tips. For reference I have (insert personal result).",
+     "inspo": "https://www.instagram.com/p/DA35oVOpAAe/"
+    },
+    {
+     "t": "If you have a (insert dream result) keep scrolling. Today we are going to talk about a (insert routine, method",
+     "inspo": "https://www.instagram.com/p/DDmm7ygxvVp/"
+    },
+    {
+     "t": "strategy) to (insert dream result)"
+    },
+    {
+     "t": "Did you know that if you (insert action), (insert action), (insert action), etc.",
+     "inspo": "https://www.instagram.com/p/DFvcBZRp0kh/"
+    },
+    {
+     "t": "Here's exactly how much (insert noun) you can make with under (insert dollar amount).",
+     "inspo": "https://www.instagram.com/p/DG8MN0rAwpR/"
+    },
+    {
+     "t": "The lack of clinical studies on (insert noun) isn't because it doesn't work, it's because...",
+     "inspo": "https://www.instagram.com/p/DHjYM2oukHZ/"
+    },
+    {
+     "t": "You'll never get (insert dream result) in your (insert age range) if you don;t do these 3 things when you turn (insert age).",
+     "inspo": "https://www.instagram.com/p/DHeJtx9IAFv/"
+    },
+    {
+     "t": "# lessons, # of (insert person/persons), in # of days/weeks/months.",
+     "inspo": "https://www.instagram.com/p/DH64SMas1b1/"
+    },
+    {
+     "t": "I make more money than doctors, engineers, and lawyers and no I didn't go to college for more than 6 years to get a degree.",
+     "inspo": "https://www.instagram.com/p/DIW3NDOORrg/"
+    },
+    {
+     "t": "I worked at (insert company) for X months/years and now I am exposing everything they keep from customers.",
+     "inspo": "https://www.instagram.com/p/DINXKt8pBaq/"
+    },
+    {
+     "t": "This is what (insert money amount) will get you in (insert location).",
+     "inspo": "https://www.instagram.com/p/DHQ7CG0xxmr/"
+    },
+    {
+     "t": "How much do I need to make or buy a (insert price) (insert noun).",
+     "inspo": "https://www.instagram.com/p/DCQFABDNVWG/"
+    },
+    {
+     "t": "I make (insert hourly rate) can I qualify/buy (insert loan/noun).",
+     "inspo": "https://www.instagram.com/p/C8k9RkJtXv5/"
+    },
+    {
+     "t": "Let's see what your monthly payment would look like if you owned (insert noun).",
+     "inspo": "https://www.instagram.com/p/C5w9HV9Axfe/"
+    },
+    {
+     "t": "Lets see what $1,800 a month gets you in (insert location).",
+     "inspo": "https://www.instagram.com/p/DAUl55ypr-C/"
+    },
+    {
+     "t": "If you are paying over (insert price amount) for a (insert noun), you might as well buy a (insert noun).",
+     "inspo": "https://www.instagram.com/p/C55wTztrNF0/"
+    },
+    {
+     "t": "I have made a spreadsheet with over (insert large number) of (insert noun).",
+     "inspo": "https://www.instagram.com/p/DIb7EjNxtK4/"
+    },
+    {
+     "t": "This is (insert large number) of (insert noun).",
+     "inspo": "https://www.instagram.com/georgiaheins/reel/C9uz"
+    },
+    {
+     "t": "There is one thing above all that sets the top (insert title) apart from the rest.",
+     "inspo": "https://www.instagram.com/p/DGESNTBT_3p/"
+    },
+    {
+     "t": "This is how I would (insert action) if I were starting from scratch).",
+     "inspo": "https://www.instagram.com/share/BBMxvJRjNv"
+    },
+    {
+     "t": "If you're spending a lot of money on (insert noun) then you need to try this (insert recipe/method/strategy) because it's super easy and (insert dream outcome).",
+     "inspo": "https://www.instagram.com/p/DGmf0uKMWyK/"
+    },
+    {
+     "t": "If you have a (insert noun) you have probably experienced this.",
+     "inspo": "https://www.instagram.com/p/DIpVvJUSKam/"
+    },
+    {
+     "t": "(insert noun) (insert trait) (insert similar noun) (insert trait).",
+     "inspo": "https://www.instagram.com/p/DE_9DHKoM-8/"
+    },
+    {
+     "t": "It looks like you haven't done (insert noun) since (insert time frame).",
+     "inspo": "https://www.instagram.com/p/DETjcTPN0Zh/"
+    },
+    {
+     "t": "I don’t know who needs to see this but if you have a (insert symptom) this is how I literally (insert dream result) every single time.",
+     "inspo": "https://www.instagram.com/p/DFt1sIdSaJU/"
+    },
+    {
+     "t": "Oh look I found (insert $), that means I am going to (insert verb) I only need this.",
+     "inspo": "https://www.instagram.com/p/DDD1Dk7OjTQ/"
+    },
+    {
+     "t": "One (insert noun), one (insert noun), and you have (insert time frame).",
+     "inspo": "https://www.instagram.com/p/DIkf9ExCbNb/"
+    },
+    {
+     "t": "The reason your (insert noun) sucks, is because you have no freaking (insert adjective).",
+     "inspo": "https://www.instagram.com/p/DIwiSA7zyyd/"
+    },
+    {
+     "t": "You’ve heard of the viral (insert method/strategy/noun name) right? Well I invested that!",
+     "inspo": "https://www.instagram.com/p/DI9QVVaRbur/"
+    },
+    {
+     "t": "(insert noun) I would make for you based on your favorite (insert noun).",
+     "inspo": "https://www.instagram.com/p/DF-hWdEu9Pr/"
+    },
+    {
+     "t": "Here are (insert #) of (insert noun) from (insert noun) that I am going to (insert verb) in (insert time frame).",
+     "inspo": "https://www.instagram.com/p/DGwvVNDMQBA/"
+    },
+    {
+     "t": "How we saved (insert $) on our (insert noun), and one thing we wish we did differently.",
+     "inspo": "https://www.instagram.com/p/DD2B1rIRisK/"
+    },
+    {
+     "t": "This is everything I bought at (insert store) today to stay (insert adjective) at (insert age).",
+     "inspo": "https://www.instagram.com/p/DDaqJN4P--I/"
+    },
+    {
+     "t": "(insert verb) is expensive. Here is how to (insert noun) for (insert time frame) for only (insert $).",
+     "inspo": "https://www.instagram.com/p/DGsWskqTaQj/"
+    },
+    {
+     "t": "How to (insert verb) you (insert noun) from a (insert title).",
+     "inspo": "https://www.instagram.com/p/C2zqnBULDa1/"
+    },
+    {
+     "t": "How many (insert nouns) can you make with only (insert $).",
+     "inspo": "https://www.instagram.com/p/DFbJ-1QPOc0/"
+    },
+    {
+     "t": "I present a challenge (insert noun) (insert noun).",
+     "inspo": "https://www.instagram.com/p/DGoS2GHSMy1/"
+    },
+    {
+     "t": "This is every way to make (insert noun).",
+     "inspo": "https://www.instagram.com/p/DIxgLtupDzP/"
+    },
+    {
+     "t": "If I have to learn (insert noun) again here’s 5 tips of everything I would do in # seconds.",
+     "inspo": "https://www.instagram.com/p/DEGMBBOo_XH/"
+    },
+    {
+     "t": "(insert company/individual) if I (insert verb) (insert noun) for you this is what I would do.",
+     "inspo": "https://www.instagram.com/p/DIfQ_5cvLv-/"
+    },
+    {
+     "t": "This is what it would (insert adjective) like if (insert number) of (insert noun) were in one (insert noun).",
+     "inspo": "https://www.instagram.com/p/DICZf5jBuNh/"
+    },
+    {
+     "t": "This (insert adjective) (insert noun) gets (insert verb) by this (insert adjective) (insert noun).",
+     "inspo": "https://www.instagram.com/p/DHXK02AS5gs/"
+    },
+    {
+     "t": "In this video see if you can tell what’s real and what’s (inset noun).",
+     "inspo": "https://www.instagram.com/p/DIeIvIfJVq1/"
+    },
+    {
+     "t": "I have no idea why I have no (insert adjective/noun).",
+     "inspo": "https://www.instagram.com/p/DE7egL7M38Z/"
+    },
+    {
+     "t": "I avoid all toxic (insert noun), here is how to clean up your (insert noun).",
+     "inspo": "https://www.instagram.com/p/C-AvGm9M0UA/"
+    },
+    {
+     "t": "Here are # of questions I ask before (insert verb).",
+     "inspo": "https://www.instagram.com/p/DFnkbJcPxqc/"
+    },
+    {
+     "t": "Since (insert noun) from (insert prace/location) are basically (insert fact), you might as well learn how to make them from home.",
+     "inspo": "https://www.instagram.com/p/DFGc51Ly8v3/"
+    },
+    {
+     "t": "Every wonder how the same (insert noun) can result in drastically different (insert noun).",
+     "inspo": "https://www.instagram.com/p/DDXkZs6vFMb/"
+    },
+    {
+     "t": "Here’s what to look for when buying (insert noun) in (insert location).",
+     "inspo": "https://www.instagram.com/p/DGgSRpFuIjD/"
+    },
+    {
+     "t": "If your (insert noun) look like this, and this pay attention.",
+     "inspo": "https://www.instagram.com/p/DIaTxoIJvRL/"
+    },
+    {
+     "t": "Today I am going to show you have to make the perfect (insert noun) because I went to (insert school) so you don’t have to.",
+     "inspo": "https://www.instagram.com/p/DFMzB5sO4TF/"
+    },
+    {
+     "t": "It took me # full hours to (insert verb) this (insert noun) and I originally allotted myself # minutes.",
+     "inspo": "https://www.instagram.com/p/C_s9bBHxACz/"
+    },
+    {
+     "t": "(Insert noun) (insert noun) (insert noun) where the 3 themes for this (insert noun). And you guys I delivered.",
+     "inspo": "https://www.instagram.com/p/DFQmtK9x_w_/"
+    },
+    {
+     "t": "Take your (insert noun) from this to this.",
+     "inspo": "https://www.instagram.com/p/DHl84zXOnWK/"
+    },
+    {
+     "t": "I have to ask, girl, how do you (insert adjective) so good?",
+     "inspo": "https://www.instagram.com/p/DEnNQCEv0S6/"
+    },
+    {
+     "t": "I got to (insert verb) for (insert noun) (insert time), but let me just (insert verb) for a bit.",
+     "inspo": "https://www.instagram.com/p/DEgLL4XOMGi/"
+    },
+    {
+     "t": "Give me 10 seconds and I will let you know what one suits you best.",
+     "inspo": "https://www.instagram.com/p/DGsHot9xC6R/"
+    },
+    {
+     "t": "Give me 10 seconds and I will let you know if you have a (insert noun) or a (insert noun).",
+     "inspo": "https://www.instagram.com/p/DH-d8R2xUkT/"
+    },
+    {
+     "t": "Anyone even notice how some people look naturally (insert adjective) without doing anything crazy.",
+     "inspo": "https://www.instagram.com/p/DDKn9iXPSOS/"
+    },
+    {
+     "t": "If you’ve ever secretly (insert action) and hope no one noticed this is for you.",
+     "inspo": "https://www.instagram.com/p/DIUEhBYOica/"
+    },
+    {
+     "t": "Today we are going to play did you know (insert noun) edition.",
+     "inspo": "https://www.instagram.com/p/DDsm8Cny941/"
+    },
+    {
+     "t": "If this is your first time being (insert adjective) I am (insert name) and I am trying to make it (insert adjective) to (insert verb) by using (insert noun).",
+     "inspo": "https://www.instagram.com/p/DIFlyqrtHSg/"
+    },
+    {
+     "t": "My (insert noun) never (insert pain point) no matter what I do.",
+     "inspo": "https://www.instagram.com/p/DBeJWwWOtMw/"
+    },
+    {
+     "t": "(insert noun) level 1.",
+     "inspo": "https://www.instagram.com/p/DFvT9fMIoE6/"
+    },
+    {
+     "t": "Here are # of ways to make (insert noun).",
+     "inspo": "https://www.instagram.com/p/DGg2PpYpPsD/"
+    },
+    {
+     "t": "Those little (insert nouns) are called (insert name) I am a (insert title) and I am going to show you how (insert result).",
+     "inspo": "https://www.instagram.com/p/DGrS_7YRUo7/"
+    },
+    {
+     "t": "You want to know why it takes (insert noun) to get (insert result) again.",
+     "inspo": "https://www.instagram.com/p/DHLps0HiJ2L/"
+    },
+    {
+     "t": "If your (insert noun) goes (insert result) when you (insert verb) while (insert noun) and (insert adjective) really (insert result) by now you know you have (insert noun) so why aren't you doing a (insert noun) routine.",
+     "inspo": "https://www.instagram.com/p/DHGaZL2uwW0/"
+    },
+    {
+     "t": "If your (insert noun) is (insert adjective) like this, you are likely (insert diagnosis).",
+     "inspo": "https://www.instagram.com/p/DAbxF7ZSHq0/"
+    },
+    {
+     "t": "Stop buying your (insert noun) like this, and start buying them like this.",
+     "inspo": "https://www.instagram.com/p/DE5ONXRsxs3/"
+    },
+    {
+     "t": "Did you know this tip, it’s going to blow your mind.",
+     "inspo": "https://www.instagram.com/p/DHRrPveSTcg/"
+    },
+    {
+     "t": "If I (insert action) right now would you believe me if I told you (insert truth).",
+     "inspo": "https://www.instagram.com/p/DCcIsddvdu-/"
+    },
+    {
+     "t": "This is what (insert noun) looks like. I am a pro (insert title) and this is the proper way to (insert action).",
+     "inspo": "https://www.instagram.com/p/DEnW3Mmvswc/"
+    },
+    {
+     "t": "Does it actually matter what type of (insert noun) you use.",
+     "inspo": "https://www.instagram.com/p/DHMtL1GSsy-/"
+    },
+    {
+     "t": "You would need to (insert verb) (insert number) (insert noun) today to get the same (insert result) you grandparents obtained from just (insert verb) (insert number).",
+     "inspo": "https://www.instagram.com/p/DC4dQVdPuUS/"
+    },
+    {
+     "t": "Let’s (insert verb) our (insert noun).",
+     "inspo": "https://www.instagram.com/p/DHvgHMqRVWI/"
+    },
+    {
+     "t": "This is what you would (insert verb) for (insert person) if you weren't terrified to talk to them.",
+     "inspo": "https://www.instagram.com/p/C8FTNDKualt/"
+    },
+    {
+     "t": "When making (insert noun) the (insert noun) is just as important as the (insert noun).",
+     "inspo": "https://www.instagram.com/p/DDz9y_yyCkz/"
+    },
+    {
+     "t": "Today I am going to show you the # most common ways to order your (insert noun) at a (insert place/location).",
+     "inspo": "https://www.instagram.com/p/DD9tTgdCq_N/"
+    },
+    {
+     "t": "Guys this is so nerdy but it’s the coolest thing I have ever done with my (insert noun).",
+     "inspo": "https://www.instagram.com/p/DFpcFScJxjW/"
+    },
+    {
+     "t": "(insert noun), (insert noun), (insert noun), makes a (insert noun).",
+     "inspo": "https://www.instagram.com/p/DGB30hXBY7K/"
+    },
+    {
+     "t": "Here are # of (insert noun) from across the world, let’s break them down to their core components.",
+     "inspo": "https://www.instagram.com/p/DG39EdnJxuK/"
+    },
+    {
+     "t": "There are way too many (insert noun) in the world that sort of all look that same, but are they?",
+     "inspo": "https://www.instagram.com/p/DGojr4HBH4d/"
+    },
+    {
+     "t": "(insert noun), (insert noun), (insert noun), are the basic components of a (insert noun).",
+     "inspo": "https://www.instagram.com/p/DFJYlNVIzSa/"
+    },
+    {
+     "t": "Here's a little (insert noun) 101 for you.",
+     "inspo": "https://www.instagram.com/p/DIloBsPuj-B/"
+    },
+    {
+     "t": "These are the 3 most common mistakes I see when people are making (insert noun).",
+     "inspo": "https://www.instagram.com/p/DF9FMnIJpNJ/"
+    },
+    {
+     "t": "A quick guide to (insert verb) (insert noun) some basic and some unusual.",
+     "inspo": "https://www.instagram.com/p/DCPkRMtodQd/"
+    },
+    {
+     "t": "I see so many people using their (insert noun) just like this or maybe like this even when you (insert action). So let me show you the trick to perfectly (insert action).",
+     "inspo": "https://www.instagram.com/p/DETUL1KR3U_/"
+    },
+    {
+     "t": "Here’s how the form of (insert noun) you add into (insert noun) affects them.",
+     "inspo": "https://www.instagram.com/p/DD-sH_PPLJ4/"
+    },
+    {
+     "t": "Why (insert action) like a normal person, when you can be a psycho instead.",
+     "inspo": "https://www.instagram.com/p/DGRrGUKPoZb/"
+    },
+    {
+     "t": "This is everything I got for free on my (insert event).",
+     "inspo": "https://www.instagram.com/p/DGTqgBAxh3d/"
+    },
+    {
+     "t": "(insert noun) is my second (insert noun) so here are # of (insert noun) that I used to do a lot and I recommend my students as well.",
+     "inspo": "https://www.instagram.com/p/DFfX1XQTzfP/"
+    },
+    {
+     "t": "If you gave me (insert time frame) to get a job as a (insert title) this is what I would do.",
+     "inspo": "https://www.instagram.com/p/DHAewSpJVWu/"
+    },
+    {
+     "t": "Did you know if you have a (insert noun), (insert noun), (insert noun), (insert noun), (insert noun) then you can (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DGiv5Q0M1-Q/"
+    },
+    {
+     "t": "If you're the person who told me this I could kiss you right now because it literally saved my life.",
+     "inspo": "https://www.instagram.com/p/DIhOAUAPRMo/"
+    },
+    {
+     "t": "I bought all the (insert noun) so you could find out which are the best in each category and which is not worth your money.",
+     "inspo": "https://www.instagram.com/p/DFtu2nnyrTW/"
+    },
+    {
+     "t": "Here’s how I get people the best (insert noun) on (insert noun).",
+     "inspo": "https://www.instagram.com/p/DIhq7P8PguS/"
+    },
+    {
+     "t": "Did you know that there are # types of (insert noun).",
+     "inspo": "https://www.instagram.com/p/DIANQRkyYLb/"
+    },
+    {
+     "t": "Here’s how you can guess an almost perfect number every single time.",
+     "inspo": "https://www.instagram.com/p/DEDbAV7tpX5/"
+    },
+    {
+     "t": "Here is how I make (insert noun) that lasts up to (insert time frame) and only costs (insert $).",
+     "inspo": "https://www.instagram.com/p/DG_4uqYOrJ_/"
+    },
+    {
+     "t": "I teach (insert noun) to people like they are in kindergarten, and it's time for class.",
+     "inspo": "https://www.instagram.com/p/C-k_-Yev6DU/"
+    },
+    {
+     "t": "(insert noun) can be reversed so let’s talk about # things you can do to improve your (insert noun).",
+     "inspo": "https://www.instagram.com/p/DG9UDAUShLs/"
+    },
+    {
+     "t": "This is how much (insert noun) you would lose at the end of the day with a (insert metric) (insert noun).",
+     "inspo": "https://www.instagram.com/p/DFFuLlcK9j4/"
+    },
+    {
+     "t": "Did you know your (insert noun) are programmed to make your (insert result).",
+     "inspo": "https://www.instagram.com/p/DGcvCDdvEZ2/"
+    },
+    {
+     "t": "This might be the ultimate (insert person) hack.",
+     "inspo": "https://www.instagram.com/p/DGYjc0dxhU-/"
+    },
+    {
+     "t": "To (insert verb) the (insert metric) in this (insert noun) the average would have to (insert action) for (insert time frame).",
+     "inspo": "https://www.instagram.com/p/DFTappzSSBa/"
+    },
+    {
+     "t": "If you (insert verb) this (insert noun) this is the amount of (insert noun) your body would (insert result).",
+     "inspo": "https://www.instagram.com/p/DFGDnHYg6hf/"
+    },
+    {
+     "t": "The worst (insert noun) that you will regret buying for your (insert noun) is right here.",
+     "inspo": "https://www.instagram.com/p/DGPLBgRtX_g/"
+    },
+    {
+     "t": "(insert noun) how to (insert action) and still (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DIwSdSiIr2d/"
+    },
+    {
+     "t": "Use this, to pay for this.",
+     "inspo": "https://www.instagram.com/p/ChGIhcPPogC/"
+    },
+    {
+     "t": "I paid (insert $) to build this (insert noun) from scratch).",
+     "inspo": "https://www.instagram.com/p/DFqGUjORxG4/"
+    },
+    {
+     "t": "If I told you, you would (insert result) form (insert action) you would probably believe me right? Well here’s the thing...",
+     "inspo": "https://www.instagram.com/p/DDfdDshTsXK/"
+    },
+    {
+     "t": "How to budget with a (insert $) salary using this special (insert name) technique.",
+     "inspo": "https://www.instagram.com/p/DDU0jMMN-gr/"
+    },
+    {
+     "t": "I spent (insert $) on new (insert noun) for my (insert noun).",
+     "inspo": "https://www.instagram.com/p/DGN72MwpsAB/"
+    },
+    {
+     "t": "Here’s a quick what to (insert result) (insert metric) of you (insert noun) legally.",
+     "inspo": "https://www.instagram.com/p/DDmhkgqO1FN/"
+    },
+    {
+     "t": "(insert adjective) won’t get this but hopefully you will.",
+     "inspo": "https://www.instagram.com/p/DGOENqwSVC6/"
+    },
+    {
+     "t": "This is the exact order in which you should be (insert verb) for all of your (insert noun).",
+     "inspo": "https://www.instagram.com/p/DB4lAAPPbYZ/"
+    },
+    {
+     "t": "Why is it we are all so stressed about (insert noun) but we also all have a (insert noun) in (insert location).",
+     "inspo": "https://www.instagram.com/p/DFtSk25uUH_/"
+    },
+    {
+     "t": "Today my kids (insert noun) is due. So let’s (insert action).",
+     "inspo": "https://www.instagram.com/p/DEEFWvqttJd/"
+    },
+    {
+     "t": "There are # things I like to do when I buy a new (insert noun).",
+     "inspo": "https://www.instagram.com/p/DGMg-VPtL98/"
+    },
+    {
+     "t": "Here are # of things you have been putting off around",
+     "inspo": "https://www.instagram.com/p/DEd9agVJsuO/"
+    },
+    {
+     "t": "the house that you can get done in # minutes."
+    },
+    {
+     "t": "Show me the method of the best way to (insert result).",
+     "inspo": "https://www.instagram.com/p/DHxc_kEuDBo/"
+    },
+    {
+     "t": "# things everyone needs to know how to fix in an (insert location).",
+     "inspo": "https://www.instagram.com/p/DFbZEG2yJ1k/"
+    },
+    {
+     "t": "Why does nobody talk about the cost of (insert action).",
+     "inspo": "https://www.instagram.com/p/DIbM_TgS5se/"
+    },
+    {
+     "t": "Top # ways not to (insert action) to the (insert person) you (insert noun).",
+     "inspo": "https://www.instagram.com/p/DDqCq5hpH56/"
+    },
+    {
+     "t": "Top # deadliest (insert noun) that can kill (insert living thing) in one (insert verb).",
+     "inspo": "https://www.instagram.com/reel/CyB9bKLOoyp/?igsh=YWJ2cm11Znl4cGZs"
+    },
+    {
+     "t": "So this is (insert weight) of (insert noun) if I (insert verb) that to a (insert noun) what is that equivalent to for humans.",
+     "inspo": "https://www.instagram.com/reel/DFhtYRTynQA/?igsh=dHlkZ29zdXNmODM1"
+    },
+    {
+     "t": "What is this? This is your (insert description of visual) and this is this #1 reason that (insert noun) die.",
+     "inspo": "https://www.instagram.com/p/DDm0s8rsNV0/"
+    },
+    {
+     "t": "The easiest way to keep you (insert noun) (insert adjective) is to pretend...",
+     "inspo": "https://www.instagram.com/p/DDP6BaYxh8v/"
+    },
+    {
+     "t": "If you're wanting to transfer your (insert noun) from this into (insert noun).",
+     "inspo": "https://www.instagram.com/p/DEAzDZxS0EH/"
+    },
+    {
+     "t": "Let’s see how many (insert noun) we can get out of this.",
+     "inspo": "https://www.instagram.com/p/DGZSeEvvepa/"
+    },
+    {
+     "t": "This was the most popular (insert noun) in all of (insert year).",
+     "inspo": "https://www.instagram.com/p/DFT4wGoPISG/"
+    },
+    {
+     "t": "Did you know that you could (insert verb) a year's worth of (insert noun) in (insert time frame).",
+     "inspo": "https://www.instagram.com/p/DDQwKwgx4iX/"
+    },
+    {
+     "t": "That is crazy.",
+     "inspo": "https://www.instagram.com/reel/DEluu94R-dc/?igsh=ZHF4MXBod2pnODMx"
+    },
+    {
+     "t": "Give me 60 seconds to show you how to (insert action) for the first time after (insert life event).",
+     "inspo": "https://www.instagram.com/reel/DC8EmdBPqWT/?igsh=MTAyNTFobmFzenY1eg=="
+    },
+    {
+     "t": "Want a (insert noun) that (insert dream result) even when you (insert action).",
+     "inspo": "https://www.instagram.com/reel/DGMiUGoPLmU/?igsh=ZDR4czk2ZzNnMHYy"
+    },
+    {
+     "t": "Mom/Dad of # of kids, here is how I treat being a mom/dad as a job.",
+     "inspo": "https://www.instagram.com/reel/Cx568_TA6DP/?igsh=aXhrb3phdmV6bDk3"
+    },
+    {
+     "t": "# minutes ago (insert pain point) and had (insert pain",
+     "inspo": "https://www.instagram.com/reel/DFp0aJjuEq"
+    },
+    {
+     "t": "point) if you want to (insert dream result), here is how you do it under # minutes."
+    },
+    {
+     "t": "If you have a (insert noun) in your house and a (insert noun) I am going to show you guys the # of the best things we did to (insert dream outcome).",
+     "inspo": "https://www.instagram.com/reel/DHe4tCOyyJP/?igsh=am9scXViZGtwcjBp"
+    },
+    {
+     "t": "If I could suggest any tip to any (insert person) out these it would be this.",
+     "inspo": "https://www.instagram.com/reel/DFBFcSLSgHL/?igsh=OXY0b2d2YjRlaTJt"
+    },
+    {
+     "t": "If you want to do this in (insert year). If you want (insert dream result) you have 3 main options to make it happen. I am going to go over them right now.",
+     "inspo": "https://www.instagram.com/reel/DEX6xCiPIqQ/?igsh=ZnR4cXQyeXdzeTl5"
+    },
+    {
+     "t": "Your (insert noun) is to (insert adjective) and (insert adjective). Here are # of (insert noun) to (insert result).",
+     "inspo": "https://www.instagram.com/reel/DEKxvNauJNa/?igsh=dGQzaW41MGVva3p5"
+    },
+    {
+     "t": "If you (insert verb) and (insert action) and it doesn't (insert result) it’s time to (insert action).",
+     "inspo": "https://www.instagram.com/reel/DDxwEtsyLDo/?igsh=MTA0cTFrN3gzbHU0eQ=="
+    },
+    {
+     "t": "I just made over # of (insert noun) in under (insert time) and I will show you how I did it.",
+     "inspo": "https://www.instagram.com/reel/DFhLiCCRCxz/?igsh=emhjdHVhdHFwM3lo"
+    },
+    {
+     "t": "If you want to add (insert noun) to you (insert noun) in (insert year) and you don’t know what (insert noun) to get I got you.",
+     "inspo": "https://www.instagram.com/reel/DF82wujO17l/?igsh=MWd3ZGR4NWRtN3F2eg=="
+    },
+    {
+     "t": "If you storing your (insert noun) in (insert noun) stop what you're doing and watch this video.",
+     "inspo": "https://www.instagram.com/reel/DE0ZdAMpZpp/?igsh=MWlubWdoMTZidGxyZA=="
+    },
+    {
+     "t": "We spent $ of (insert noun) for our family of #, and this will last us (insert time frame).",
+     "inspo": "https://www.instagram.com/reel/DGPAOVtgP2p/?igsh=cW1sYXI2ajh3b24="
+    },
+    {
+     "t": "People always ask me (insert name) (insert fact) (insert question) well, let’s find out.",
+     "inspo": "https://www.instagram.com/reel/DDkR4liv0sV/?igsh=MWNqZGcycDk4Z2c1Zw=="
+    },
+    {
+     "t": "If you’re wondering why when you (insert action) and don’t (insert result). Then proceed to (insert action) and (insert result). It’s because you are not doing this.",
+     "inspo": "https://www.instagram.com/reel/DEbPfOAs0Jj/?igsh=ZXcwZGlzamxiY3J3"
+    },
+    {
+     "t": "Whatever you do, do not let you (insert person) (insert action).",
+     "inspo": "https://www.instagram.com/reel/DFvEpXyMsWi/?igsh=cjJtZ20zenNhdTh2"
+    },
+    {
+     "t": "I am sick of hearing this word (insert word).",
+     "inspo": "https://www.instagram.com/reel/DGyTRjPs-tM/?igsh=MW02MDcwNXppdDJ6OQ=="
+    },
+    {
+     "t": "It starts off like this...",
+     "inspo": "https://www.instagram.com/reel/DC8xcCbJVSw/?igsh=MWx1YzNobWpud3Qydw=="
+    },
+    {
+     "t": "After (insert time frame) of research here is why I choose (insert noun) and started (insert action).",
+     "inspo": "https://www.instagram.com/reel/DDcNdiARaeE/?igsh=MWdtaTluNHhhemxvbA=="
+    },
+    {
+     "t": "Does your (insert person) (insert action) like this?",
+     "inspo": "https://www.instagram.com/reel/DEKcWm2Ipy-/?igsh=Ym5hcno0NXM2Ymwz"
+    },
+    {
+     "t": "If you have a (insert person) at home, then (insert action) will dramatically change their (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DGqD6D4hoJq/?igsh=MXJkbG92Mjl1andzbg=="
+    },
+    {
+     "t": "I built this (insert noun) for (insert $).",
+     "inspo": "https://www.instagram.com/reel/DDANx1BxN_O/?igsh=ZzdwODhsdHV4Ymp2"
+    },
+    {
+     "t": "I bought this (insert noun) for (insert $) and let me show you what I did next.",
+     "inspo": "https://www.instagram.com/reel/DIABtwhxH-X/?igsh=MXBjOWx1N2VjbDAzaQ=="
+    },
+    {
+     "t": "In (insert year) the (insert company/person) introduced the (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DIqAW_ARP4Y/?igsh=cXNqaDM5Mjd1eTQw"
+    },
+    {
+     "t": "Here’s the only way I will ever (insert action).",
+     "inspo": "https://www.instagram.com/reel/DIrAzqmhy1k/?igsh=MWIxb2syY2N2Y2dobA=="
+    },
+    {
+     "t": "So I spent (insert $) at (insert store) on my last trip.",
+     "inspo": "https://www.instagram.com/reel/DElNzz_u22g/?igsh=MTFhNXAyNmJucGJq"
+    },
+    {
+     "t": "I turned one (insert noun) into # different (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DFD6TSypE2P/?igsh=NXJ1am00cG94ZnE1"
+    },
+    {
+     "t": "(insert company) did not sponsor me this year, so here is how to make their (insert noun) at home.",
+     "inspo": "https://www.instagram.com/reel/DCkHvJ1z-al/?igsh=MWs4MHBvdHdvMnFpeA=="
+    },
+    {
+     "t": "Want a (insert person) who (insert dream result) every time, even when you don’t (insert noun/action).",
+     "inspo": "https://www.instagram.com/reel/DGhCeDQPmKV/?igsh=MWpxNHViZHFkaXVobA=="
+    },
+    {
+     "t": "It’s (insert noun) season, so let’s make a (insert noun) for your (insert person).",
+     "inspo": "https://www.instagram.com/reel/DISbkqXJ5SD/?igsh=NTRvbzNtYnNtNnN5"
+    },
+    {
+     "t": "Your favorite (insert noun) hacks from (insert year).",
+     "inspo": "https://www.instagram.com/reel/DDprbmqSyib/?igsh=MWFxeTBvbDltN3EyNw=="
+    },
+    {
+     "t": "# years as a (insert occupation) you guys still don’t believe me when I say these things.",
+     "inspo": "https://www.instagram.com/reel/DIAPFYlsfuX/?igsh=MWd4d3ZpaWpodXRpbQ=="
+    },
+    {
+     "t": "It’s wild to think (insert type of stores) still sell (insert noun) for (insert result). But not everyone knows they actually (insert result).",
+     "inspo": "https://www.instagram.com/reel/DFV58iERvGm/?igsh=bmw0eXNhamZzZm54"
+    },
+    {
+     "t": "I am not a DIY guy/girl but I am going to show you how I spent (insert $) to transform my (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DG8vTC4pie4/?igsh=cDI2aWtlc3ljMHZr"
+    },
+    {
+     "t": "3 (insert noun) we do not recommend for the first time (insert noun) owners/users.",
+     "inspo": "https://www.instagram.com/reel/DB34v2osmcT/?igsh=MWdhOGJ6MzZ0aXVmcQ=="
+    },
+    {
+     "t": "How to stop (insert verb).",
+     "inspo": "https://www.instagram.com/reel/C15ByRUp1Rv/?igsh=ZTR6ejYwdWY0YjUx"
+    },
+    {
+     "t": "People keep asking me what to do with (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DHTamvwsQu8/?igsh=MXd6OXU5NDJ4enJxZg=="
+    },
+    {
+     "t": "Does (insert noun) really kill (insert live thing).",
+     "inspo": "https://www.instagram.com/reel/DCvxgmazwDW/?igsh=Y2pjMm1jeWI2MXZz"
+    },
+    {
+     "t": "I am going to show you how to (insert verb) your (insert noun) so they don’t (insert pain point).",
+     "inspo": "https://www.instagram.com/reel/DGWHu_rSbku/?igsh=MWxoMjl1azExZ29qZQ=="
+    },
+    {
+     "t": "# things you should never put in the (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DDxoAs_TciE/?igsh=MWc4anZoZXl0ZTM3ZA=="
+    },
+    {
+     "t": "Almost everyone thinks they know how to (insert action).",
+     "inspo": "https://www.instagram.com/reel/DA9e_qHyahV/?igsh=MW05NGd1bHJ0YnBycw=="
+    },
+    {
+     "t": "Let’s start by mixing (insert noun) and (insert noun) and I am going to give it a good shake. What happens?",
+     "inspo": "https://www.instagram.com/reel/DBU47L9SRQ4/?igsh=MTNyMjBuNDVzc3Z2dA=="
+    },
+    {
+     "t": "Apparently if you...",
+     "inspo": "https://www.instagram.com/reel/DFViUxyuruw/?igsh=MXhldXVhOWk2YmozZw=="
+    },
+    {
+     "t": "Let’s get this brand new (insert noun) (insert action) so we can put it to good use.",
+     "inspo": "https://www.instagram.com/reel/DH3cSc0Rs3X/?igsh=MW4xdnJrNTFoZHh5Zw=="
+    },
+    {
+     "t": "Throw out you (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DCVGFh9yqMK/?igsh=MXIzM3dmMGp6bXk0Ng=="
+    },
+    {
+     "t": "This one mistake can actually kill your (insert living thing).",
+     "inspo": "https://www.instagram.com/reel/DGrhiv8zOQQ/?igsh=aTA5aWNpbGExb21n"
+    },
+    {
+     "t": "This is kind of gross but I had to share.",
+     "inspo": "https://www.instagram.com/reel/DG1lPtBS_Lh/?igsh=Z29oYzkzNXoyamMy"
+    },
+    {
+     "t": "(insert name), how do you (insert result)?",
+     "inspo": "https://www.instagram.com/reel/DIZzqD9u-cJ/?igsh=NDF2aGFoemQyY2F3"
+    },
+    {
+     "t": "We are going to text (insert noun), today on how (insert adjective) is it.",
+     "inspo": "https://www.instagram.com/reel/DIRbQ9PvbTm/?igsh=MTB2ZWE5dzRtYjB2Mg=="
+    },
+    {
+     "t": "All you need is a (insert amount) of (insert noun) and you can turn (insert amount) of (insert noun) into",
+     "inspo": "https://www.instagram.com/reel/DH3Kn86stmI/?igsh=MjN5MWZwb3B1dGc3"
+    },
+    {
+     "t": "(insert result)."
+    },
+    {
+     "t": "Here are # (insert noun) that you should never (insert action).",
+     "inspo": "https://www.instagram.com/reel/DG2_ufDxNQJ/?igsh=dHdyNHh6bDducTMw"
+    },
+    {
+     "t": "If I can’t do it in one step, I am not doing it. This is the #1 most efficient way to (insert verb) (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DCK537Ry9-c/?igsh=MTZndGo0NzBhbDd5ZQ=="
+    },
+    {
+     "t": "When (insert occurrence) you will probably need a better (insert noun) than this.",
+     "inspo": "https://www.instagram.com/reel/DHzjcH2t5Rh/?igsh=NTRjNmo5NGFvczJ6"
+    },
+    {
+     "t": "I found out why (insert noun) wasn’t (insert result). So I am going to tell you what you’re doing wrong.",
+     "inspo": "https://www.instagram.com/reel/DH_Y1jnsjde/?igsh=MnZhZDJqM3BtMDFl"
+    },
+    {
+     "t": "This is the ultimate master trick to (insert result) in just # minutes.",
+     "inspo": "https://www.instagram.com/reel/DHB1amjNDLk/?igsh=NWkxemthMXo5MWU1"
+    },
+    {
+     "t": "Did you know you only need # of ingredients to make (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DEYRmDGRTaU/?igsh=dXc4ZnVjcm5pbWpn"
+    },
+    {
+     "t": "I am willing to bet, this (insert noun) is older than you.",
+     "inspo": "https://www.instagram.com/reel/DEkn1RAxZur/?igsh=YXhvc3l1aGxiYmIw"
+    },
+    {
+     "t": "Did you know our chicken is dunked in chlorine?",
+     "inspo": "https://www.instagram.com/reel/DGGSGPGOKMa/?igsh=cXFta2FoOGRkMDRz"
+    },
+    {
+     "t": "The viral (insert noun) hack that landed me in (insert news/magazine outlet).",
+     "inspo": "https://www.instagram.com/reel/CzohD-xx_17/?igsh=MTJocjlmaW5vcWEzZg=="
+    },
+    {
+     "t": "I am a # generation (insert title) and I hope this shows you why you should (insert action) when (insert task).",
+     "inspo": "https://www.instagram.com/reel/DFOOvvaxdnT/?igsh=MTM5Z3JyMmU1MWJkcA=="
+    },
+    {
+     "t": "Here are the # (insert noun) items you need to throw in the garbage right now.",
+     "inspo": "https://www.instagram.com/reel/DDgfQ8CqiQA/?igsh=cGw3YXVrYXFhbXpx"
+    },
+    {
+     "t": "We’re going to see if it’s true, that (insert noun) are so filled with toxins that they don’t burn when you hit them with a blow torch.",
+     "inspo": "https://www.instagram.com/reel/DEn8q3Av5Qw/?igsh=ZjhrcmIxMXhpcGJ0"
+    },
+    {
+     "t": "Believe it or not, this simple device can prevent (insert pain point), (insert pain point), and (insert pain point).",
+     "inspo": "https://www.instagram.com/reel/C9QruINS4JX/?igsh=MXF2MWd2OWVnZXFqMw=="
+    },
+    {
+     "t": "Here’s why I never use a (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DDK76uDzcV2/?igsh=aWV1cXd1NHp6c2U3"
+    },
+    {
+     "t": "Did you know you could take a (insert noun) like this, and quick (insert action).",
+     "inspo": "https://www.instagram.com/reel/DHV1A68Rl1I/?igsh=aWl3bml2a2dnenF5"
+    },
+    {
+     "t": "Here are # (insert noun) as a (insert title) I would never own.",
+     "inspo": "https://www.instagram.com/reel/DGOAQp_xX5D/?igsh=dHM1a3NrYXlsMXM1"
+    },
+    {
+     "t": "Want to find out what’s hiding inside one of these (insert noun) when they are not properly maintenanced?",
+     "inspo": "https://www.instagram.com/reel/DD3L0x_yzh5/?igsh=MXV6bWI2bngyeGF5cw=="
+    },
+    {
+     "t": "What I eat in a day on the (insert noun) diet.",
+     "inspo": "https://www.instagram.com/reel/DELePTnSGAD/?igsh=MWVwaHR5dmwwdG9qOQ=="
+    },
+    {
+     "t": "These are # of (insert noun) I would not own as a (insert title).",
+     "inspo": "https://www.instagram.com/reel/DFF6w_INWWc/?igsh=ZXJ3OHp4c3VsbGVy"
+    },
+    {
+     "t": "You should be able to look at her/his (insert noun) and see if come up to her/his (insert noun) here.",
+     "inspo": "https://www.instagram.com/reel/DIj99kYuTk0/?igsh=dGpkamZyMmhvYnF1"
+    },
+    {
+     "t": "If you see (insert symptom), (insert symptom) especially on a (insert type of noun) you better worry about what’s called (insert name).",
+     "inspo": "https://www.instagram.com/reel/DCkmbAcx2zN/?igsh=MTZkcmIyMHV4bDR4cQ=="
+    },
+    {
+     "t": "If you have a (insert noun) and you see that the (insert noun) is (insert observation) that's a dead giveaway that they are (insert action).",
+     "inspo": "https://www.instagram.com/reel/DBZtE6ERLOK/?igsh=MWQ4cG84NmE1YTZncw=="
+    },
+    {
+     "t": "(insert name), overused (insert noun)?",
+     "inspo": "https://www.instagram.com/reel/DDw2899RsgM/?igsh=a3VqZ3pyaDRkN3E5"
+    },
+    {
+     "t": "Here are # human foods that can kill your (insert living thing).",
+     "inspo": "https://www.instagram.com/reel/DDZ30LXs9oL/?igsh=MXg3Y3N1dDZzZW5lMg=="
+    },
+    {
+     "t": "Before you ever take you (insert living thing) on a (insert action) for the first time you need to watch this.",
+     "inspo": "https://www.instagram.com/reel/DFq5P8VSzVD/?igsh=ZXFoN3VsOHV0dmRr"
+    },
+    {
+     "t": "Strange (insert noun) behaviors explained.",
+     "inspo": "https://www.instagram.com/reel/DF3E-zSuGCe/?igsh=YWJjdmVtOWt6YnVu"
+    },
+    {
+     "t": "(insert name) what is your (insert title) trigger?",
+     "inspo": "https://www.instagram.com/reel/DHyUjujMh6O/?igsh=MWtjNWVyZmF0NGRsaA=="
+    },
+    {
+     "t": "What’s the most overrated (insert noun)?",
+     "inspo": "https://www.instagram.com/reel/DDPtPtwMZ9h/?igsh=ampodmR0ZHhvbGJr"
+    },
+    {
+     "t": "The top # (insert noun) for (insert target audience).",
+     "inspo": "https://www.instagram.com/reel/DGlwOhMRkyG/?igsh=a293bmEydGlhNXFy"
+    },
+    {
+     "t": "Here are the # (insert noun) that are the least likely to (insert result).",
+     "inspo": "https://www.instagram.com/reel/C6Zculqy94L/?igsh=Mzkyb2RoMW9kcWg0"
+    },
+    {
+     "t": "If you (insert action) for (insert timeframe) what would happen?",
+     "inspo": "https://www.instagram.com/reel/DF-vR6fJuoY/?igsh=aHY0d3lyaTBiaTNy"
+    },
+    {
+     "t": "This (insert noun) has something in it called (insert",
+     "inspo": "https://www.instagram.com/reel/DI6uLtcJhqi/"
+    },
+    {
+     "t": "name). (insert verb) enough of these and they will kill you."
+    },
+    {
+     "t": "Here are # of things, every (insert person) should keep in their (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DIKsKR_PkNr/?igsh=MTJ1MjZyeXk1MmFreQ=="
+    },
+    {
+     "t": "Man this, (insert noun) in (insert location) is trash. Maybe I should just get this cheap (insert noun). Yeah I wouldn't do that if I were you.",
+     "inspo": "https://www.instagram.com/reel/DE0C6tWPrdA/?igsh=bHJ5ZGpoYTBkZ2hs"
+    },
+    {
+     "t": "This (insert noun) isn't bad for you. Yeah it has some (insert noun) but what does that even mean?",
+     "inspo": "https://www.instagram.com/reel/DIShYdlpxE_/?igsh=MXBnNDE0bGhwZGNsdQ=="
+    },
+    {
+     "t": "So most people don’t know that on a (insert noun) there is one (insert noun) every (insert noun) owner always (insert action).",
+     "inspo": "https://www.instagram.com/reel/DB7bgr7yH6v/?igsh=OGZwM2g0YjFzdjJ2"
+    },
+    {
+     "t": "0 calorie (insert noun) I am not joking these are literally 0 calories.",
+     "inspo": "https://www.instagram.com/reel/DDvfNslO9bO/?igsh=MW51anowazI1OTByaw=="
+    },
+    {
+     "t": "This guy bought a failing (insert type) company for (insert noun). Now it’s worth over (insert $).",
+     "inspo": "https://www.instagram.com/reel/DEz3aett57y/?igsh=cjI1ZTZkaGxuanNh"
+    },
+    {
+     "t": "Stop wearing (insert noun), it really is just like wearing (insert analogy to represent damage).",
+     "inspo": "https://www.instagram.com/reel/DGD75qfOv40/?igsh=MTBwcXdhdTExazBmaA=="
+    },
+    {
+     "t": "We all have that one (insert label) in our life.",
+     "inspo": "https://www.instagram.com/reel/DG_UiWgyUgO/?igsh=eTdqYm42czV1OGM0"
+    },
+    {
+     "t": "But it’s just an (insert noun) and it’s (insert positive) how bad could it be? Well this (insert noun) has the same amount of (insert metric) as # (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DD1SdWGv8WW/?igsh=cG4wcXBwNjR4Mzk="
+    },
+    {
+     "t": "What if I told you that you could eat this entire jar of (insert noun) for less calories than 2 servings of their (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DG4GxNOuDk2/?igsh=YzI3ODhlaTRkbTk0"
+    },
+    {
+     "t": "A # calorie deficit per day, for a month should be around (insert pounds/kilos) of weight loss.",
+     "inspo": "https://www.instagram.com/reel/DIjYAm5IQ_R/?igsh=MXNrOTA4NDJzNjFiYQ=="
+    },
+    {
+     "t": "Welcome back to “I can’t (insert dream result)” a series where I show you (insert routine/tutorial/steps to insert result) that take less than (insert time) to do/make.",
+     "inspo": "https://www.instagram.com/reel/DGD3gXtJSNH/?igsh=MW5tajcycHl3OXY4MQ=="
+    },
+    {
+     "t": "What I am (insert verb) on my (insert goal) journey, (insert result) last month.",
+     "inspo": "https://www.instagram.com/reel/DEikNFLuFP2/?igsh=MXJrNHo5NThqNjZ4Mg=="
+    },
+    {
+     "t": "If your (insert current state) you can’t just (insert result) like everyone else.",
+     "inspo": "https://www.instagram.com/reel/C5B64cPIrhi/?igsh=MXZpYmlzc3RpNWFobA=="
+    },
+    {
+     "t": "After over a decade of (insert action) here is what I wish someone would have told me from the start.",
+     "inspo": "https://www.instagram.com/reel/DImQ3laRb30/?igsh=MW9idTU1aWI2dTN4aw=="
+    },
+    {
+     "t": "To everyone just doing (insert #) (insert action). Stop that.",
+     "inspo": "https://www.instagram.com/reel/DDSXasqCf_S/?igsh=MWtneXdyaHk4YnM0cg=="
+    },
+    {
+     "t": "If you want to (insert dream result), (insert action) is the worst thing you can do.",
+     "inspo": "https://www.instagram.com/reel/DFGOcEtIjFv/?igsh=cGRsbjl6NzkwdA=="
+    },
+    {
+     "t": "This is (insert metric) the exact same amount of (insert noun) you build everyday. If you (insert action) hard (insert #) times per week.",
+     "inspo": "https://www.instagram.com/reel/DCXFyoBobxU/?igsh=M3NtNzY2OHp2d3My"
+    },
+    {
+     "t": "You want you (insert noun) to look like these? So did this guy.",
+     "inspo": "https://www.instagram.com/reel/DIJkuM_OW8I/?igsh=dWJiYTUwNWc5dXlp"
+    },
+    {
+     "t": "If I had 90 days to go from being (insert current state) to (insert dream result) here’s exactly how I would do it!",
+     "inspo": "https://www.instagram.com/reel/DE_2hH-M11D/?igsh=bGN4M2MzNjltaGln"
+    },
+    {
+     "t": "You are (insert adjective) than you think.",
+     "inspo": "https://www.instagram.com/reel/DCmTJe5NpZ5/?igsh=c3poZmcycDZ4dWZn"
+    },
+    {
+     "t": "You can put on/take off (insert metric) on your (insert mile/exercise/vertical/etc) in one workout with these simple tips.",
+     "inspo": "https://www.instagram.com/reel/DDxVEiCRlG8/?igsh=MW1zemVyMWh0MWZ4dQ=="
+    },
+    {
+     "t": "If you have (insert symptom) you probably have (insert condition).",
+     "inspo": "https://www.instagram.com/reel/C8ht9iwpUk6/?igsh=dzVwbWRsaHdrYmp4"
+    },
+    {
+     "t": "If you (insert action) but don't when to (insert action). You could be losing up to (insert metric) of you (insert dream result) without even realizing it.",
+     "inspo": "https://www.instagram.com/reel/DGLVKBUR6W0/?igsh=dm9tdTd6cGt4bDZj"
+    },
+    {
+     "t": "If your (insert verb) (insert noun) and then (insert noun) and then (insert noun) that is literally the worst thing you could be doing.",
+     "inspo": "https://www.instagram.com/reel/DCCjwkbC7Oi/?igsh=MXNpZGJvdGRmdjU0aA=="
+    },
+    {
+     "t": "The worst possible thing that can happen to a man/woman is developing (insert result).",
+     "inspo": "https://www.instagram.com/reel/DDfxpOkAk5a/?igsh=MTZkMDNjMWpuOGF1cg=="
+    },
+    {
+     "t": "I grew about # (insert metric) in the past year at (insert age) by fixing my (insert condition) and (insert condition).",
+     "inspo": "https://www.instagram.com/reel/DEjBuqtxzZU/?igsh=MWxreTIycmhydjZzcQ=="
+    },
+    {
+     "t": "Person #1: (insert large number)\n Person #2: What are you doing?\n Person #1: (insert action) I want to get a (insert dream result) before (insert time).",
+     "inspo": "https://www.instagram.com/reel/DI1viVSN5N9/?igsh=bDd2eG9iczRwZ3I1"
+    },
+    {
+     "t": "So you want to impress you (insert person) when you (insert action) this (insert upcoming time).",
+     "inspo": "https://www.instagram.com/reel/DI2FmNmK-AN/?igsh=M284Y3o5ZXlxamg1"
+    },
+    {
+     "t": "Person #1: What aren't my (insert noun) (insert adjective)?\n Person #2: It’s because your (insert common mistake)",
+     "inspo": "https://www.instagram.com/reel/DCUaqmTzGkG/?igsh=MWlna2gyeXhvYmdrdA=="
+    },
+    {
+     "t": "If you want to be the (insert adjective) person in the room, it all starts when you (insert action).",
+     "inspo": "https://www.instagram.com/reel/DDxd-jpvwNz/?igsh=b3I4ODBzdG5tMGIw"
+    },
+    {
+     "t": "If you have (insert pain point) but not much time to (insert action) and you want to (insert result) then save these (insert noun) and (insert noun) steps/routines/tips.",
+     "inspo": "https://www.instagram.com/reel/DGbQ6H0t1Mv/?igsh=eW5yaWtyeTJzdzUx"
+    },
+    {
+     "t": "I’ve had a (insert drea result) since I was (insert age).",
+     "inspo": "https://www.instagram.com/reel/DHmabeBSFJT/?igsh=ZWUxbWJkNjBhaGV2"
+    },
+    {
+     "t": "The reason I can (insert result) and be comfortable, not have any (insert pain point) is this right here.",
+     "inspo": "https://www.instagram.com/reel/DF0vHL3Pahk/?igsh=MTg1OGRxOWN0dDJ2bA=="
+    },
+    {
+     "t": "I spent (insert #) whole years with (insert condition) so you don’t have too.",
+     "inspo": "https://www.instagram.com/reel/C8fU6cyP3Hc/?igsh=MXF0aGVjNnZtMzJkaw=="
+    },
+    {
+     "t": "I have a (insert metric) (insert noun) because this is one of my workouts/routines/steps/tips/strategies/methods.",
+     "inspo": "https://www.instagram.com/reel/DAB359mSW5F/?igsh=MTlleXp4Yms4Mm80Mw=="
+    },
+    {
+     "t": "If you can’t (insert skill), then follow this one minute routine/progressional/tutorial and you will have (insert skill) by the end of this video.",
+     "inspo": "https://www.instagram.com/reel/DEd6_6yJOi3/?igsh=MXN0bW9lb3QwcHVuaQ=="
+    },
+    {
+     "t": "If your (insert current state) then the easiest way to have (insert dream state) is to have (insert result).",
+     "inspo": "https://www.instagram.com/reel/DGefW1ANb0D/?igsh=bXZreWliZ2thb2Vz"
+    },
+    {
+     "t": "What would happen to you (insert noun) if you only (insert action) for an entire week.",
+     "inspo": "https://www.instagram.com/reel/DFyxVP4xBm6/?igsh=MXdmM2xhdTBlMDRjNA=="
+    },
+    {
+     "t": "Taking a (insert noun) can increase your (insert result) but only with one strategy.",
+     "inspo": "https://www.instagram.com/reel/C_z-Hy2S4j7/?igsh=d3diN3lldGZ6cWZz"
+    },
+    {
+     "t": "If you’re serious about getting (insert result) then this is the only video you will ever need so save it for later and watch till the end.",
+     "inspo": "https://www.instagram.com/reel/CsVU4YTuQlg/?igsh=MWE3a2R0NWxqNXJrdQ=="
+    },
+    {
+     "t": "If I had to start over and (insert verb) my (insert noun) from scratch, these are the only (insert noun) I would do for someone that is new to (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DGR8OoSsssd/?igsh=MTBmOG9nbjhrZ24zcg=="
+    },
+    {
+     "t": "Let’s see what’s inside (insert noun).",
+     "inspo": "https://www.instagram.com/reel/C9z8e7aO6Z4/?igsh=MXdrZmdjaTZ3ZHI5cA=="
+    },
+    {
+     "t": "This is the reason (insert noun) is the size they are.",
+     "inspo": "https://www.instagram.com/reel/DFUrWD3P_uA/?igsh=YzI4NmZveTc3ZDQy"
+    },
+    {
+     "t": "Here is a tier list of the best (insert noun) sources based off of how good they are for you (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DCuVL0VPLjU/?igsh=MXgzZDd5NXNvaG02aA=="
+    },
+    {
+     "t": "I don’t really show the (insert noun) a lot of love because I don’t like (insert action) but today I am going to show you (insert action).",
+     "inspo": "https://www.instagram.com/reel/DExHLTotGlt/?igsh=MTRxN3c4bm13MzF4Mw=="
+    },
+    {
+     "t": "What if I told you to (insert verb) # (insert noun) everyday?",
+     "inspo": "https://www.instagram.com/reel/DFKru9CSKpb/?utm_source=ig_web_copy_link"
+    },
+    {
+     "t": "What would happen if you (insert dangerous action).",
+     "inspo": "https://www.instagram.com/reel/DHgpcAXJMT8/?igsh=cmVoZ3VvOGM0bDJo"
+    },
+    {
+     "t": "F*ck it, I am going to role # of (insert noun) in 60 seconds.",
+     "inspo": "https://www.instagram.com/reel/DEnKwgGJi9p/?igsh=MWV0eTU3YjhuYndsbA=="
+    },
+    {
+     "t": "This is what a full (insert time) (insert action) looks like at top # (insert school) in (insert location).",
+     "inspo": "https://www.instagram.com/reel/DFbEwDjTJh-/?igsh=anFpdWFkM2ExajZo"
+    },
+    {
+     "t": "What’s hommies, I am going to give you a cash course of what (insert noun) to ask for, based on what you want that (insert noun) to do for you.",
+     "inspo": "https://www.instagram.com/reel/DFD3FqAvSh9/?igsh=MW11eGZhNmF5bDBuZQ=="
+    },
+    {
+     "t": "If your between the heights (insert height) to (insert height).",
+     "inspo": "https://www.instagram.com/reel/DEaf5GfpUy7/?igsh=MXNsaDJtNHlnd21jMA=="
+    },
+    {
+     "t": "This is a great trick.",
+     "inspo": "https://www.instagram.com/reel/DJC1PslvU1Z/?igsh=a2QzbGZyMm92Y241"
+    },
+    {
+     "t": "(insert $) in (insert time) and people still think you need a 9-5.",
+     "inspo": "https://www.instagram.com/reel/DIXVEpRSrDR/?igsh=MXA3a3FodmNwenNl"
+    },
+    {
+     "t": "They say you can’t (insert result) with (insert noun) but they're wrong.",
+     "inspo": "https://www.instagram.com/reel/C17LtU2Ltov/?igsh=bmkzMm1saG04cTdh"
+    },
+    {
+     "t": "Here are # of pricing mistakes we made when starting our (insert business).",
+     "inspo": "https://www.instagram.com/reel/DGmFoxiSikU/?igsh=ZTdzenI5aDdhbDVq"
+    },
+    {
+     "t": "# things I'd do if I were to re-start (insert industry/niche/occupation/hobby).",
+     "inspo": "https://www.instagram.com/reel/DGVJ3n3SGhc/?igsh=MXQwbWJwcGg2cjc1eA=="
+    },
+    {
+     "t": "The (insert noun) of a (insert noun) will tell you a lot about the (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DGT9NI2pbX5/?igsh=MWhnaDh3NTZhdHA1eg=="
+    },
+    {
+     "t": "Here are some space saving (insert noun) hacks that saved our small space.",
+     "inspo": "https://www.instagram.com/reel/DHWAfqwv5Xf/?igsh=cm93YWIwemxvZDYy"
+    },
+    {
+     "t": "Do you feel (insert pain point) by your (insert noun) consistent (insert pain point).",
+     "inspo": "https://www.instagram.com/reel/DCXqEOfya7M/?igsh=MXRmZjR6M2VqbjdycA=="
+    },
+    {
+     "t": "My friends and I turned this (insert adjective) (insert noun) into this (insert adjective) (insert noun) in just (insert time).",
+     "inspo": "https://www.instagram.com/reel/DG8YeQTs9XW/?igsh=MmFvMDh6MHV1cG53"
+    },
+    {
+     "t": "What happened to (insert adjective) (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DA_7YdHo3S2/?igsh=MWwzZWxuOTdrODU5eA=="
+    },
+    {
+     "t": "(insert noun) used to have (insert trait), now they don’t.",
+     "inspo": "https://www.instagram.com/reel/C5rJryFoZZH/?igsh=MWFwcW94aDVzcTNkMg=="
+    },
+    {
+     "t": "Here is a complete cost breakdown to build my (insert sqft) home.",
+     "inspo": "https://www.instagram.com/reel/DFBxNBuuKZw/?igsh=MTRoZHZhcDF6cG1k"
+    },
+    {
+     "t": "It cost (insert $) to build my own (insert noun), acting as my own general contractor. Here is the complete coast breakdown.",
+     "inspo": "https://www.instagram.com/reel/C_oT5Ibpvlf/?igsh=cjI2cjI2dzRidTQ0"
+    },
+    {
+     "t": "I paid (insert $) to build my own dream home and pool as an (insert title). Here is the complete cost breakdown.",
+     "inspo": "https://www.instagram.com/reel/C_J2pr9uWut/?igsh=MW8zaHN4bHB0OTFxdQ=="
+    },
+    {
+     "t": "I’ve (insert verb) over (insert #) of (insert noun) here are # things I would never do.",
+     "inspo": "https://www.instagram.com/reel/DGgLtQEIgKH/?igsh=emgydmY5NzEyYnBv"
+    },
+    {
+     "t": "If you want to (insert verb) in an exceptional (insert noun) you have got to stop half-assing things.",
+     "inspo": "https://www.instagram.com/reel/DDAJK6STXlR/?igsh=MWI4c2xpY3p1OXl1cw=="
+    },
+    {
+     "t": "It’s also super hard to get (insert result) especially with the (insert condition).",
+     "inspo": "https://www.instagram.com/reel/DENwo4Fvh6f/?igsh=dWVyMGZud3dteWs0"
+    },
+    {
+     "t": "It has taken me # years if (insert occupation/skill/hobby) to realize I have been (insert action) wrong this entire time.",
+     "inspo": "https://www.instagram.com/reel/DFBJYnGyr_a/?igsh=b2NrM2o5MGw4OHhl"
+    },
+    {
+     "t": "Remember (insert method/strategy name) for you next (insert noun).",
+     "inspo": "https://www.instagram.com/reel/C6a9V7vuein/?igsh=ZTNsd2QzZHBhbTJ2"
+    },
+    {
+     "t": "Remember (insert #) (insert noun) combo for you next (insert noun).",
+     "inspo": "https://www.instagram.com/reel/C3nW4P4L_xf/?igsh=cXF5eno1eHVzMWY0"
+    },
+    {
+     "t": "(insert industry/niche) tips for if you're broke.",
+     "inspo": "https://www.instagram.com/reel/DDkbXWpucvG/?igsh=dmI2NmgzbjExZzh0"
+    },
+    {
+     "t": "What (insert noun) and (insert noun) do I really need?",
+     "inspo": "https://www.instagram.com/reel/DGoOJxMyffy/?igsh=OHF5NHJkbzB3dXow"
+    },
+    {
+     "t": "Every time you (insert action) your passing you (insert adjective) (insert noun) just because you don’t know what they are.",
+     "inspo": "https://www.instagram.com/reel/DEiHlooJM-L/?igsh=MWZ3dnl6anI3cTh4bA=="
+    },
+    {
+     "t": "Alright you little DIY freaks here's how to build the sauciest (insert noun) of all time.",
+     "inspo": "https://www.instagram.com/reel/DGCUWxRJ0A4/?igsh=MWo2MzNvejQ5ZW5hNQ=="
+    },
+    {
+     "t": "Normally I would never say this but please stop (insert action) until you're ready to (insert action).",
+     "inspo": "https://www.instagram.com/reel/DFVrVTFx1Cu/?igsh=cm56Zm11andjc2sx"
+    },
+    {
+     "t": "(insert noun) for all the (insert condition) guys/girls out there.",
+     "inspo": "https://www.instagram.com/reel/DIj9O4Az5GC/?igsh=MWRpeGRrcGphb3o1eQ=="
+    },
+    {
+     "t": "How to take better (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DFLP70LKvi1/?igsh=cXo1MWhodnNrYzg="
+    },
+    {
+     "t": "This is every single (insert noun) in my collection.",
+     "inspo": "https://www.instagram.com/reel/DEaUlTYI47b/?igsh=MXhvcHVxZjZvZzd0bg=="
+    },
+    {
+     "t": "Invest in (insert adjective) (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DGllDnGP4GS/?igsh=MXA2ZDE3NThvc2xjdg=="
+    },
+    {
+     "t": "For people who (insert action) and are also into (insert noun) what the hell are we doing.",
+     "inspo": "https://www.instagram.com/reel/DAGWXZ5OnJ_/?igsh=a2NjMTRrMjl0dzk4"
+    },
+    {
+     "t": "Here's how to build a good (insert noun) rotation.",
+     "inspo": "https://www.instagram.com/reel/DDkarIGP6Da"
+    },
+    {
+     "t": "This guy has made (insert $) profit in one day using the technique he is about to use.",
+     "inspo": "https://www.instagram.com/reel/DFgTirDB5xe/"
+    },
+    {
+     "t": "This book will teach you more about the (insert niche/industry/topic) than all of these books here.",
+     "inspo": "https://www.instagram.com/reel/DE2qZvqoDAO/?igsh=MWUzanZ4ajNiemZxdA=="
+    },
+    {
+     "t": "If you wear a (insert noun) or (insert noun) with (insert noun) and a different (insert trait) (insert noun) then you have (insert result).",
+     "inspo": "https://www.instagram.com/reel/DG1XhISy7_f/?"
+    },
+    {
+     "t": "Every (insert noun) explained in one sentence.",
+     "inspo": "https://www.instagram.com/reel/DD7Z0GWJrMB/?igsh=MXBlNjF0YzF5c2tobg=="
+    },
+    {
+     "t": "If you keep failing your (insert noun), just figure out where you're failing it.",
+     "inspo": "https://www.instagram.com/reel/DCUAbdBB_k"
+    },
+    {
+     "t": "How long does it take to complete the impossible mile.",
+     "inspo": "https://www.instagram.com/reel/DEtSZ28PQi1/"
+    },
+    {
+     "t": "(insert noun) is believed to be super bad for us. Causing (insert symptom), (insert symptom), (insert symptom), and even (insert symptom).",
+     "inspo": "https://www.instagram.com/reel/DIMbDQhsNy"
+    },
+    {
+     "t": "(insert noun) can make you go bald!",
+     "inspo": "https://www.instagram.com/reel/DFnnhxyvDzC/?igsh=YXUxOGhoazRnc28w"
+    },
+    {
+     "t": "I’ll tell you a story, We have # (insert noun) that were invented to solve 3 different problems.",
+     "inspo": "https://www.instagram.com/reel/DF9D6aCT4R2/?igsh=NnVucjM3OWhkNnFj"
+    },
+    {
+     "t": "(insert industry) tier list for 2025.",
+     "inspo": "https://www.instagram.com/reel/DG1WCj0PIML/?igsh=MWlwZzcydTdpc2V2aQ=="
+    },
+    {
+     "t": "How to start your (insert noun) from scratch.",
+     "inspo": "https://www.instagram.com/reel/DG1VtMUSQ9"
+    },
+    {
+     "t": "Exposing the only (insert noun) you will ever need.",
+     "inspo": "https://www.instagram.com/reel/DBXc7jiofht/?igsh=MTIzMGllaHVhcW5xNg=="
+    },
+    {
+     "t": "How to dress like a (insert person).",
+     "inspo": "https://www.instagram.com/reel/DCRJoGbo3oa/?igsh=d3Mzc3E4MWF2d3M="
+    },
+    {
+     "t": "Every (insert store type) has a million (insert noun) with different (insert noun). But some of them are more special than others.",
+     "inspo": "https://www.instagram.com/reel/DEabsX3pRsJ"
+    },
+    {
+     "t": "This is exactly how you and your friends are going to get (insert result) before this (insert time).",
+     "inspo": "https://www.instagram.com/reel/DId6_M-AwGL/?igsh=bW8zc212eTR0Y3V5"
+    },
+    {
+     "t": "If you’re afraid to (insert action), then (insert action).",
+     "inspo": "https://www.instagram.com/reel/DHEL0_cRwN"
+    },
+    {
+     "t": "If you want to start a (insert noun) in (insert year) here are some things you are going to need.",
+     "inspo": "https://www.instagram.com/reel/DEdSzXhzTEH/?igsh=cXI2MDcyd2ZobHVy"
+    },
+    {
+     "t": "Putting you on brands you may have never heard of.",
+     "inspo": "https://www.instagram.com/reel/DIOvPayMKgS/?igsh=bGlzMGJ2YXJkdG50"
+    }
+   ]
+  },
+  {
+   "name": "Comparison",
+   "hooks": [
+    {
+     "t": "This is an (insert noun), and this is an (insert noun).",
+     "inspo": "https://www.instagram.com/p/DHiMzqvR_MQ/"
+    },
+    {
+     "t": "This (insert noun) and this (insert noun) have the same amount of (insert noun).",
+     "inspo": "https://www.instagram.com/fitfoodieliving/reel/DBHpSdgRdvh/"
+    },
+    {
+     "t": "A lot of people ask me what's better (insert option #1) or (insert option #2) for (insert dream result) I achieved (insert dream result) doing one of these and it's not even close.",
+     "inspo": "https://www.instagram.com/p/DHGn-H-xNeV/"
+    },
+    {
+     "t": "For this (insert item) you could have all of these (insert item).",
+     "inspo": "https://www.instagram.com/reel/C27sCLIxGIu/"
+    },
+    {
+     "t": "He/she always (insert action), and he/she does (insert action).",
+     "inspo": "https://www.instagram.com/reel/C9FQ-W1OJtc/"
+    },
+    {
+     "t": "For this (insert noun), you could have all of (insert noun).",
+     "inspo": "https://www.instagram.com/alexgamblecoach/reel/C3r2FM5vhAH/"
+    },
+    {
+     "t": "This (option #1) has (insert noun) in it, and (option #2) has (insert noun) in it.",
+     "inspo": "https://www.instagram.com/reel/DBTo-UctI9R/"
+    },
+    {
+     "t": "This group didn't (insert action) and this group did.",
+     "inspo": "https://www.instagram.com/reel/C9wOIgSJZG1/?utm_source=ig_web_copy_link"
+    },
+    {
+     "t": "For this (insert noun), you could have this whole (insert noun).",
+     "inspo": "https://www.instagram.com/noahperlofit/reel/C3dw"
+    },
+    {
+     "t": "This is (insert metric) of (insert noun) for (insert price), and this is also (insert metric) of (insert noun) for (insert price).",
+     "inspo": "https://www.instagram.com/p/DCj8U4WJPmj/"
+    },
+    {
+     "t": "How long would it take you to go from (insert before state) like this (with pain point) to (insert dream result) with (insert desire).",
+     "inspo": "https://www.instagram.com/share/BAFmRk0wS1"
+    },
+    {
+     "t": "If you're between the ages # - # and you want to become (insert dream result) and I mean really (insert dream result). Then you have to do these # things.",
+     "inspo": "https://www.instagram.com/share/_o1hsHAQW"
+    },
+    {
+     "t": "This (insert noun) has (insert metric) and will get you (insert dream result), and this (insert noun) has (insert metric) and will get you (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DC2OpMNJMG2/"
+    },
+    {
+     "t": "One (insert noun), and # of my (insert noun) have the same (insert metric).",
+     "inspo": "https://www.instagram.com/p/DHCafPPxo3w/"
+    },
+    {
+     "t": "This is a (insert noun) from (insert restaurant/store/place) for (insert metric), and this is the same (insert noun) from (insert restaurant/store/place) for (insert metric).",
+     "inspo": "https://www.instagram.com/p/DDP3euvJPC4/"
+    },
+    {
+     "t": "This is a (insert noun), this is also a (insert noun).",
+     "inspo": "https://www.instagram.com/p/DIYZKjtxK7Z/"
+    },
+    {
+     "t": "This is (insert noun) before you (insert action), this is (insert noun) after you (insert action).",
+     "inspo": "https://www.instagram.com/p/DDfEcIyTncw/"
+    },
+    {
+     "t": "These two groups (insert similar result) but this group (insert result).",
+     "inspo": "https://www.instagram.com/tombaileypt/reel/C9bg-usp89W/"
+    },
+    {
+     "t": "The (insert noun) offers you a (option #1) and a (option #2) what do you choose?",
+     "inspo": "https://www.instagram.com/share/_-96Kqts3"
+    },
+    {
+     "t": "(insert #) (insert noun) I would have this one if I was (insert verb), and I would have this one if I was (insert verb).",
+     "inspo": "https://www.instagram.com/p/DEyUjeIyn-w/"
+    },
+    {
+     "t": "This is (insert noun) at (insert metric), and it's perfect for (insert verb). This is (insert noun) at (insert metric).",
+     "inspo": "https://www.instagram.com/p/DFckqW0T8cM/"
+    },
+    {
+     "t": "This is (insert metric) of (insert noun), this is also (insert metric).",
+     "inspo": "https://www.instagram.com/p/DHGElSpPqeu/"
+    },
+    {
+     "t": "(insert metric) and (insert metric) both sides are (insert adjective) and look the same. Let’s see why.",
+     "inspo": "https://www.instagram.com/p/DIO0xJypZvT/"
+    },
+    {
+     "t": "(insert result) (insert noun) vs. (insert result) (insert noun).",
+     "inspo": "https://www.instagram.com/p/DFOBiz0ptWc/"
+    },
+    {
+     "t": "Both these (insert noun) are exactly the same. I have not changed a single (insert noun). But this one is (insert metic) and this one is (insert metric).",
+     "inspo": "https://www.instagram.com/p/DB67qDIih-2/"
+    },
+    {
+     "t": "Would you feel more (insert trait) in this (insert noun) or this one?",
+     "inspo": "https://"
+    },
+    {
+     "t": "Both groups gained the same amount of (insert noun). Expect this grouped (insert action) # days a week, and this group (insert action) #.",
+     "inspo": "https://www.instagram.com/reel/DCRDDUuC1YL/?igsh=eTA3eTV6OGt3dG5x"
+    },
+    {
+     "t": "Cheap vs. Expensive (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DFXKXBaPyn0/?igsh=NDVuNG90bHNhOXY="
+    },
+    {
+     "t": "You will (insert result) a week if you (insert action) on a (insert journey). But you will only (insert result) this much a week if you (insert action) on a (insert journey).",
+     "inspo": "https://www.instagram.com/reel/DG0qjQ7S-GD/?igsh=cndidHU3NXZwd282"
+    },
+    {
+     "t": "This is what your (insert noun) looks like when you don’t take (insert noun). And this is what your (insert noun) looks like when you take (insert noun).",
+     "inspo": "https://www.instagram.com/reel/DIn291GI4Fa/?igsh=b294b3ZyMmx5bDJk"
+    },
+    {
+     "t": "This is me after (insert action) in the (insert location) with (insert condition). And this is me just (insert action) in the middle of (insert location).",
+     "inspo": "https://www.instagram.com/reel/DDNgWJliAUR/?igsh=MW03ZndyNWo4bXlodA=="
+    }
+   ]
+  },
+  {
+   "name": "Myth",
+   "hooks": [
+    {
+     "t": "(insert item) (insert fact), (insert complete opposite item) (insert similar fact).",
+     "inspo": "https://www.instagram.com/reel/C_bBILMsNzh/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFl"
+    },
+    {
+     "t": "This is why doing (insert action) makes you (insert pain point).",
+     "inspo": "https://www.instagram.com/p/C8BpxhQNKCj/"
+    },
+    {
+     "t": "This is how you (insert dream result) while (insert guilty pleasure).",
+     "inspo": "https://www.instagram.com/p/C3spnM9IOKG/"
+    },
+    {
+     "t": "(insert item) (insert fact), (insert item) (insert similar fact), (insert complete opposite item) (insert similar fact).",
+     "inspo": "https://www.instagram.com/p/DDmz346s6x2/"
+    },
+    {
+     "t": "If you're really a (insert dream result), why aren’t you doing (insert common belief)?",
+     "inspo": "https://www.instagram.com/reel/DEPpiQkobO7/"
+    },
+    {
+     "t": "Just because you do (insert action) doesn't make you a good (insert label).",
+     "inspo": "https://www.instagram.com/reel/DHrRQ2uv22F/"
+    },
+    {
+     "t": "This is what (insert number) of (insert item) looks like.",
+     "inspo": "https://www.instagram.com/p/C60q1FPPrLW/"
+    },
+    {
+     "t": "If you are (insert action) just once per (month/day/year) than you are f*ucked.",
+     "inspo": "https://www.instagram.com/reel/DAvjqruooP3/?igsh=cXcwcnAyMmo1ZTFv"
+    },
+    {
+     "t": "This is me when I (insert action) (insert frequency), and this is me still (insert action) (insert frequency).",
+     "inspo": "https://www.instagram.com/p/DAmA1Wnqh4X/"
+    },
+    {
+     "t": "No your (insert noun) is not cause (insert result).",
+     "inspo": "https://www.instagram.com/p/DCeVnXro9Xd/"
+    },
+    {
+     "t": "Let me de-influence you from (insert action).",
+     "inspo": "https://www.instagram.com/reel/DEXaRPkOSjV/?igsh=MXYxZm05YzRzdXVyMg%3D%3D"
+    },
+    {
+     "t": "More (insert target audience) need to hear this, (insert common belief) will not (insert result).",
+     "inspo": "https://www.instagram.com/reel/C_oaRbkuJaG/"
+    },
+    {
+     "t": "It's time to throw away your (insert item), you don’t need it anymore.",
+     "inspo": "https://www.instagram.com/reel/C6qt2B4NKA1/"
+    },
+    {
+     "t": "They said, “(insert famous cliché or quote)” That's a lie.",
+     "inspo": "https://www.instagram.com/reel/DDmm7AXxKLa/"
+    },
+    {
+     "t": "Don't (insert action) until you've done this one thing.",
+     "inspo": "https://www.instagram.com/p/DA0kc0DCM0h/"
+    },
+    {
+     "t": "Stop using (insert item) for (insert result).",
+     "inspo": "https://www.instagram.com/p/DBe3QaNyQEi/"
+    },
+    {
+     "t": "You cannot be (insert dream result) before you enter (insert age group).",
+     "inspo": "https://www.instagram.com/p/DBROBQTK9De/"
+    },
+    {
+     "t": "I stopped acting like the (insert person/title) in my life and you shouldn't be the (insert person/title) either.",
+     "inspo": "https:/https://www.instagram.com/p/C9pwV7rPMVo//www.instagram.com/p/C-3m2q5pkLq/"
+    },
+    {
+     "t": "Your life is boring because you don’t (insert action).",
+     "inspo": "https://www.instagram.com/reel/DFAr9dPA4F4/?igsh=eWVxamg2eDF2cTBt"
+    },
+    {
+     "t": "This is (insert large number) worth of (insert noun).",
+     "inspo": "https://www.instagram.com/georgiaheins/reel/C-QS"
+    },
+    {
+     "t": "Just because you have never (insert action) before, doesn't make you a (insert label) person.",
+     "inspo": "https://www.instagram.com/p/DGb8XGgtwN5/"
+    },
+    {
+     "t": "This is how we think we (insert pain point), but you would have to (insert action) on top of (insert action) # of times for that to happen.",
+     "inspo": "https://www.instagram.com/alexgamblecoach/reel/C9Zb1ZOP-Tl/"
+    },
+    {
+     "t": "(Insert noun) is actually a really good (Insert noun) for (insert result).",
+     "inspo": "https://www.instagram.com/reel/C5yQUs6LQMM/?utm_source=ig_web_copy_link"
+    },
+    {
+     "t": "# things I would never (insert action) in my (insert age range) if I wanted to (insert dream result) by (insert age range).",
+     "inspo": "https://www.instagram.com/share/BAGNNxOLAP"
+    },
+    {
+     "t": "If you look in the mirror and notice (insert observation) here's what you do to (insert dream result).",
+     "inspo": "https://www.instagram.com/share/BAPOeL5mmh"
+    },
+    {
+     "t": "I haven't done (insert common action) in over # years, and it's healed (insert noun).",
+     "inspo": "https://www.instagram.com/p/DGTiPPMygzM/"
+    },
+    {
+     "t": "(insert dream outcome) that don't taste/look like pure bootyhole.",
+     "inspo": "https://www.instagram.com/p/DG8lDUFoouT/"
+    },
+    {
+     "t": "You are not (insert bad label), you are not (insert bad label), you just can't (insert adjective) .",
+     "inspo": "https://www.instagram.com/p/DBWFRQqO3Nt/"
+    },
+    {
+     "t": "My biggest regret in (insert life event) was (insert accomplishment).",
+     "inspo": "https://www.instagram.com/p/C22y9caxGf6/"
+    },
+    {
+     "t": "(insert action) I have never (insert action) before, to prove (insert action) is easy.",
+     "inspo": "https://www.instagram.com/p/DDh_Y0PzPi9/"
+    },
+    {
+     "t": "For the price of this many (insert noun) at the (insert place/store/restaurant) you could make this many at home.",
+     "inspo": "https://www.instagram.com/p/DCKUo2tSsBe/"
+    },
+    {
+     "t": "If you (insert action) this (insert noun) then yes i'm judging you.",
+     "inspo": "https://www.instagram.com/p/DIKYWrVpgp4/"
+    },
+    {
+     "t": "You are (insert action) too many (insert noun) that you didn't know.",
+     "inspo": "https://www.instagram.com/p/DHzxZ28x4KX/"
+    },
+    {
+     "t": "I have never met a single person that (insert action), (insert action), (insert action), (insert action), and still has time to (insert dream result).",
+     "inspo": "https://www.instagram.com/p/C84rOEixNKS/"
+    },
+    {
+     "t": "(insert well known person or brand) is trying to get this video removed from the internet because he/she exposes their product for being (insert negative result). Watch this now before it's gone.",
+     "inspo": "https://www.instagram.com/p/DB7OnuqSYBr/"
+    },
+    {
+     "t": "What if I told you making your own (insert noun) is actually super easy and only costs (insert price).",
+     "inspo": "https://www.instagram.com/p/DH1SDq_qBny/"
+    },
+    {
+     "t": "I said it before and I am going to say it again (insert mind blowing fact).",
+     "inspo": "https://www.instagram.com/p/DDFJKmqozH6/"
+    },
+    {
+     "t": "There is absolutely no reason for you to be (insert pain point) every single day just because you are trying to (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DHaw56FzsOe/"
+    },
+    {
+     "t": "Don’t make the mistake of (insert action), (insert action), (insert action).",
+     "inspo": "https://www.instagram.com/p/DIFEWODyeM0/"
+    },
+    {
+     "t": "You are not bad at (insert action), you probably were just never taught how to (insert action).",
+     "inspo": "https://www.instagram.com/p/DHYuMQYp0Kv/"
+    },
+    {
+     "t": "If you’re a young (insert person) and you are a (insert result) (insert title), let me tell you something you got a bright future buddy.",
+     "inspo": "https://www.instagram.com/p/DIfDhHqTlkW/"
+    },
+    {
+     "t": "I can’t (insert verb) (insert noun) anymore.",
+     "inspo": "https://www.instagram.com/p/DIyeda6xw9w/"
+    },
+    {
+     "t": "Believe it or not this (insert noun) was not (insert verb) with a (insert noun).",
+     "inspo": "https://www.instagram.com/p/C2SNZy0gL-x/"
+    },
+    {
+     "t": "(insert noun) are not (insert adjective) and they are not a cop-out. I think they can actually be made into something really really (insert adjective).",
+     "inspo": "https://www.instagram.com/p/DHRsoELBphP/"
+    },
+    {
+     "t": "If your (insert noun) are not lasting you at least (insert time frame) you are probably doing them wrong.",
+     "inspo": "https://www.instagram.com/p/DETLyaexWaQ/"
+    },
+    {
+     "t": "This is why you should always (insert verb) your (insert noun) before (insert verb).",
+     "inspo": "https://www.instagram.com/p/DHU2-6vxXxm/"
+    },
+    {
+     "t": "You're using your (insert noun) wrong and I am going to show you how to use it the right way.",
+     "inspo": "https://www.instagram.com/p/DIOwnaJJ976/"
+    },
+    {
+     "t": "Everyone on the internet is going to tell you making (insert noun) is impossible. But I am going to show you how to make them from home.",
+     "inspo": "https://www.instagram.com/p/DF6K0b0Rt9b/"
+    },
+    {
+     "t": "I will let you in on a secret (insert verb) is the easiest thing in the world.",
+     "inspo": "https://www.instagram.com/p/DDHW7loz2jm/"
+    },
+    {
+     "t": "Are you still (insert verb) (insert noun) like this? While I worked at (insert noun) and let me show you how to do it like a pro.",
+     "inspo": "https://www.instagram.com/p/DGdz4nPSXvz/"
+    },
+    {
+     "t": "Instead of (insert verb) (insert noun) like this, try this method instead.",
+     "inspo": "https://www.instagram.com/p/DH9gry2heFS/"
+    },
+    {
+     "t": "(insert verb) does not mean your (insert adjective), it means your just (insert adjective).",
+     "inspo": "https://www.instagram.com/p/DAw01riSVei/"
+    },
+    {
+     "t": "If you (insert action) like this, then you're doing it wrong.",
+     "inspo": "https://www.instagram.com/p/DHcv_7uBv1p/"
+    },
+    {
+     "t": "I am going to hold you hand while I tell you this. If you only have # of (insert noun) you are not doing it the right way.",
+     "inspo": "https://www.instagram.com/p/DCZ9dK9Jjlw/"
+    },
+    {
+     "t": "# things you should never put in your (insert noun).",
+     "inspo": "https://www.instagram.com/p/DDxoAs_TciE/"
+    },
+    {
+     "t": "(insert noun) are not as disgusting as you think.",
+     "inspo": "https://www.instagram.com/reel/DHBslKRvZ7_/?igsh=MW83azY5b2s2YTEzag=="
+    },
+    {
+     "t": "(insert noun) is better for (insert result) than (insert noun). And yes I am going to back up my claim with studies.",
+     "inspo": "https://www.instagram.com/reel/DFYHUihoaFK/?igsh=MXF3ZDZ2dmRwZmZpeA=="
+    },
+    {
+     "t": "Being (insert result) is not just based on (insert noun). You may not believe this but I could have been (insert adjective) then this guy/girl if I had just changed a few things.",
+     "inspo": "https://www.instagram.com/reel/DH2VMvQNFXc/?igsh=MTNrejltdnZ3YW94eg%3D%3D"
+    }
+   ]
+  },
+  {
+   "name": "Authority",
+   "hooks": [
+    {
+     "t": "My (insert before state) used to look like this and now they look like this.",
+     "inspo": "https://www.instagram.com/reel/DE7cjKBNcY4/?igs"
+    },
+    {
+     "t": "10 YEARS it took me from (insert before state) to (insert after state).",
+     "inspo": "https://www.instagram.com/p/C8Cpii4PB1u/"
+    },
+    {
+     "t": "How to turn this into this in X simple steps.",
+     "inspo": "https://www.instagram.com/p/DDDbVpExlO7/"
+    },
+    {
+     "t": "(insert big result) from (insert item/thing). Here's how you can do it in X steps.",
+     "inspo": "https://www.instagram.com/p/DBZtLTpv91b/"
+    },
+    {
+     "t": "Over the past (insert time) I've grown my (insert thing) from (insert before) to (insert after).",
+     "inspo": "https://www.instagram.com/p/DCopsVERQ_N/"
+    },
+    {
+     "t": "Just # (insert item/action) took my client from (insert before) to (insert after).",
+     "inspo": "https://www.instagram.com/p/C9XVmDQS2z-/"
+    },
+    {
+     "t": "My customer/client got (insert dream result) without (insert pain point).",
+     "inspo": "https://www.instagram.com/reel/C4VceenL2Wq/"
+    },
+    {
+     "t": "If I were to create a collab campaign for (insert big",
+     "inspo": "https://www.instagram.com/reel/DDWwZtZi4Jt/"
+    },
+    {
+     "t": "brands) here's how I would do it."
+    },
+    {
+     "t": "How I got my (insert item/thing) from this to this.",
+     "inspo": "https://www.instagram.com/p/C89iASFu7GA/"
+    },
+    {
+     "t": "I became a (insert achievement) at (insert age) and if I could give you X pieces of advice it would be...",
+     "inspo": "https://www.tiktok.com/t/ZT2MLXA1Y/"
+    },
+    {
+     "t": "Everyone is complimenting on my (insert noun) because of one (insert noun) routine that I do.",
+     "inspo": "https://www.instagram.com/p/C-NrgKvR4KS/"
+    },
+    {
+     "t": "I lost over (insert metric) in (insert time frame) and here are the # of things I would do if I was to start all over.",
+     "inspo": "https://www.instagram.com/p/DGgs20kvL2r/"
+    },
+    {
+     "t": "My customer/client got (insert dream result) with out (insert pain point) and here's how.",
+     "inspo": "https://www.instagram.com/reel/C4VceenL2Wq/"
+    },
+    {
+     "t": "I am in a (insert noun) and these # habits dramatically transformed my (insert noun).",
+     "inspo": "https://www.instagram.com/reel/C79a1LjPGYa/"
+    },
+    {
+     "t": "I got (insert dream result) on all of my (insert noun) with minimal (insert action) and here's how.",
+     "inspo": "https://www.instagram.com/p/C6G56RQrf9N/"
+    },
+    {
+     "t": "If I were to create a (insert noun) today this is how I would do it.",
+     "inspo": "https://www.instagram.com/p/DCephvLiQuW/"
+    },
+    {
+     "t": "If I ever made it to the news I thought it would at least be for something illegal, turns out it's for (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DF2GJJ3vAQq/"
+    },
+    {
+     "t": "(insert well known brand) commented that I am their new favorite (insert title).",
+     "inspo": "https://www.instagram.com/reel/DH4GEtKBzbo/"
+    },
+    {
+     "t": "What I (insert action) in a day as someone who has achieved (insert dream result).",
+     "inspo": "https://www.instagram.com/p/C66_WyUvgha/"
+    },
+    {
+     "t": "I literally used to have a (insert before state).",
+     "inspo": "https://www.instagram.com/share/_grFmUWDX"
+    },
+    {
+     "t": "My (insert noun) went from this to this in the last (insert time frame) and this is what I done.",
+     "inspo": "https://www.instagram.com/share/BANskzjs_f"
+    },
+    {
+     "t": "I have been pretty much doing the same (insert noun) for the past (insert time frame) and they have legit (insert dream result).",
+     "inspo": "https://www.instagram.com/share/BAdIQWMjhm"
+    },
+    {
+     "t": "When I was (insert before state) I was constantly (insert pain point).",
+     "inspo": "https://www.instagram.com/p/CzevtHvyxxX/"
+    },
+    {
+     "t": "In (insert year) my business made (insert dollar amount).",
+     "inspo": "https://www.instagram.com/p/DEhk6r4ydum/"
+    },
+    {
+     "t": "As a (insert title) for several years whose (insert action) I often get asked (insert name) (insert question).",
+     "inspo": "https://www.instagram.com/reel/DGRSq17OLPV/"
+    },
+    {
+     "t": "I have never ended (insert noun) with a (insert result) or below.",
+     "inspo": "https://www.instagram.com/reel/DFfNiKHOzpr/"
+    },
+    {
+     "t": "He/she (insert action) for one day and got (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DFp2byfojFu/"
+    },
+    {
+     "t": "I jumped my (insert noun) from (insert before state) to (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DFsVpDVOAGf/"
+    },
+    {
+     "t": "This used to be my (insert noun) this is my (insert noun) now.",
+     "inspo": "https://www.instagram.com/p/DDV4VwitJPo/"
+    },
+    {
+     "t": "I have been able to go from this, to this.",
+     "inspo": "https://www.instagram.com/p/DGekQ-6NXjQ/"
+    },
+    {
+     "t": "Things I wish I knew before my (insert noun) that took me from this to this.",
+     "inspo": "https://www.instagram.com/p/DGsXCTeS69Z/"
+    },
+    {
+     "t": "The (insert noun) I (insert action) everyday that took me from this, to this.",
+     "inspo": "https://www.instagram.com/p/DGxOv7Rp2UE/"
+    },
+    {
+     "t": "I went from this to this.",
+     "inspo": "https://www.instagram.com/p/DFIU9b7OS2h/"
+    },
+    {
+     "t": "No because my transformation from (insert age) to (insert age) ought to be studied.",
+     "inspo": "https://www.instagram.com/p/DEOVBs8ygXs/"
+    },
+    {
+     "t": "After (insert dream result) here is one thing I learned the hard way so you don't have to.",
+     "inspo": "https://www.instagram.com/p/DFdP6ttxN-a/"
+    },
+    {
+     "t": "Okay bish you don't need to (insert action) to (insert dream result) coming from someone who (insert dream result).",
+     "inspo": "https://www.instagram.com/p/C6uiWv3p4FC/"
+    },
+    {
+     "t": "I (insert dream result) in the past (insert time frame), here's proof.",
+     "inspo": "https://www.instagram.com/p/DHtmwvQRSUX/"
+    },
+    {
+     "t": "Here's how my student/client/customer went from (insert before result) to (insert after result) and (insert symptom due to result).",
+     "inspo": "https://www.instagram.com/p/DGA-YAxJXIs/"
+    },
+    {
+     "t": "% of the time when I am in (insert situation) I get (insert result), and today I will be showing you my (insert noun) routine so I can help you achieve (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DGg0dN5vAX1/"
+    },
+    {
+     "t": "I (insert verb) for (insert time frame) and I got a (insert dream result).",
+     "inspo": "https://www.instagram.com/p/DFEFOlTRacT/"
+    },
+    {
+     "t": "This is how I got my (insert noun) from this to this completely natural.",
+     "inspo": "https://www.instagram.com/p/DFJJImVx2VW/"
+    },
+    {
+     "t": "Nobody believes me if I say I went from this to this.",
+     "inspo": "https://www.instagram.com/p/DIL_hAYIF-z/"
+    },
+    {
+     "t": "These are the products I use to keep (insert noun) (insert noun) and (insert adjective) as a (insert title).",
+     "inspo": "https://www.instagram.com/p/DFZHR-Tvumy/"
+    },
+    {
+     "t": "Same recipe but different (insert noun). For this (insert noun) I used my # tips to make (insert dream result) at home and you can really tell it makes a big difference.",
+     "inspo": "https://www.instagram.com/p/DHdWHu2sHJi/"
+    },
+    {
+     "t": "(insert noun) is my second (insert noun) and here are the # (insert noun) I did over, and over, and over again to improve my (insert noun).",
+     "inspo": "https://www.instagram.com/p/DFSbi04zM8c/"
+    },
+    {
+     "t": "How I took this (insert title) from 0 to (insert #) of (insert noun) in 1 week.",
+     "inspo": "https://www.instagram.com/p/DIMxxBuP23X/"
+    },
+    {
+     "t": "I am only (insert metric) but I have became one of the best (insert title) in the world.",
+     "inspo": "https://www.instagram.com/reel/DGd3qJxS7el/?igsh=MXRuOHIydjVtOTUwZQ=="
+    }
+   ]
+  },
+  {
+   "name": "Day in the Life",
+   "hooks": [
+    {
+     "t": "We all have the same 24 hours in a day so here I am putting my 24 hours to work.",
+     "inspo": "https://www.instagram.com/reel/DAq-UDcITU5/?igs"
+    },
+    {
+     "t": "Day 1 of starting over my whole entire life.",
+     "inspo": "https://www.instagram.com/reel/DEc3jW6p1Ws/?igsh=M3draTd2OW11Ym80"
+    },
+    {
+     "t": "So okay being an (insert target audience), my days vary quite a lot from one another.",
+     "inspo": "https://www.instagram.com/reel/DBiVM_Xxpwf/?igsh=MWc3ZTl1aGR1d250aQ%3D%3D"
+    },
+    {
+     "t": "Day in the life of a (insert adjective) person.",
+     "inspo": "https://www.instagram.com/reel/DEiIMQxx8q3/?igs"
+    },
+    {
+     "t": "Welcome back to the day in the life of two (insert label) trying to build the next (insert business).",
+     "inspo": "https://www.instagram.com/p/DEnSkHQJwIx/"
+    },
+    {
+     "t": "(insert noun) day # (insert event about that day).",
+     "inspo": "https://www.instagram.com/reel/DICaRJ6BF2C/?igs"
+    },
+    {
+     "t": "I am a # year old (insert title), and I am heading to (insert event/location).",
+     "inspo": "https://www.instagram.com/p/DHmdSxESXUy/"
+    },
+    {
+     "t": "This is a day in the life of a (insert title) (insert noun) edition.",
+     "inspo": "https://www.instagram.com/p/DFn2OKuzc7i/"
+    },
+    {
+     "t": "Come to work with me as a (insert title).",
+     "inspo": "https://www.instagram.com/p/DEtaTDvsV6J/"
+    },
+    {
+     "t": "(insert school) day #, my last (insert noun).",
+     "inspo": "https://www.instagram.com/p/DICaRJ6BF2C/"
+    },
+    {
+     "t": "Day # of turning from (insert before state) to (insert after state) and suddenly I don't want to be (insert after state) anymore.",
+     "inspo": "https://www.instagram.com/p/DIfVFI6P_3Z/"
+    },
+    {
+     "t": "Come with me to earn $ per day, with (insert avenue).",
+     "inspo": "https://www.instagram.com/reel/DHXVJGsRKa1/?igsh=MXd2Y2MyN2cybW1pcg=="
+    },
+    {
+     "t": "Day # trying to make (insert $) by the end of the year, by (insert method).",
+     "inspo": "https://www.instagram.com/reel/DHSNzUypHDa/?igsh=MXZ6aTA1a283bHp0dw=="
+    },
+    {
+     "t": "Day in the life of a future millionaire.",
+     "inspo": "https://www.instagram.com/reel/DF1Kq5CuULS/?igsh=YnBrcnpqbTVwcmsx"
+    },
+    {
+     "t": "Day in the life as a (insert title) (insert noun) edition.",
+     "inspo": "https://www.instagram.com/reel/DGV-cE4v6Jy/?igsh=YWU2Zjk3MXpweGkw"
+    },
+    {
+     "t": "This is what an average day of a (insert title) looks like a week out from (insert event).",
+     "inspo": "https://www.instagram.com/reel/DFdienFJMGK/?igsh=amZrMWdiZGxhd2g0"
+    }
+   ]
+  },
+  {
+   "name": "Random",
+   "hooks": [
+    {
+     "t": "This is (insert large number) of (insert item).",
+     "inspo": "https://www.instagram.com/p/C84vUYRMEtm/"
+    },
+    {
+     "t": "This is my (insert item) and this is (insert random action) if I were (insert random action).",
+     "inspo": "https://www.instagram.com/p/DCswF7jx5e8/"
+    },
+    {
+     "t": "You're losing your boyfriend/girlfriend this week to (insert event/hobby).",
+     "inspo": "https://www.instagram.com/p/C_d78KaSl4e/"
+    },
+    {
+     "t": "What (insert title) says vs what they mean.",
+     "inspo": "https://www.instagram.com/p/C9pwV7rPMVo/"
+    },
+    {
+     "t": "(insert trend) is the most disgusting trend on social media.",
+     "inspo": "https://www.instagram.com/p/DAdgNiLSGrC/"
+    },
+    {
+     "t": "I do not believe in (insert common belief), I believe in (insert your belief).",
+     "inspo": "https://www.instagram.com/reel/DFAu11XxvX-/"
+    },
+    {
+     "t": "If you like these (insert job title), you'll probably like my (insert work).",
+     "inspo": "https://www.instagram.com/p/C-S-AL0tIoy/"
+    },
+    {
+     "t": "(insert big brand) didn't want to sponsor this video, let me show you what they're missing out on.",
+     "inspo": "https://www.instagram.com/p/DAlofevvKBf/"
+    },
+    {
+     "t": "I am trying a different (insert noun) for each letter of the alphabet.",
+     "inspo": "https://www.instagram.com/p/DFdgmSDx5h7/"
+    },
+    {
+     "t": "My (insert person) has never been in the (insert place) before let's see if she can tell who is (insert adjective) or not.",
+     "inspo": "https://www.instagram.com/p/DHwLIKmuE9a/"
+    },
+    {
+     "t": "If I get this in, then I have to (insert verb).",
+     "inspo": "https://www.instagram.com/p/DIIB3xdThFN/"
+    }
+   ]
+  },
+  {
+   "name": "General",
+   "hooks": [
+    {
+     "t": "*Puzzle Paper*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/C-eG9VovZgN/?igsh=MTJlYm11bXhwbjUwaA=="
+    },
+    {
+     "t": "what if I told you that within X time you could have Y result",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/C_8FmztvCUB/?igsh=MWV2OWxoZzVwN2s1aw=="
+    },
+    {
+     "t": "*Phone In the Fridge*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DB6A3ZioNz5/?igsh=MTNoZzNwczBucGY1aA=="
+    },
+    {
+     "t": "*Pouring Out Bowl*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/C-k9Xh8MEEB/?igsh=dTJqMmdmdHQycDhu"
+    },
+    {
+     "t": "This trick is backed by science",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/C9NW0c7RIKT/?igsh=azI1eTZpeTRqYXIw"
+    },
+    {
+     "t": "Gurus have threatened to sue me for revealing this list",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/flipwithzach/reel/Cv0bVUOrmZc/?hl=en"
+    },
+    {
+     "t": "somebody told me that you were in need of X",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/DD7pEaVy6v9/?igsh=c3FkNmRuczM0aXB55"
+    },
+    {
+     "t": "*Drawing on your hand*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DCMp8K7MuP1/?igsh=bnBrNmVteW01d2Nx"
+    },
+    {
+     "t": "*Physical Title*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DBeOGBER_1D/?igsh=cm12NnF0NHc4YXox"
+    },
+    {
+     "t": "I'm going to hold your hand when I say this",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/DEsi04cpXMt/?igsh=YWFkMTcxbGM3ZjE0"
+    },
+    {
+     "t": "quick question from a [insert authority]",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/C2utwXtMX3P/?igsh=MWxnM3JjdzM0eWYyYg=="
+    },
+    {
+     "t": "*Flicker Effect*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DExhOZ9P9Xt/?igsh=cDU0M3UwdnU3amc1"
+    },
+    {
+     "t": "I hate this piece of advice",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/DBkERZcPA_w/?igsh=czNxNjh3MzRjYzJs"
+    },
+    {
+     "t": "It took me X years to learn what I'll teach you in 1 minute",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/DDIVyf9zWvM/?igsh=MWNwMGltaWU1aXJveg=="
+    },
+    {
+     "t": "*nodding to your own question*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DCk0aphJyFl/?igsh=MW1kcDloZnk2OWRlOQ=="
+    },
+    {
+     "t": "I'm going to piss some people off in a second but here it goes",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/C_skJBKMLZH/?igsh=eGU1ejBtMW13azBo"
+    },
+    {
+     "t": "*filmming in public*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DD7Bk8cNWXr/?igsh=YjZqejBmdGhzbDM11"
+    },
+    {
+     "t": "*Cheers to Camera*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DEh_iNnsHdq/?igsh=MTV3Z2RjNXFoM3J4Zw=="
+    },
+    {
+     "t": "*Yoga While Talking*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DEbITZGTa4h/?igsh=ZmlwbHRoNHF5Y3Fl"
+    },
+    {
+     "t": "And if nobody told you, I'll tell you",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/DDKprdaygEJ/?igsh=MXUzZGYxMWtlYXdjeQ=="
+    },
+    {
+     "t": "Your life sucks because you don't have X",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/DFAr9dPA4F4/?igsh=MXNkMG81N2llbWJqcg=="
+    },
+    {
+     "t": "I did [negative action] and I don't regret it",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/DCUAFyqvPtd/?igsh=d3pmaDVuY3V6ZnJm"
+    },
+    {
+     "t": "*using recording screen to talk*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DBtsdlfO4gV/?igsh=NGs3ODI1MGR4MHI5"
+    },
+    {
+     "t": "You want 10 years of [insert experience] in one minute?",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/DDq8X7iRwmZ/?igsh=aXlxaWo5bWR1eGZ3"
+    },
+    {
+     "t": "*Lighting a candle*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DDfvgRxO3U5/?igsh=M2JjMzZ3azBjeTI4"
+    },
+    {
+     "t": "*making an overhead plate*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DCB6dyqKIt0/?igsh=MXNidzJmcWM3ZTM3"
+    },
+    {
+     "t": "Do not do X if you are one these 3 people",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/DC_y-5OifNz/?igsh=NXZ6ZndoenMzbThv"
+    },
+    {
+     "t": "*Tapping the camera*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/C_2kedIIUUj/?igsh=MWV5end1eWF3emxudg=="
+    },
+    {
+     "t": "*stickers as a prop*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DD6yYoXJphI/?igsh=MTI4b2syOXpoN2kyag=="
+    },
+    {
+     "t": "*on the phone with myself*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DD9WrFYp_aX/?igsh=czJmYXB0bnE2NG95"
+    },
+    {
+     "t": "Run if someone says one of these 3 things in X niche",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/DDuQXdEJz9s/?igsh=MTBhZDlwb2N5NXZuaQ=="
+    },
+    {
+     "t": "*before and after clone*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DDV2SYPpqzo/?igsh=NGgzODlseTN0YmFq"
+    },
+    {
+     "t": "The most effective thing i did for x last year was this",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/DEXzttDIDM4/?igsh=MWU5eGFveXJnNTkycA=="
+    },
+    {
+     "t": "I hate to be the one to say this, but you really need to hear it.",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/C_0-NlWNJGg/?igsh=MXZvbnA5ZG5ydnZkbw=="
+    },
+    {
+     "t": "If I were under x age and had to start over to get Y result",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/braiden.fulcrum/reel/DAByNRLy7pi/?hl=en"
+    },
+    {
+     "t": "*packing clothes*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/C7t0VqwsAHU/?igsh=djlmM3J5dXR4eWwww"
+    },
+    {
+     "t": "*living two lives*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DDEjappsRhz/?igsh=MTljYXZ4NmcwYXlqYQ=="
+    },
+    {
+     "t": "You know whats a superpower that no one talks about here?",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/DB9uoeuhR50/?igsh=cW40bm13cHJzOWxk"
+    },
+    {
+     "t": "*come here motion*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/DCJ_qoKooue/?igsh=bnRua2tnb3A4OHJv"
+    },
+    {
+     "t": "I'm sorry you're not going to like this but...",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/DFMFkE3sBk8/?igsh=NjRvOWk1MGUxdmx5"
+    },
+    {
+     "t": "if you’re in your 20’s, don’t waste it by doing X",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/DEsW49SM6z3/?igsh=MXBkcXJyMGV4aTkyZg=="
+    },
+    {
+     "t": "just X years ago I started living my life by these principles",
+     "type": "Talking Hook",
+     "inspo": "https://www.instagram.com/reel/DFdTk2bPi3d/?igsh=ems0Ynl6YzNyMmo1"
+    },
+    {
+     "t": "*piping hot tea*",
+     "type": "Visual Hook",
+     "inspo": "https://www.instagram.com/reel/C3-e4acrDdB/?igsh=YWh3MW4ybWdxYjJm"
+    }
+   ]
+  }
+ ]
+}

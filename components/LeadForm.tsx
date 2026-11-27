@@ -10,10 +10,14 @@ export default function LeadForm({
   source = 'sales_page',
   buttonLabel = 'Get started',
   successMessage = "You're in. We'll reach out shortly with next steps.",
+  successHref,
+  successCtaLabel,
 }: {
   source?: string;
   buttonLabel?: string;
   successMessage?: string;
+  successHref?: string;
+  successCtaLabel?: string;
 }) {
   const [email, setEmail] = useState('');
   const [status, setStatus] = useState<'idle' | 'loading' | 'done' | 'error'>(
@@ -48,7 +52,16 @@ export default function LeadForm({
   }
 
   if (status === 'done') {
-    return <p className="lead-success">{successMessage}</p>;
+    return (
+      <>
+        <p className="lead-success">{successMessage}</p>
+        {successHref ? (
+          <a className="button button-primary" href={successHref}>
+            {successCtaLabel ?? 'Continue'} <span>↗</span>
+          </a>
+        ) : null}
+      </>
+    );
   }
 
   return (

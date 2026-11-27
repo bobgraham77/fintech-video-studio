@@ -42,4 +42,4 @@ The goal isn't to create **one viral video**. The goal is to build **a content s
 
 **Viral videos are just a by-product.**
 
-**[Get the free Hook Pack →](/hooks)** — 100+ proven hook formulas so every post starts strong.
+**[Get the free Hook Pack →](/hooks)** — 1,000+ proven hook formulas so every post starts strong.

@@ -3,14 +3,21 @@ import LandingInteractions from '@/components/LandingInteractions';
 import LeadForm from '@/components/LeadForm';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
+import { getHookPack, getHookPreview } from '@/lib/hooks';
 
 export const metadata: Metadata = {
-  title: 'Free Hook Pack — 100+ Hook Examples That Stop the Scroll',
+  title: 'Free Hook Pack — 1,000+ Viral Hook Examples That Stop the Scroll',
   description:
-    'Get the free Hook Pack: 100+ proven hook examples organized by category — curiosity, contrarian, mistake, proof, visual hooks — ready to adapt to your niche.',
+    'Get the free Hook Pack: 1,000+ proven viral hook templates organized by category — storytelling, educational, comparison, myth-busting — ready to adapt to your niche.',
 };
 
 export default function HooksPage() {
+  const pack = getHookPack();
+  const preview = getHookPreview(3);
+  const total = (
+    Math.floor(pack.total / 100) * 100
+  ).toLocaleString('en-US');
+
   return (
     <>
       <div className="page-glow page-glow-one" />
@@ -18,7 +25,10 @@ export default function HooksPage() {
 
       <SiteHeader
         tagline="FREE RESOURCE"
-        nav={[{ href: '/articles', label: 'Articles' }]}
+        nav={[
+          { href: '/', label: 'Home' },
+          { href: '/articles', label: 'Articles' },
+        ]}
         cta={{ href: '#pack', label: 'Get the pack' }}
       />
 
@@ -31,14 +41,42 @@ export default function HooksPage() {
             <h1>
               The Hook Pack
               <br />
-              <em>100+ proven hook examples.</em>
+              <em>{total}+ proven hook examples.</em>
             </h1>
             <p className="hero-text">
               Every hook that works does one of three things in the first
               three seconds: opens a loop, signals relevance, or shows
-              stakes. This pack gives you 100+ ready-to-adapt examples,
-              organized by the psychological trigger they pull.
+              stakes. This pack gives you {total}+ ready-to-adapt templates
+              pulled from viral videos — organized by category.
             </p>
+          </div>
+        </section>
+
+        <section className="section-shell hook-preview-section">
+          <div className="section-heading centered-heading">
+            <p className="eyebrow">Preview</p>
+            <h2>
+              A taste of <em>what&apos;s inside.</em>
+            </h2>
+          </div>
+          <div className="hook-preview-grid">
+            {preview.map((cat) => (
+              <article className="hook-preview-card" key={cat.name}>
+                <header>
+                  <h3>{cat.name}</h3>
+                  <span>
+                    {pack.categories.find((c) => c.name === cat.name)?.hooks
+                      .length ?? 0}{' '}
+                    hooks
+                  </span>
+                </header>
+                <ul>
+                  {cat.hooks.map((h) => (
+                    <li key={h.t}>{h.t}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
           </div>
         </section>
 
@@ -49,67 +87,23 @@ export default function HooksPage() {
               Get the full <em>Hook Pack.</em>
             </h2>
             <p>
-              Curiosity gap, contrarian, mistake, proof, visual and direct
-              address hooks — with the pattern behind each so you can adapt
-              them to your niche, not just copy them.
+              {total}+ templates across {pack.categories.length} categories —
+              each with a link to the viral video that inspired it. Fill in
+              the blanks, keep the mechanism.
             </p>
             <LeadForm
               source="hook_pack"
               buttonLabel="Send me the pack"
-              successMessage="You're in. Check your inbox — the Hook Pack is on its way."
+              successMessage="You're in — unlock the full library below."
+              successHref="/hooks/pack"
+              successCtaLabel="Open the Hook Pack"
             />
-          </div>
-        </section>
-
-        <section className="section-shell section-padding">
-          <div className="section-heading centered-heading">
-            <p className="eyebrow">What&apos;s inside</p>
-            <h2>
-              Organized by <em>trigger,</em> not alphabet.
-            </h2>
-          </div>
-          <div className="steps-grid">
-            <article>
-              <span>01</span>
-              <div>
-                <small>6 CATEGORIES</small>
-                <h3>Every psychological trigger</h3>
-                <p>
-                  Curiosity gap, contrarian, mistake, proof, visual hooks and
-                  direct address — the patterns that actually hold second 3.
-                </p>
-              </div>
-            </article>
-            <article>
-              <span>02</span>
-              <div>
-                <small>READY TO ADAPT</small>
-                <h3>Templates, not theory</h3>
-                <p>
-                  Each hook is written as a fill-in-the-blank template — swap
-                  your specifics in, keep the mechanism.
-                </p>
-              </div>
-            </article>
-            <article>
-              <span>03</span>
-              <div>
-                <small>PROVEN PATTERNS</small>
-                <h3>From channels that won</h3>
-                <p>
-                  The same patterns behind videos that pulled 1M+ views on
-                  channels under 5k subscribers.
-                </p>
-              </div>
-            </article>
           </div>
         </section>
       </main>
 
-      <SiteFooter
-        tagline="AI VIRAL SCHOOL"
-        baseline="Hooks are the highest-leverage three seconds in your content."
-      />
+      <SiteFooter tagline="AI VIRAL SCHOOL" />
+
       <LandingInteractions />
     </>
   );

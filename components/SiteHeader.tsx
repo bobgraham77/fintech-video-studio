@@ -31,7 +31,6 @@ export default function SiteHeader({
             {item.label}
           </a>
         ))}
-        <Link href="/articles">Articles</Link>
       </nav>
       <a className="nav-cta" href={cta.href}>
         {cta.label} <span>↗</span>

@@ -63,4 +63,4 @@ Today, the best results come from a **hybrid approach**:
 
 **The bottom line:** AI hasn't replaced the director. Instead, it has given them a magic wand that requires practice to master.
 
-**[Get the free Hook Pack →](/hooks)** — 100+ proven hook formulas to open your AI videos the right way.
+**[Get the free Hook Pack →](/hooks)** — 1,000+ proven hook formulas to open your AI videos the right way.

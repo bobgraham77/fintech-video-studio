@@ -21,6 +21,7 @@ export default function VideoAnalyzePage() {
         nav={[
           { href: '#how-it-works', label: 'How it works' },
           { href: '#faq', label: 'FAQ' },
+          { href: '/articles', label: 'Articles' },
         ]}
         cta={{ href: '#analyzer', label: 'Scan your video' }}
       />
