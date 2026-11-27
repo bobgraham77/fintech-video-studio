@@ -10,6 +10,7 @@ export type ArticleMeta = {
   description: string;
   date: string;
   keywords?: string[];
+  image?: string;
 };
 
 export type Article = ArticleMeta & { content: string };
@@ -19,6 +20,7 @@ type Frontmatter = {
   description?: string;
   date?: string;
   keywords?: string[] | string;
+  image?: string;
 };
 
 function parseArticleFile(filename: string) {
@@ -37,6 +39,7 @@ function parseArticleFile(filename: string) {
     description: frontmatter.description ?? '',
     date: frontmatter.date ?? '',
     keywords,
+    image: frontmatter.image,
     content,
   };
 }
@@ -48,9 +51,9 @@ export function getArticles(): ArticleMeta[] {
     .readdirSync(articlesDir)
     .filter((file) => file.endsWith('.md'))
     .map((file) => {
-      const { slug, title, description, date, keywords } =
+      const { slug, title, description, date, keywords, image } =
         parseArticleFile(file);
-      return { slug, title, description, date, keywords };
+      return { slug, title, description, date, keywords, image };
     })
     .sort((a, b) => b.date.localeCompare(a.date));
 }

@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: article.title,
       description: article.description,
       publishedTime: article.date,
+      images: article.image ? [article.image] : undefined,
     },
   };
 }
@@ -52,6 +53,7 @@ export default async function ArticlePage({ params }: Props) {
     '@type': 'Article',
     headline: article.title,
     description: article.description,
+    image: article.image,
     datePublished: article.date,
     author: { '@type': 'Organization', name: 'AI Viral School' },
   };
@@ -72,6 +74,14 @@ export default async function ArticlePage({ params }: Props) {
           </Link>
           <h1>{article.title}</h1>
           <time>{formatDate(article.date)}</time>
+          {article.image ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={article.image}
+              alt={article.title}
+              className="article-hero-image"
+            />
+          ) : null}
           <article className="article-content">
             <Markdown remarkPlugins={[remarkGfm]}>{article.content}</Markdown>
           </article>

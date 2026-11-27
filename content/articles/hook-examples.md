@@ -3,6 +3,7 @@ title: "100+ Hook Examples That Actually Stop the Scroll"
 description: "A swipe file of proven hook examples — curiosity, contrarian, mistake, proof and visual hooks — with the psychology behind why each pattern earns the first 3 seconds."
 date: "2026-11-27"
 keywords: ["hook examples", "hook ideas", "viral hooks", "video hooks", "visual hooks", "content hooks", "hooks for reels"]
+image: "/articles/thumbs/hook-examples.jpg"
 ---
 
 The first three seconds of a video decide whether the next thirty get watched. On every platform, the algorithm measures the same thing: does the viewer stay, or do they scroll? A good hook is not a gimmick — it's a promise that the rest of the video is worth the viewer's time.

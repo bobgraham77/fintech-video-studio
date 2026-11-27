@@ -7,7 +7,7 @@ import { getArticles } from '@/lib/articles';
 export const metadata: Metadata = {
   title: 'Articles',
   description:
-    'Guides and insights on explainer videos, conversion and product storytelling for fintech and B2B SaaS teams.',
+    'Guides on hooks, viral video psychology, AI video production and content systems — learn to create content that converts.',
 };
 
 function formatDate(date: string) {
@@ -28,7 +28,7 @@ export default function ArticlesPage() {
       <main className="articles-page section-shell">
         <p className="eyebrow">Insights</p>
         <h1>Articles</h1>
-        <p>On video, conversion and explaining complex products.</p>
+        <p>On hooks, AI video and content systems that convert.</p>
 
         {articles.length === 0 ? (
           <p>The first articles are coming soon.</p>
@@ -40,9 +40,23 @@ export default function ArticlesPage() {
                   href={`/articles/${article.slug}`}
                   className="article-card"
                 >
-                  <h2>{article.title}</h2>
-                  <p>{article.description}</p>
-                  <time>{formatDate(article.date)}</time>
+                  {article.image ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      src={article.image}
+                      alt={article.title}
+                      className="article-card-image"
+                    />
+                  ) : (
+                    <div className="article-card-image article-card-placeholder">
+                      <span>AI Viral School</span>
+                    </div>
+                  )}
+                  <div className="article-card-body">
+                    <h2>{article.title}</h2>
+                    <p>{article.description}</p>
+                    <time>{formatDate(article.date)}</time>
+                  </div>
                 </Link>
               </li>
             ))}
