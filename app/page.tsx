@@ -79,7 +79,9 @@ export default function Home() {
             <LeadForm
               source="hook_pack"
               buttonLabel="Send me the pack"
-              successMessage="You're in. Check your inbox — the Hook Pack is on its way."
+              successMessage="You're in — unlock the full library below."
+              successHref="/hooks/pack"
+              successCtaLabel="Open the Hook Pack"
             />
           </div>
         </section>

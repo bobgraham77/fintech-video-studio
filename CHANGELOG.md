@@ -1,5 +1,51 @@
 # Changelog
 
+## 2026-11-27 — Hook Pack, articles SEO & pages internes
+
+### Home page → école hybride
+- Hero recadré sur le hook (« The first 3 seconds decide… »), vidéo
+  éducative, capture Hook Pack, 3 portes (hooks / articles / studio)
+- Lecteur YouTube custom (`components/YouTubeVideo.tsx`) : facade
+  thumbnail custom + bouton play maison, embed `youtube-nocookie`
+  chargé au clic (`autoplay`, `modestbranding`, `rel=0`, `hl=en`)
+- CTA « Join AI Viral School community » → groupe Skool sous la vidéo
+- Metadata SEO recadrée hooks/AI video
+
+### Hook Pack (lead magnet)
+- `content/hooks.json` : **1 059 hooks** parsés depuis le xlsx
+  (`scripts/xlsx_to_hooks.py`), 8 catégories
+- `/hooks` : hero, preview 3 hooks/catégorie, gate email → succès →
+  bouton « Open the Hook Pack » (nouvelles props LeadForm
+  `successHref`/`successCtaLabel`)
+- `/hooks/pack` : bibliothèque complète (`noindex`), recherche +
+  filtres catégories, liens inspo Instagram (`HookPackBrowser.tsx`)
+- `/api/leads` : `source` désormais stockée (`leads.meta.source` +
+  event meta) — distinction hook_pack vs sales_page dans /stats
+
+### Articles SEO — 11 articles
+- Conversion des posts Skool (unicode → markdown propre, frontmatter
+  SEO : title/description/keywords/date)
+- Nouveau champ `image` : hero image + OG image + JSON-LD
+  (`lib/articles.ts`, `app/articles/[slug]`)
+- Cartes `/articles` avec thumbnails 16:9 + fallback stylé
+- Maillage interne (ex. ai-video-creation-reality → ai-video-director)
+- CTA Hook Pack en fin d'article ; article fintech placeholder supprimé
+
+### Pages internes
+- `/opportunities` : parse `YOUTUBE_OPPORTUNITIES.md` (source unique),
+  13 opportunités, scores mécaniques vs statuts éditoriaux, légende
+- `/internal` : hub protégé listant les pages internes
+- `/stats` : visiteurs récents en modal (`VisitorsModal.tsx`),
+  classification humain/bot/test via UA ; `/api/track` capture `ua`+`ref`
+- Fix auth : cookie `STATS_COOKIE` en `path:/`, redirect vers page
+  demandée (`next`)
+- `SiteHeader` : lien Articles en dur retiré (doublons), navs explicites
+
+### Landing pages
+- `/lp`, `/lp-infopreneur`, `/lp-infopreneur-light` : pages de vente
+  produit (CTAs préservés — le Hook Pack ne remplace que les CTAs
+  éditoriaux)
+
 ## 2026-11-14 — MVP
 
 ### Stack

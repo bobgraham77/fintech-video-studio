@@ -26,22 +26,27 @@ export async function POST(req: NextRequest) {
 
   const visitorId =
     typeof body.visitorId === 'string' ? body.visitorId : null;
+  const source =
+    typeof body.source === 'string' && body.source
+      ? body.source
+      : 'sales_page';
   const utm = body.utm && typeof body.utm === 'object' ? body.utm : {};
 
   try {
     await db`
-      insert into leads (email, visitor_id, utm)
-      values (${email}, ${visitorId}, ${JSON.stringify(utm)})
+      insert into leads (email, visitor_id, utm, meta)
+      values (${email}, ${visitorId}, ${JSON.stringify(utm)}, ${JSON.stringify({ source })})
       on conflict (email) do update
       set visitor_id = coalesce(leads.visitor_id, excluded.visitor_id),
-          utm = case when leads.utm = '{}'::jsonb then excluded.utm else leads.utm end
+          utm = case when leads.utm = '{}'::jsonb then excluded.utm else leads.utm end,
+          meta = coalesce(leads.meta, excluded.meta)
     `;
     await db`
       insert into events (visitor_id, type, meta, utm)
       values (
         ${visitorId},
         'lead_success',
-        ${JSON.stringify({ email, source: 'sales_page' })},
+        ${JSON.stringify({ email, source })},
         ${JSON.stringify(utm)}
       )
     `;

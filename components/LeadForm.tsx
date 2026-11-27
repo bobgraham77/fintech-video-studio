@@ -38,6 +38,7 @@ export default function LeadForm({
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           email: value,
+          source,
           visitorId: getConsent() === 'accepted' ? getVisitorId() : null,
           utm: getUtm(),
         }),
