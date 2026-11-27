@@ -4,17 +4,15 @@ import LandingInteractions from '@/components/LandingInteractions';
 import LeadForm from '@/components/LeadForm';
 import SiteFooter from '@/components/SiteFooter';
 import SiteHeader from '@/components/SiteHeader';
-import VslVideo from '@/components/VslVideo';
-
+import YouTubeVideo from '@/components/YouTubeVideo';
 export const metadata: Metadata = {
   title: 'AI Viral School — Learn to Write Hooks That Convert',
   description:
     'Free lesson: how to write a video hook that converts. Plus the Hook Pack — 100+ proven hook examples organized by psychological trigger.',
 };
 
-// TODO: remplacer par la vidéo éducative "how to write a hook that converts"
-const VSL_SRC =
-  'https://res.cloudinary.com/dm0qswvjs/video/upload/v1741770117/CloserAI_demo_ncfjxq.mov';
+const LESSON_VIDEO_ID = 'fq6HL0CjLBk';
+const SKOOL_URL = 'https://www.skool.com/le-cercle-de-lattention-4468/about';
 
 export default function Home() {
   return (
@@ -49,7 +47,20 @@ export default function Home() {
 
         <section className="feature-video section-shell" id="lesson">
           <div className="feature-video-frame">
-            <VslVideo src={VSL_SRC} />
+            <YouTubeVideo
+              videoId={LESSON_VIDEO_ID}
+              title="How to write a hook that converts"
+            />
+          </div>
+          <div className="feature-video-cta">
+            <a
+              className="button button-primary"
+              href={SKOOL_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Join AI Viral School community <span>↗</span>
+            </a>
           </div>
         </section>
 
