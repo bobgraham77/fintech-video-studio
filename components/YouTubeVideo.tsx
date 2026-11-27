@@ -5,9 +5,11 @@ import { useState } from 'react';
 export default function YouTubeVideo({
   videoId,
   title,
+  poster,
 }: {
   videoId: string;
   title: string;
+  poster?: string;
 }) {
   const [playing, setPlaying] = useState(false);
 
@@ -15,7 +17,7 @@ export default function YouTubeVideo({
     return (
       <iframe
         className="yt-embed"
-        src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1&color=white`}
+        src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1&color=white&hl=en`}
         title={title}
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
         allowFullScreen
@@ -32,7 +34,7 @@ export default function YouTubeVideo({
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src={`https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`}
+        src={poster ?? `https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`}
         alt=""
         className="yt-facade-thumb"
       />

@@ -50,6 +50,7 @@ export default function Home() {
             <YouTubeVideo
               videoId={LESSON_VIDEO_ID}
               title="How to write a hook that converts"
+              poster="/veo_3_Millionnaires.jpg"
             />
           </div>
           <div className="feature-video-cta">
