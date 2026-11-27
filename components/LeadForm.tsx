@@ -6,7 +6,15 @@ import { getConsent } from '@/lib/consent';
 import { getVisitorId } from '@/lib/tracking/visitor';
 import { getUtm } from '@/lib/tracking/utm';
 
-export default function LeadForm() {
+export default function LeadForm({
+  source = 'sales_page',
+  buttonLabel = 'Get started',
+  successMessage = "You're in. We'll reach out shortly with next steps.",
+}: {
+  source?: string;
+  buttonLabel?: string;
+  successMessage?: string;
+}) {
   const [email, setEmail] = useState('');
   const [status, setStatus] = useState<'idle' | 'loading' | 'done' | 'error'>(
     'idle',
@@ -18,7 +26,7 @@ export default function LeadForm() {
     if (!value || status === 'loading') return;
 
     setStatus('loading');
-    trackEvent('lead_submit', { source: 'sales_page' });
+    trackEvent('lead_submit', { source });
 
     try {
       const res = await fetch('/api/leads', {
@@ -32,19 +40,15 @@ export default function LeadForm() {
       });
       if (!res.ok) throw new Error(await res.text());
       setStatus('done');
-      trackLead({ source: 'sales_page' });
+      trackLead({ source });
     } catch {
       setStatus('error');
-      trackEvent('lead_error', { source: 'sales_page' });
+      trackEvent('lead_error', { source });
     }
   }
 
   if (status === 'done') {
-    return (
-      <p className="lead-success">
-        You&apos;re in. We&apos;ll reach out shortly with next steps.
-      </p>
-    );
+    return <p className="lead-success">{successMessage}</p>;
   }
 
   return (
@@ -66,7 +70,7 @@ export default function LeadForm() {
           type="submit"
           disabled={status === 'loading'}
         >
-          {status === 'loading' ? 'Sending…' : 'Get started'} <span>↗</span>
+          {status === 'loading' ? 'Sending…' : buttonLabel} <span>↗</span>
         </button>
       </form>
       {status === 'error' && (

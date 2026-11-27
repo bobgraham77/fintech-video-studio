@@ -33,9 +33,7 @@ export default function LandingPage() {
           <a href="#faq">FAQ</a>
         </nav>
         <div className="lp2-header-actions">
-          <a href="#faq" className="lp2-login">
-            Login
-          </a>
+
           <CtaLink href="#lead" location="header" className="lp2-btn lp2-btn-cyan">
             Recruit my AI Agent
           </CtaLink>

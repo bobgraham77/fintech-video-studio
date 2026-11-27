@@ -23,7 +23,7 @@ export default function ArticlesPage() {
     <>
       <SiteHeader
         nav={[{ href: '/', label: 'Home' }]}
-        cta={{ href: '/#get-started', label: 'Get started' }}
+        cta={{ href: '/hooks', label: 'Get the free Hook Pack' }}
       />
       <main className="articles-page section-shell">
         <p className="eyebrow">Insights</p>

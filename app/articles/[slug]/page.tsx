@@ -63,7 +63,7 @@ export default async function ArticlePage({ params }: Props) {
           { href: '/', label: 'Home' },
           { href: '/articles', label: 'Articles' },
         ]}
-        cta={{ href: '/#get-started', label: 'Get started' }}
+        cta={{ href: '/hooks', label: 'Get the free Hook Pack' }}
       />
       <main>
         <div className="article-body section-shell">

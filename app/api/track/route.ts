@@ -37,6 +37,9 @@ export async function POST(req: NextRequest) {
   const meta = body.meta && typeof body.meta === 'object' ? body.meta : {};
   const utm = body.utm && typeof body.utm === 'object' ? body.utm : {};
 
+  const ua = req.headers.get('user-agent');
+  const referer = req.headers.get('referer');
+
   try {
     await db`
       insert into events (visitor_id, session_id, type, meta, utm)
@@ -44,7 +47,12 @@ export async function POST(req: NextRequest) {
         ${visitorId},
         ${sessionId},
         ${body.type},
-        ${JSON.stringify({ ...meta, ...(email ? { email } : {}) })},
+        ${JSON.stringify({
+          ...meta,
+          ...(email ? { email } : {}),
+          ...(ua ? { ua } : {}),
+          ...(referer ? { ref: referer } : {}),
+        })},
         ${JSON.stringify(utm)}
       )
     `;

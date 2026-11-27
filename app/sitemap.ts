@@ -19,6 +19,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
+      url: new URL('/hooks', baseUrl).toString(),
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
       url: new URL('/video-analyze', baseUrl).toString(),
       lastModified: new Date(),
       changeFrequency: 'monthly',

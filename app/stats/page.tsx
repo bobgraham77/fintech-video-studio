@@ -2,12 +2,75 @@ import { cookies } from 'next/headers';
 import { getDb } from '@/lib/db';
 import { login } from './actions';
 import { STATS_COOKIE, statsToken } from '@/lib/stats-auth';
+import { VisitorsModal } from '@/components/VisitorsModal';
 
 export const instant = false;
 
 type DayCount = { day: string; views: number; visitors: number };
 type TypeCount = { type: string; n: number };
 type UtmRow = { source: string; medium: string | null; campaign: string | null; n: number; leads: number };
+type VisitorRow = {
+  v: string;
+  ua: string | null;
+  ref: string | null;
+  pages: number;
+  last_seen: string;
+};
+
+function agentLabel(ua: string | null): { agent: string; bot: boolean } {
+  if (!ua) return { agent: 'Inconnu', bot: false };
+  const s = ua.toLowerCase();
+  const bots: [RegExp, string][] = [
+    [/googlebot/, 'Bot · Google'],
+    [/bingbot/, 'Bot · Bing'],
+    [/facebookexternalhit|facebot/, 'Bot · Facebook'],
+    [/whatsapp/, 'Bot · WhatsApp'],
+    [/slackbot/, 'Bot · Slack'],
+    [/linkedinbot/, 'Bot · LinkedIn'],
+    [/twitterbot/, 'Bot · X/Twitter'],
+    [/discordbot/, 'Bot · Discord'],
+    [/telegrambot/, 'Bot · Telegram'],
+    [/headlesschrome|puppeteer|playwright/, 'Bot · Headless Chrome'],
+    [/lighthouse|pagespeed/, 'Bot · Lighthouse'],
+    [/ahrefsbot|semrushbot|mj12bot|dotbot|petalbot|bytespider/, 'Bot · SEO crawler'],
+    [/bot|crawler|spider|preview|scraper/, 'Bot'],
+  ];
+  for (const [re, label] of bots) {
+    if (re.test(s)) return { agent: label, bot: true };
+  }
+  const os = /iphone|ipad/.test(s)
+    ? 'iPhone/iPad'
+    : /android/.test(s)
+      ? 'Android'
+      : /mac os|macintosh/.test(s)
+        ? 'Mac'
+        : /windows/.test(s)
+          ? 'Windows'
+          : /linux/.test(s)
+            ? 'Linux'
+            : '?';
+  const browser = /edg\//.test(s)
+    ? 'Edge'
+    : /opr\/|opera/.test(s)
+      ? 'Opera'
+      : /firefox/.test(s)
+        ? 'Firefox'
+        : /chrome|crios/.test(s)
+          ? 'Chrome'
+          : /safari/.test(s)
+            ? 'Safari'
+            : 'Autre';
+  return { agent: `${browser} · ${os}`, bot: false };
+}
+
+function refHost(ref: string | null): string | null {
+  if (!ref) return null;
+  try {
+    return new URL(ref).hostname.replace(/^www\./, '');
+  } catch {
+    return ref;
+  }
+}
 
 const DAY_MS = 86_400_000;
 
@@ -15,7 +78,8 @@ async function getData(days: number) {
   const db = getDb();
   if (!db) return null;
 
-  const [perDay, byType, utms, leadCount, funnel] = await Promise.all([
+  const [perDay, byType, utms, leadCount, funnel, visitors] =
+    await Promise.all([
     db`
       select to_char(date_trunc('day', created_at), 'YYYY-MM-DD') as day,
              count(*)::int as views,
@@ -62,6 +126,16 @@ async function getData(days: number) {
         leads: number;
       }[]
     >,
+    db`
+      select coalesce(visitor_id, session_id) as v,
+             max(meta->>'ua') as ua,
+             max(meta->>'ref') as ref,
+             count(distinct meta->>'path')::int as pages,
+             max(created_at) as last_seen
+      from events
+      where type = 'page_view'
+      group by 1 order by last_seen desc limit 30
+    ` as unknown as Promise<VisitorRow[]>,
   ]);
 
   return {
@@ -70,6 +144,24 @@ async function getData(days: number) {
     utms,
     totalLeads: leadCount[0]?.n ?? 0,
     funnel: funnel[0],
+    visitors: visitors.map((v) => {
+      const { agent, bot } = agentLabel(v.ua);
+      const isTest =
+        !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(
+          v.v
+        ) || /^(test|smoke|demo|fixture)[-_]/i.test(v.v);
+      return {
+        v: v.v,
+        kind: (bot ? 'bot' : isTest ? 'test' : 'human') as
+          | 'bot'
+          | 'test'
+          | 'human',
+        agent,
+        ref: refHost(v.ref),
+        pages: v.pages,
+        last_seen: v.last_seen,
+      };
+    }),
   };
 }
 
@@ -108,6 +200,7 @@ export default async function StatsPage({
     return (
       <div className="stats-page">
         <form className="stats-login" action={login}>
+          <input type="hidden" name="next" value="/stats" />
           <h1>Stats</h1>
           {params.error === '1' && (
             <p className="lead-error">Mot de passe incorrect.</p>
@@ -168,6 +261,9 @@ export default async function StatsPage({
 
   return (
     <div className="stats-page">
+      <a className="hub-link" href="/internal">
+        ← Espace interne
+      </a>
       <h1>Funnel — AI Viral School</h1>
       <p className="sub">
         {days} derniers jours ·{' '}
@@ -243,6 +339,11 @@ export default async function StatsPage({
             </span>
           </div>
         ))}
+      </div>
+
+      <div className="stats-panel stats-panel-row">
+        <h2>Visiteurs</h2>
+        <VisitorsModal visitors={data.visitors} />
       </div>
 
       <div className="stats-panel">
