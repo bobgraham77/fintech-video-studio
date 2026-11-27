@@ -519,3 +519,7 @@ th.lp2-col-good{color:#3fd9e0}
 .hook-meta a{font:10px var(--font-dm-mono),monospace;letter-spacing:.06em;color:var(--muted);text-decoration:none}
 .hook-meta a:hover{color:var(--cyan)}
 @media(max-width:620px){.hook-item{flex-direction:column;gap:8px}}
+.process-link.is-disabled{cursor:default;opacity:.55}
+.process-link.is-disabled:hover{transform:none}
+.process-link.is-disabled:hover h3{color:var(--text)}
+.soon-badge{font:9px var(--font-dm-mono),monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 8px;vertical-align:middle;margin-left:8px}

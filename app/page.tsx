@@ -112,14 +112,16 @@ export default function Home() {
                 leads — not just views.
               </p>
             </Link>
-            <Link className="process-step process-link" href="/lp">
+            <div className="process-step process-link is-disabled">
               <span>03</span>
-              <h3>The Studio</h3>
+              <h3>
+                The Studio <small className="soon-badge">Soon</small>
+              </h3>
               <p>
                 Prefer done-for-you? We direct high-converting videos for
                 your product in 7 days.
               </p>
-            </Link>
+            </div>
           </div>
         </section>
       </main>
