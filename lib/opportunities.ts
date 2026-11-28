@@ -3,7 +3,7 @@
 // toute modification du .md est reflétée au prochain chargement.
 // En-têtes attendus :
 //   Classement : | # | Terme / angle | Score | Statut | Format gagnant | Action | Notes |
-//   Vidéos     : | Vues | Subs | Vidéo qui gagne | Terme |
+//   Vidéos     : | Vues | Subs | Chaîne | Vidéo qui gagne | Lien | Date | Format | Terme |
 
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -12,6 +12,7 @@ export type OppStatus = 'attack' | 'refine' | 'scan' | 'drop';
 
 export type Opportunity = {
   term: string;
+  volume: string;
   score: number | null;
   status: OppStatus;
   format: string;
@@ -22,7 +23,11 @@ export type Opportunity = {
 export type WinningVideo = {
   views: number;
   subs: number;
+  channel: string;
   title: string;
+  url: string;
+  date: string;
+  format: string;
   term: string;
 };
 
@@ -91,6 +96,7 @@ export function loadOpportunities(): {
 
     const rank = findTable(tables, /terme/i);
     const termCol = colIndex(rank.header, /terme|angle/i);
+    const volCol = colIndex(rank.header, /volume/i);
     const scoreCol = colIndex(rank.header, /score|opportunit/i);
     const statusCol = colIndex(rank.header, /statut/i);
     const formatCol = colIndex(rank.header, /format/i);
@@ -101,6 +107,10 @@ export function loadOpportunities(): {
       .filter((r) => r[termCol] && !/nouveau terme/i.test(r[termCol]))
       .map((r) => ({
         term: r[termCol] ?? '',
+        volume:
+          volCol >= 0 && r[volCol] && r[volCol] !== '—'
+            ? r[volCol]
+            : '',
         score: scoreCol >= 0 ? scoreFrom(r[scoreCol] ?? '') : null,
         status: statusCol >= 0 ? statusFrom(r[statusCol] ?? '') : 'scan',
         format: formatCol >= 0 ? (r[formatCol] ?? '') : '',
@@ -111,7 +121,11 @@ export function loadOpportunities(): {
     const vids = findTable(tables, /vues/i);
     const viewsCol = colIndex(vids.header, /vues/i);
     const subsCol = colIndex(vids.header, /subs/i);
+    const channelCol = colIndex(vids.header, /chaîne|chaine|channel/i);
     const titleCol = colIndex(vids.header, /vidéo|video|titre|title|signal/i);
+    const urlCol = colIndex(vids.header, /lien|url|link/i);
+    const dateCol = colIndex(vids.header, /date|publi/i);
+    const fmtCol = colIndex(vids.header, /format/i);
     const vidTermCol = colIndex(vids.header, /terme/i);
 
     const winningVideos: WinningVideo[] = vids.rows
@@ -119,7 +133,11 @@ export function loadOpportunities(): {
       .map((r) => ({
         views: numFrom(r[viewsCol] ?? '0'),
         subs: numFrom(r[subsCol] ?? '0'),
+        channel: channelCol >= 0 ? (r[channelCol] ?? '') : '',
         title: r[titleCol] ?? '',
+        url: urlCol >= 0 ? (r[urlCol] ?? '') : '',
+        date: dateCol >= 0 ? (r[dateCol] ?? '') : '',
+        format: fmtCol >= 0 ? (r[fmtCol] ?? '') : '',
         term: vidTermCol >= 0 ? (r[vidTermCol] ?? '') : '',
       }));
 

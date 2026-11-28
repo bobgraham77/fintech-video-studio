@@ -15,14 +15,20 @@ if not KEY:
     env = open(os.path.join(os.path.dirname(__file__), '..', '.env.local')).read()
     KEY = [l.split('"')[1] for l in env.splitlines() if l.startswith('YOUTUBE_API_KEY')][0]
 
-TERMS = sys.argv[1:]
+DURATION = 'any'  # short (<4min, incl. Shorts) | medium (4-20min) | long (>20min) | any
+TERMS = []
+for a in sys.argv[1:]:
+    if a.startswith('--duration='):
+        DURATION = a.split('=', 1)[1]
+    else:
+        TERMS.append(a)
 
 def get(url):
     return json.load(urllib.request.urlopen(url))
 
 for term in TERMS:
     q = urllib.parse.quote(term)
-    s = get(f'https://www.googleapis.com/youtube/v3/search?part=snippet&q={q}&type=video&maxResults=10&order=viewCount&key={KEY}')
+    s = get(f'https://www.googleapis.com/youtube/v3/search?part=snippet&q={q}&type=video&maxResults=10&order=viewCount&videoDuration={DURATION}&key={KEY}')
     ids = [i['id']['videoId'] for i in s['items']]
     chans = [i['snippet']['channelId'] for i in s['items']]
     vs = get(f"https://www.googleapis.com/youtube/v3/videos?part=statistics,snippet&id={','.join(ids)}&key={KEY}")['items']
@@ -35,7 +41,9 @@ for term in TERMS:
         date = v['snippet']['publishedAt'][:10]
         flag = '★' if views > 30000 and sub < 50000 else ''
         if flag: opp += 1
-        rows.append(f"   {flag} {views:>9,} vues | {sub:>10,} subs | {date} | {i['snippet']['title'][:58]}")
+        chan = i['snippet']['channelTitle'][:22]
+        url = f"https://youtu.be/{i['id']['videoId']}"
+        rows.append(f"   {flag} {views:>9,} vues | {sub:>10,} subs | {date} | {chan} | {i['snippet']['title'][:45]} | {url}")
     print(f"\n=== {term}  (opportunités: {opp}/10) ===")
     print('\n'.join(rows))
     time.sleep(0.2)
