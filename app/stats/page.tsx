@@ -272,7 +272,7 @@ export default async function StatsPage({
             key={d}
             href={`/stats?jours=${d}`}
             style={{
-              color: d === days ? 'var(--cyan)' : 'var(--muted)',
+              color: d === days ? 'var(--gold)' : 'var(--muted)',
               marginRight: 12,
             }}
           >

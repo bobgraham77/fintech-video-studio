@@ -146,6 +146,15 @@ funnel /stats. Taxonomie à étendre : `tool_use`, `video_click`,
     Créatives = les propres clips du produit.
 14. **Couche IA analytique** sur les données collectées : « où
     accélérer » — si ça prouve sur nous-mêmes, produit vendable.
+15. **Hook DB vivante** : brancher les APIs Instagram, TikTok et
+    YouTube pour récupérer et analyser des hooks de vidéos en continu
+    → base de données de hooks scorés (plateforme, vues, format,
+    pattern). **Côté influra uniquement** — les connexions API et
+    l'analyse vivent dans la plateforme tools (cohérent avec la
+    frontière « capture ici, tools sur influra »). aiviralschool ne
+    fait que **servir** le lead magnet : un export régénère
+    `content/hooks.json` et le pack reste frais. Bonus : détection
+    de nouveaux formats émergents.
 
 ## Note structurelle — convergence vers influra
 
